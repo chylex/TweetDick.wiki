@@ -38,15 +38,16 @@ constructor(){
 }
 
 enabled(){
-  // runs immediately after constructor if the plugin is enabled (can modify the head tag or add overlay elements
-  // to the body tag), or when manually enabled in the program
+  // runs immediately after constructor if the plugin is enabled (can modify the
+  // head tag or add overlay elements to the body tag), or when manually enabled
+  // in the program
 
   // prepare variables, modify global variables, update stylesheets
 }
 
 ready(){
-  // runs once the main app (.js-app div element) is displayed (the columns themselves may not be loaded yet),
-  // or when the user logs out and logs in again
+  // runs once the main app (.js-app div element) is displayed (the columns
+  // themselves may not be loaded yet), or when the user relogs
 
   // modify the contents as the page has finished loading, add event listeners
 }
@@ -61,3 +62,24 @@ All functions are optional. If you implement **constructor()**, please DO NOT ru
 
 ### Tips
 Please, make sure your plugin is functional when disabled and re-enabled in the program, and also does not break if the user logs out and logs in again.
+
+The *requiresPageReload* property is usually not necessary. For example, even when modifying the layout using the Mustache templating system, the changes are immediate and do not require a restart.
+
+## notification.js
+This file is a script that runs in the notification popup window.
+
+### Structure of the notification.js file
+```
+constructor(){
+  super({
+    // currently no options
+  });
+}
+
+run(){
+  // runs every time a new notification is displayed
+}
+```
+
+### Tips
+Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
