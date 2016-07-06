@@ -1,5 +1,8 @@
 All custom plugins are placed in the **plugins/user** folder. A plugin is a folder that contains a **.meta** file, and then either **browser.js** or **notification.js**, or both based on where the plugin should run.
 
+### Tips
+When debugging a plugin, run TweetDuck with the **-log** program argument to enable writing console info and errors into **debug.log** file.
+
 # .meta
 The metadata file contains information about the plugin, that will be displayed in the Plugins screen.
 
