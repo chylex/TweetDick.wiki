@@ -12,7 +12,7 @@ Width is measured in pixels. The default width for **Wide** option is 350px, so 
 
 ### Dynamic Width
 
-It is also possible to fit an exact amount of columns on your screen regardless of your screen size. This is a little more complicated, but can still be edited very easily - the following code always fits 4 columns on the screen. If you need a different amount, simply change both 4s to another number.
+It is also possible to fit an exact amount of columns on your screen regardless of your screen size. This is a little more complicated, but can still be customized very easily - the following code always fits 4 columns on the screen. If you need a different amount, simply change both 4s to another number.
 
 ```
 .column {
