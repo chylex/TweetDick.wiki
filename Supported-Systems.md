@@ -6,7 +6,9 @@ TweetDuck is primarily developed and tested on Windows 7. Due to time constraint
 
 Starting from version 1.4, TweetDuck only supports at least Windows 7 and requires .NET Framework 4.5 or newer. This is due both Google and Microsoft dropping support for the older versions of frameworks TweetDuck requires to function.
 
-Once TweetDuck 1.4 is released, the 1.3 branch will no longer receive any updates and the automatic update system will not run on these systems. All older versions of TweetDuck will still be available, but please do not create any new issue reports if you are using outdated versions of the program.
+Once TweetDuck 1.4 is released, the 1.3 branch will no longer receive any updates and the automatic update system will not run on these systems.
+
+All older versions of TweetDuck will still be available, but please do not create any new issue reports if you are using outdated versions of the program.
 
 ## Linux, Mac
 
