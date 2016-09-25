@@ -71,7 +71,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 * All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings - Advanced**
 
 ### Command Line Arguments
-* `-log` enables logging of JavaScript console into a `debug.txt` file located in the installation folder
+* `-log` enables logging of JavaScript console into a `debug.txt` file in the installation folder
 * `-datafolder <path>` allows changing the storage folder for configuration and cache
   * if the path is a plain folder name, it will be located in `AppData\Local\<path>`
   * if the path is an absolute path to a folder, the storage folder will be set the exact path
