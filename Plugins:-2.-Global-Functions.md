@@ -9,6 +9,7 @@ All of them require the plugin object (`this`) as the first parameter, and are c
 | --- | :-- |
 | Signature | `void TDPF_loadConfigurationFile(pluginObject, fileNameUser, fileNameDefault, onSuccess, onDefault)` |
 | Since | `1.3.3` |
+| | |
 
 Reads a JavaScript object from a file, usually used to read user configuration.
 
@@ -34,6 +35,7 @@ window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.defau
 | --- | :-- |
 | Signature | `object TDPF_createCustomStyle(pluginObject)` |
 | Since | `1.4.1` |
+| | |
 
 Creates a new \<style\> element on the page, and returns an object with the following properties:
 * **element** - variable containing the HTMLElement object
