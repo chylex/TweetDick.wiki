@@ -1,14 +1,21 @@
 TweetDuck is a highly customizable desktop client for the TweetDeck web interface. This is a detailed list of all available features in the latest version.
 
+***
+
 # General
 * Right-click anywhere in the window to display a **context menu**
   * The menu allows, besides other functions, opening **Settings**, **Plugins**, or the **About TweetDuck** window
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
+* **Spell check** with an English dictionary can be enabled in the **Settings**
+
+***
 
 ### Updates
 * The update notification system displays a small pop-up in the browser window whenever there is an update available
   * You can download and install the update within TweetDuck, or dismiss the update
   * Automatic update checking is an option in **Settings - Updates**, you can also check updates manually
+
+***
 
 ### Desktop Notifications
 Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the column settings. The notifications are highly configurable.
@@ -18,6 +25,8 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * The timer speed is customizable, and is based on the amount of characters in the tweet
 * The position of the window can be set to several presets (set which screen they should display on, which corner of the screen, and how far from the corner), or use a **Custom** setting and move the window manually
 * The window can be focused by using the scroll wheel over it (it's not required to click on the window to scroll through the tweet contents)
+
+***
 
 ### TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
@@ -30,9 +39,23 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 * Fixed account names and the Verified badges that were cut off
 * Fixed alignment of the Keyboard Shortcuts dialog
 
+***
+
+# System Tray
+* There is a variety of settings for the Tray icon - **Disabled**, **Display Icon Only**, **Minimize to Tray**, **Close to Tray**, and **Combined** which both minimizes and closes to tray
+* If **tray highlight** is enabled, the icon changes whenever there is a new tweet in a column with any Alert enabled, and resets back to default when the TweetDuck window is opened or focused again
+
+***
+
 # Advanced
 * Additional options are available in **Settings - Advanced**
-* TODO
+  * **Hardware Acceleration** can be toggled in case there are issues with display or drivers
+  * **Clear Cache** button displays how many MB the cache is using, and allows clearing it on exit
+  * **Edit CEF Arguments** open a text input window that allows configuring the console arguments for Chromium Embedded Framework
+  * **Edit CSS** opens a text input window that allows custom CSS to be injected into browser and notification windows (there are several examples in the [wiki](https://github.com/chylex/TweetDuck/wiki))
+* All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings - Advanced**
+
+***
 
 # Plugins
 TweetDuck comes with plugin support, including several official plugins.
