@@ -7,6 +7,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
   * The menu allows, besides other functions, opening **Settings**, **Plugins**, or the **About TweetDuck** window
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
 * **Spell check** with an English dictionary can be enabled in the **Settings**
+* TweetDuck only supports videos that use free and open formats (such as YouTube videos), others are replaced with a link to open them in the browser
 
 ***
 
@@ -25,6 +26,10 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * The timer speed is customizable, and is based on the amount of characters in the tweet
 * The position of the window can be set to several presets (set which screen they should display on, which corner of the screen, and how far from the corner), or use a **Custom** setting and move the window manually
 * The window can be focused by using the scroll wheel over it (it's not required to click on the window to scroll through the tweet contents)
+* Right-clicking anywhere in the notification window brings up a **context menu**
+  * **Skip tweet** goes to the next tweet in the queue, or hides the window if there are no more tweets left
+  * **Freeze** pauses the timer bar
+  * There are options to **Copy tweet address** and **Copy quoted tweet address**
 
 ***
 
@@ -44,6 +49,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 # System Tray
 * There is a variety of settings for the Tray icon - **Disabled**, **Display Icon Only**, **Minimize to Tray**, **Close to Tray**, and **Combined** which both minimizes and closes to tray
 * If **tray highlight** is enabled, the icon changes whenever there is a new tweet in a column with any Alert enabled, and resets back to default when the TweetDuck window is opened or focused again
+* Right-clicking on the icon allows you to **Restore** or **Close** the window, and toggle **Mute Notifications**
 
 ***
 
