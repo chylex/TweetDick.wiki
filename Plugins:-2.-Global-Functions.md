@@ -31,7 +31,7 @@ window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.defau
 | Signature | `object TDPF_createCustomStyle(pluginObject)` |
 | Since | `1.4.1` |
 
-Creates a new <style> element on the page, and returns an object with the following properties:
+Creates a new \<style\> element on the page, and returns an object with the following properties:
 * **element** - variable containing the HTMLElement object
 * **insert(rule)** - function that takes a CSS-formatted string and inserts it into the style element
 * **remove()** - function that removes the style element, use when the plugin is disabled
