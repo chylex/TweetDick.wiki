@@ -34,8 +34,37 @@ $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!")
 ### Parameters
 * **cache** - true to use internal file cache to retrieve the contents without re-reading the file
 
-### Examples
+### Caution
+In version `1.3.1`, the function did not have a `cache` parameter, plus caching was broken in general. The issue was fixed in `1.3.2`.
 
+### Examples
+TODO
+
+***
+
+# Deleting Files
+| | |
+| --- | :-- |
+| Signature | `promise<void> deleteFile(token, path)` |
+| Since | `1.3.1` |
+| | |
+
+### Examples
+TODO
+
+***
+
+# Checking File Existence
+| | |
+| --- | :-- |
+| Signature | `promise<bool> checkFileExists(token, path)` |
+| Since | `1.3.3` |
+| | |
+
+### Caution
+The function will only throw an exception if the path is invalid. If the file exists but an IO or permission error happens, it will pass `false` to the Promise object instead of triggering the exception.
+
+### Examples
 TODO
 
 ***
