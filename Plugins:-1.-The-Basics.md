@@ -3,6 +3,8 @@ All custom plugins are placed in the **plugins/user** folder. A plugin is a fold
 ### Tips
 When debugging a plugin, run TweetDuck with the **-log** program argument to enable writing console info and errors into **debug.log** file.
 
+***
+
 # .meta
 The metadata file contains information about the plugin, which is displayed in the Plugins screen and used for compatibility checking.
 
@@ -46,6 +48,8 @@ configuration.default.js
   * defaults to a wildcard (\*) which accepts any version
   * caution: 1.2.3 is not the same as 1.2.3.0
 
+***
+
 # browser.js
 This file is a script that runs in the main browser window.
 
@@ -85,6 +89,8 @@ All functions are optional. If you implement **constructor()**, please DO NOT ru
 Please, make sure your plugin is functional when disabled and re-enabled in the program, and also does not break if the user logs out and logs in again.
 
 The *requiresPageReload* property is usually not necessary. Even some changes to the layout are immediate and do not require reloading the page, but it has to be tested individually for each plugin.
+
+***
 
 # notification.js
 This file is a script that runs in the notification popup window.
