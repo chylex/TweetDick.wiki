@@ -4,12 +4,12 @@ All custom plugins are placed in the **plugins/user** folder. A plugin is a fold
 When debugging a plugin, run TweetDuck with the **-log** program argument to enable writing console info and errors into **debug.log** file.
 
 # .meta
-The metadata file contains information about the plugin, that will be displayed in the Plugins screen.
+The metadata file contains information about the plugin, which is displayed in the Plugins screen and used for compatibility checking.
 
 ### Structure of the .meta file
 ```
 [name]
-Example Plugin
+Example plugin
 
 [description]
 This is an example plugin.
@@ -26,6 +26,7 @@ chylex
 ```
 
 * [name] is required, all other tags are optional
+* [name] should use *sentence case* as shown in the example
 * [description] can have any number of lines, but only up to 3 will be displayed without a scroll bar
 * [requires] defaults to a wildcard (\*) which accepts any version, but can contain a valid version number in which case the plugin will only run if the current version of TweetDuck is equal or newer (warning: 1.2.3 is not the same as 1.2.3.0)
 
@@ -59,6 +60,7 @@ disabled(){
   // runs when manually disabled in the program
 
   // remove event listeners and revert everything to original state
+  // it is not necessary to revert changes done to the page if 'requiresPageReload' is set to true
 }
 ```
 All functions are optional. If you implement **constructor()**, please DO NOT run any code in it besides the super call with plugin settings, since the constructor runs even when the plugin is disabled.
@@ -66,7 +68,7 @@ All functions are optional. If you implement **constructor()**, please DO NOT ru
 ### Tips
 Please, make sure your plugin is functional when disabled and re-enabled in the program, and also does not break if the user logs out and logs in again.
 
-The *requiresPageReload* property is usually not necessary. For example, even when modifying the layout using the Mustache templating system, the changes are immediate and do not require a restart.
+The *requiresPageReload* property is usually not necessary. Even some changes to the layout are immediate and do not require reloading the page, but it has to be tested individually for each plugin.
 
 # notification.js
 This file is a script that runs in the notification popup window.
@@ -83,6 +85,7 @@ run(){
   // runs every time a new notification is displayed
 }
 ```
+Implementing **constructor()** is not necessary as there are currently no options plugins can use.
 
 ### Tips
 Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
