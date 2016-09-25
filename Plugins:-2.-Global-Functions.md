@@ -1,4 +1,6 @@
-Both `browser.js` and `notification.js` can use the following functions which are defined in the `window` object. All of them require the plugin object (`this`) as the first parameter, and are called by invoking `window.TDPF_<functionName>`.
+Both `browser.js` and `notification.js` can use the following functions which are defined in the `window` object.
+
+All of them require the plugin object (`this`) as the first parameter, and are called by invoking `window.TDPF_<functionName>`.
 
 ## loadConfigurationFile
 | | |
