@@ -67,9 +67,27 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Edit CSS** opens a text input window that allows custom CSS to be injected into browser and notification windows (there are several examples in the [wiki](https://github.com/chylex/TweetDuck/wiki))
 * All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings - Advanced**
 
+### Command Line Arguments
+* TODO
+
 ***
 
 # Plugins
-TweetDuck comes with plugin support, including several official plugins.
+TweetDuck comes with plugin support, including several official plugins. Some of the official plugins are disabled by default, and need to be enabled manually if the user wants their functionality.
 
-* TODO
+* **Plugins** can be enabled, disabled, and reloaded directly in the app
+
+### Clear columns
+* Adds buttons and keyboard shortcuts to quickly clear columns
+* Hold Shift when clicking or using a keyboard shortcut to reset the column instead
+
+### Custom reply account
+* Allows customizing the automatically selected reply account per column
+* Contains an expansive configuration, which can be both configured to a specific account or preset (such as the account used to log in, or keeping the last selected account), but also supports a custom script to determine the account per column
+
+### Polls in timelines
+* Experimental plugin that adds poll results directly into timelines, as opposed to having to click each tweet
+
+### Revert TweetDeck design changes
+* Moves action menu to the right and hides it by default
+* Reverts interactive texts around tweets (such as 'Details' or 'Conversation')
