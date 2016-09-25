@@ -4,7 +4,7 @@ If the default 3 settings in TweetDeck don't suit your needs, you can customize 
 
 Width is measured in pixels. The default width for **Wide** option is 350px, so if you want each column to be for example 450px wide, use the code below.
 
-```
+```css
 .column {
   width: 450px !important;
 }
@@ -14,7 +14,7 @@ Width is measured in pixels. The default width for **Wide** option is 350px, so 
 
 It is also possible to fit an exact amount of columns on your screen regardless of your screen size. This is a little more complicated, but can still be customized very easily - the following code always fits 4 columns on the screen. For a different amount, simply change both 4s to another number.
 
-```
+```css
 .column {
   width: calc((100vw - 205px) / 4 - 8px) !important;
 }
