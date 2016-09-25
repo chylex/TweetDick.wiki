@@ -38,6 +38,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Skip tweet** goes to the next tweet in the queue, or hides the window if there are no more tweets left
   * **Freeze** pauses the timer bar
   * There are options to **Copy tweet address** and **Copy quoted tweet address**
+* There is also a **Legacy Loading System** option which can be used if pop-ups are not displaying (the cause is unknown, but can happen on a small number of systems)
 
 ***
 
@@ -70,7 +71,10 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 * All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings - Advanced**
 
 ### Command Line Arguments
-* TODO
+* `-log` enables logging of JavaScript console into a `debug.txt` file located in the installation folder
+* `-datafolder <path>` allows changing the storage folder for configuration and cache
+  * if the path is a plain folder name, it will be located in `AppData\Local\<path>`
+  * if the path is an absolute path to a folder, the storage folder will be set the exact path
 
 ***
 
