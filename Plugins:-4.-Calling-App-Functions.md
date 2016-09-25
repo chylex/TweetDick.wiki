@@ -5,9 +5,15 @@ The object has several read-only properties:
 
 * `$TD.brandName` - name of the program (*TweetDuck* in the official client)
 * `$TD.versionTag` - TweetDuck version, short notation (without any trailing zeroes)
-* `$TD.muteNotifications` - Whether notifications are muted
+* `$TD.muteNotifications` - Whether desktop notifications are muted
 * `$TD.expandLinksOnHover` - Whether to expand (true) or show tooltip (false) when hovering over links
 
 # Methods
+None of the methods have a return value.
 
-TODO
+* `$TD.onTweetPopup(tweetHtml, tweetUrl, characterAmount)`
+  * Displays a desktop notification (unless muted) containing the provided HTML
+  * Character amount determines how long the notification should be displayed for
+* `$TD.displayTooltip(text, isInNotification)`
+  * Displays a tooltip that follows the mouse, either in the browser window or notification window
+  * TODO
