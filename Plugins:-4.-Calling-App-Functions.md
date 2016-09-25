@@ -15,6 +15,7 @@ None of the methods have a return value.
 
 * `$TD.onTweetPopup(tweetHtml, tweetUrl, characterAmount)` `1.2.2`
   * Displays a desktop notification (unless muted) containing the provided HTML
+  * The `tweetUrl` parameter is used for the *Copy tweet address* context menu
   * Character amount determines how long the notification should be displayed for
 * `$TD.displayTooltip(text, isInNotification)` `1.2.2`
   * Displays a tooltip that follows the mouse, either in the browser window or notification window
