@@ -17,3 +17,8 @@ None of the methods have a return value.
 * `$TD.displayTooltip(text, isInNotification)`
   * Displays a tooltip that follows the mouse, either in the browser window or notification window
   * TODO
+* `$TD.openBrowser(url)`
+  * Opens the specified URL in the external browser
+* `$TD.alert(type, contents)`
+  * Displays a Windows message box with an OK button
+  * Type can be either `error`, `warning`, `info`, or empty
