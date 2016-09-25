@@ -22,7 +22,7 @@ Reads a JavaScript object from a file, usually used to read user configuration.
 ### Example
 This is an example from the *reply-account* plugin.
 
-```
+```js
 var configuration = { defaultAccount: "#preferred" };
 
 window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.default.js", obj => configuration = obj);
@@ -45,7 +45,7 @@ Creates a new \<style\> element on the page, and returns an object with the foll
 ### Example
 Taken from the official *design-revert* plugin
 
-```
+```js
 enabled(){
   this.css = window.TDPF_createCustomStyle(this);
   this.css.insert(".tweet-actions { float: right !important; width: auto !important; }");
