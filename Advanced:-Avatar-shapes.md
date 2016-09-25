@@ -1,4 +1,4 @@
-If you want to tweak how rounded avatars are, right-click anywhere, go to **Settings -> Advanced -> Edit CSS**, and insert one of the following presets into the **Browser** text area.
+If you want to tweak the way avatars are rounded and how much, right-click anywhere, go to **Settings -> Advanced -> Edit CSS**, and insert one of the following presets into the **Browser** text area.
 
 You can of course experiment with various numbers, the default value is **10%**.
 
@@ -8,17 +8,23 @@ You can of course experiment with various numbers, the default value is **10%**.
 .avatar { border-radius: 50% !important }
 ```
 
+![Full Circle Example Image](http://i.imgur.com/BKYzCeE.png)
+
 ### Mild Edge Smoothing
 
 ```
 .avatar { border-radius: 2% !important }
 ```
 
+![Mild Edge Smoothing Example Image](http://i.imgur.com/Dh6iDFx.png)
+
 ### Square
 
 ```
 .avatar { border-radius: 0 !important }
 ```
+
+![Square Example Image](http://i.imgur.com/uWdnidq.png)
 
 ### Fully Customized
 The following example only rounds the top left and bottom right borders, slightly more than they are by default. All four edges must be specified, otherwise the default 10% value will be used for them.
@@ -44,9 +50,11 @@ If the values are repeating, you can specify just the first two. This will also 
 .avatar { border-radius: 25% 0% !important }
 ```
 
+![Mixed Example Image](http://i.imgur.com/PXgtgvi.png)
+
 It is also possible to have values above 50%, which shifts the curve and allows for some interesting shapes. For example, this will create an 'eye' shape:
 
 ```
 .avatar { border-radius: 100% 0% 100% 0% !important }
 ```
-![Example Image](http://i.imgur.com/udLC6M0.png)
+![Eye Shape Example Image](http://i.imgur.com/udLC6M0.png)
