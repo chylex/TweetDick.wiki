@@ -17,9 +17,12 @@ Creates or overwrites a file, including any directories on the path that don't e
 
 ### Examples
 
-```
-$TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!")
-    .catch(err => $TD.alert("error", "Could not create or write into a file: "+err.message));
+```js
+$TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!").then(() => {
+  $TD.alert("info", "File was written successfully!");
+}).catch(err => {
+  $TD.alert("error", "Problem creating or writing file: "+err.message);
+});
 ```
 
 ***
@@ -31,6 +34,8 @@ $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!")
 | Since | `1.3.1` |
 | | |
 
+Reads the file contents as a string. Will throw an exception if the file or directory does not exist.
+
 ### Parameters
 * **cache** - true to use internal file cache to retrieve the contents without re-reading the file
 
@@ -38,7 +43,14 @@ $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!")
 In version `1.3.1`, the function did not have a `cache` parameter, plus caching was broken in general. The issue was fixed in `1.3.2`.
 
 ### Examples
-TODO
+
+```js
+$TDP.readFile(this.$token, "data/hello_world.txt", true).then(contents => {
+  $TD.alert("info", "File contents: "+contents);
+}).catch(err => {
+  $TD.alert("error", "Problem reading file: "+err.message);
+});
+```
 
 ***
 
@@ -50,7 +62,13 @@ TODO
 | | |
 
 ### Examples
-TODO
+```js
+$TDP.deleteFile(this.$token, "data/hello_world.txt").then(() => {
+  $TD.alert("info", "File was successfully deleted.");
+}).catch(err => {
+  $TD.alert("error", "Problem deleting file: "+err.message);
+});
+```
 
 ***
 
@@ -65,13 +83,10 @@ TODO
 The function will only throw an exception if the path is invalid. If the file exists but an IO or permission error happens, it will pass `false` to the Promise object instead of triggering the exception.
 
 ### Examples
-TODO
-
-***
-
-
-This page will be written soon, in the meantime you can look at an example picture of file access in plugins:
-
-![](https://pbs.twimg.com/media/CoJ09CIXEAAqTKv.jpg)
-
-All file accesses are cached, there will be a way to force an uncached read in a future update (there was supposed to be one in the first place, but I just realized the code is not implemented after releasing).
+```js
+$TDP.checkFileExists(this.$token, "data/hello_world.txt").then(exists => {
+  $TD.alert("info", exists ? "File exists!" : "File does not exist!");
+}).catch(err => {
+  $TD.alert("warning", "Problem checking file's existence: "+err.message);
+});
+```
