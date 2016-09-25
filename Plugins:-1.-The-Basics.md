@@ -9,7 +9,7 @@ When debugging a plugin, run TweetDuck with the **-log** program argument to ena
 The metadata file contains information about the plugin, which is displayed in the Plugins screen and used for compatibility checking.
 
 ### Structure of the .meta file
-```
+```ini
 [name]
 Example plugin
 
@@ -54,7 +54,7 @@ configuration.default.js
 This file is a script that runs in the main browser window.
 
 ### Structure of the browser.js file
-```
+```js
 constructor(){
   super({
     requiresPageReload: true // reloads page when manually enabled or disabled
@@ -96,7 +96,7 @@ The *requiresPageReload* property is usually not necessary. Even some changes to
 This file is a script that runs in the notification popup window.
 
 ### Structure of the notification.js file
-```
+```js
 constructor(){
   super({
     // currently no options
