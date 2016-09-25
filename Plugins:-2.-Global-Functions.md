@@ -2,7 +2,9 @@ Both `browser.js` and `notification.js` can use the following functions which ar
 
 All of them require the plugin object (`this`) as the first parameter, and are called by invoking `window.TDPF_<functionName>`.
 
-## loadConfigurationFile
+***
+
+# loadConfigurationFile
 | | |
 | --- | :-- |
 | Signature | `void TDPF_loadConfigurationFile(pluginObject, fileNameUser, fileNameDefault, onSuccess, onDefault)` |
@@ -25,7 +27,9 @@ var configuration = { defaultAccount: "#preferred" };
 window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.default.js", obj => configuration = obj);
 ```
 
-## createCustomStyle
+***
+
+# createCustomStyle
 | | |
 | --- | :-- |
 | Signature | `object TDPF_createCustomStyle(pluginObject)` |
