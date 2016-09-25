@@ -13,8 +13,11 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ### Desktop Notifications
 Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the column settings. The notifications are highly configurable.
 
-* The notification window has a **timer** bar that counts down and cycles though the tweets one by one
+* The window has a **timer** bar that counts down and cycles though the tweets one by one
   * The bar can be configured to be hidden, or count up instead of down
+  * The timer speed is also customizable, and is based on the amount of characters in the tweet
+* The position of the window can be set to several presets (set which screen they should display on, which corner of the screen, and how far from the corner), or use a **Custom** setting and move the window manually
+* The window can be focused by using the scroll wheel over it (it's not required to click on the window to scroll through the tweet contents)
 
 ### TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
