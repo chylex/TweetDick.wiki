@@ -21,14 +21,30 @@ chylex
 [version]
 1.0
 
+[website]
+https://chylex.com
+
+[configfile]
+configuration.js
+
+[configdefault]
+configuration.default.js
+
 [requires]
 1.2.3
 ```
 
-* [name] is required, all other tags are optional
-* [name] should use *sentence case* as shown in the example
-* [description] can have any number of lines, but only up to 3 will be displayed without a scroll bar
-* [requires] defaults to a wildcard (\*) which accepts any version, but can contain a valid version number in which case the plugin will only run if the current version of TweetDuck is equal or newer (warning: 1.2.3 is not the same as 1.2.3.0)
+* **[name]** is required, all other tags are optional
+  * should use *sentence case* as shown in the example
+* **[description]** should contain some text that describes the plugin
+  * can have any number of lines, but only up to 3 will be displayed without a scroll bar
+* **[configfile]** points to the file user can configure
+  * if the entry exists, there will be a *Configure* button (disabled if the file itself does not exist)
+* **[configdefault]** points to the file with default configuration
+  * if both this and [configfile] exist, TweetDuck will copy the default configuration file to the file specified by [configfile], as long as this would not overwrite an existing file
+* **[requires]** specifies the minimum required version of TweetDuck to run the plugin
+  * defaults to a wildcard (\*) which accepts any version
+  * caution: 1.2.3 is not the same as 1.2.3.0
 
 # browser.js
 This file is a script that runs in the main browser window.
