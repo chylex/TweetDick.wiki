@@ -11,7 +11,10 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
   * Automatic update checking is an option in **Settings - Updates**, you can also check updates manually
 
 ### Desktop Notifications
-* TODO
+Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the column settings. The notifications are highly configurable.
+
+* The notification window has a **timer** bar that counts down and cycles though the tweets one by one
+  * The bar can be configured to be hidden, or count up instead of down
 
 ### TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
