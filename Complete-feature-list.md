@@ -3,11 +3,17 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 # General
-* Right-click anywhere in the window to display a **context menu**
-  * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications** setting
-  * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
+* **Settings** and **Plugins** windows can be opened by clicking the Settings button in TweetDeck, or by using the global context menu items described below
 * **Spell check** with an English dictionary can be enabled in the **Settings**
 * TweetDuck only supports videos that use free and open formats (such as YouTube videos), others are replaced with a link to open them in the browser
+
+### Context Menu
+* Right-click anywhere in the browser window to display a global **context menu**
+  * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications** setting
+  * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
+* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one)
+* Right-click on a link to display the **Open link in browser** and **Copy link address** items
+* Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
 
 ***
 
