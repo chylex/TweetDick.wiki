@@ -4,8 +4,10 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 
 # General
 * **Settings** and **Plugins** windows can be opened by clicking the Settings button in TweetDeck, or by using the global context menu items described below
+* Middle-clicking or holding Ctrl when clicking on a link will open it in your browser
 * **Spell check** with an English dictionary can be enabled in the **Settings**
 * TweetDuck only supports videos that use free and open formats (such as YouTube videos), others are replaced with a link to open them in the browser
+* If the old TweetDeck is installed when running TweetDuck for the first time, you have an option to **Migrate** your account, and optionally also completely **Purge** the old installation
 
 ### Context Menu
 * Right-click anywhere in the browser window to display a global **context menu**
