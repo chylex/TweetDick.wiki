@@ -111,3 +111,5 @@ Implementing **constructor()** is not necessary as there are currently no option
 
 ### Tips
 Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
+
+Since version `1.4.1`, example notifications have a `td-example-notification` attribute on the \<body\> tag.
