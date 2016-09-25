@@ -44,6 +44,9 @@ enabled(){
   this.css = window.TDPF_createCustomStyle(this);
   this.css.insert(".tweet-actions { float: right !important; width: auto !important; }");
   this.css.insert(".tweet-action { opacity: 0; }");
+  this.css.insert(".is-favorite .tweet-action, .is-retweet .tweet-action { opacity: 0.5; visibility: visible !important; }");
+  this.css.insert(".tweet:hover .tweet-action, .is-favorite .tweet-action[rel='favorite'], .is-retweet .tweet-action[rel='retweet'] { opacity: 1; visibility: visible !important; }");
+  this.css.insert(".tweet-actions > li:nth-child(4) { margin-right: 2px !important; }");
 }
 
 disabled(){
