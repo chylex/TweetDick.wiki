@@ -9,7 +9,9 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * TweetDuck only supports videos that use free and open formats (such as YouTube videos), others are replaced with a link to open them in the browser
 * If the old TweetDeck is installed when running TweetDuck for the first time, you have an option to **Migrate** your account, and optionally also completely **Purge** the old installation
 
-### Context Menu
+***
+
+## Context Menu
 * Right-click anywhere in the browser window to display a global **context menu**
   * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications** setting
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
@@ -17,12 +19,16 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * Right-click on a link to display the **Open link in browser** and **Copy link address** items
 * Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
 
-### Updates
+***
+
+## Updates
 * The update notification system displays a small pop-up in the browser window whenever there is an update available
   * You can download and install the update within TweetDuck, or dismiss the update
   * Automatic update checking is an option in **Settings - Updates**, you can also check updates manually
 
-### Desktop Notifications
+***
+
+## Desktop Notifications
 Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the column settings. The notifications are highly configurable.
 
 * The window has a **timer** bar that counts down and cycles though the tweets one by one
@@ -36,7 +42,9 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * There are options to **Copy tweet address** and **Copy quoted tweet address**
 * There is also a **Legacy Loading System** option which can be used if pop-ups are not displaying (the cause is unknown, but can happen on a small number of systems)
 
-### TweetDeck Improvements
+***
+
+## TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
 * Copying links bypasses the **t.co** shortener
 * **Images** can be pasted **directly** from clipboard when writing a tweet
@@ -49,7 +57,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 
 ***
 
-# System Tray
+## System Tray
 * There is a variety of settings for the Tray icon - **Disabled**, **Display Icon Only**, **Minimize to Tray**, **Close to Tray**, and **Combined** which both minimizes and closes to tray
 * If **tray highlight** is enabled, the icon changes whenever there is a new tweet in a column with any Alert enabled, and resets back to default when the TweetDuck window is opened or focused again
 * Right-clicking on the icon allows you to **Restore** or **Close** the window, and toggle **Mute Notifications**
