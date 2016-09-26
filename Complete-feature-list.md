@@ -73,6 +73,8 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Restart** buttons allow restarting TweetDuck, optionally with debug logging enabled
 * All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings - Advanced**
 
+***
+
 ### Command Line Arguments
 * `-log` enables logging of JavaScript console into a `debug.txt` file in the installation folder
 * `-datafolder <path>` allows changing the storage folder for configuration and cache
