@@ -1,4 +1,4 @@
-If you want to tweak the way avatars are rounded and how much, right-click anywhere, go to **Settings -> Advanced -> Edit CSS**, and insert one of the presets into the **Browser** text area.
+If you want to tweak the way avatars are rounded and how much, right-click anywhere, go to **Settings -> Advanced -> Edit CSS**, and insert one of the presets into both the **Browser** and **Notification** text areas.
 
 You can of course experiment with various numbers, the default value is **10%**.
 
