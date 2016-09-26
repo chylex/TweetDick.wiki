@@ -68,6 +68,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Clear Cache** displays how many MB the cache is using, and allows clearing it on exit
   * **Edit CEF Arguments** open a text input window that allows configuring the console arguments for Chromium Embedded Framework
   * **Edit CSS** opens a text input window that allows custom CSS to be injected into browser and notification windows (there are several examples in the [wiki](https://github.com/chylex/TweetDuck/wiki))
+  * **Restart** buttons allow restarting TweetDuck, optionally with debug logging enabled
 * All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings - Advanced**
 
 ### Command Line Arguments
