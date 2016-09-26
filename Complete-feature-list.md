@@ -17,14 +17,10 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * Right-click on a link to display the **Open link in browser** and **Copy link address** items
 * Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
 
-***
-
 ### Updates
 * The update notification system displays a small pop-up in the browser window whenever there is an update available
   * You can download and install the update within TweetDuck, or dismiss the update
   * Automatic update checking is an option in **Settings - Updates**, you can also check updates manually
-
-***
 
 ### Desktop Notifications
 Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the column settings. The notifications are highly configurable.
@@ -39,8 +35,6 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Freeze** pauses the timer bar
   * There are options to **Copy tweet address** and **Copy quoted tweet address**
 * There is also a **Legacy Loading System** option which can be used if pop-ups are not displaying (the cause is unknown, but can happen on a small number of systems)
-
-***
 
 ### TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
