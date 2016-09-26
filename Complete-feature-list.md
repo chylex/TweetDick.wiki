@@ -75,6 +75,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 * `-datafolder <path>` allows changing the storage folder for configuration and cache
   * if the path is a plain folder name, it will be located in `AppData\Local\<path>`
   * if the path is an absolute path to a folder, the storage folder will be set the exact path
+* `-locale <code>` sets the UI and spell check locale (uses a two letter language code)
 
 ***
 
