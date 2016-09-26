@@ -95,18 +95,12 @@ TweetDuck comes with plugin support, including several official plugins. Some of
 * Adds buttons and keyboard shortcuts to quickly clear columns
 * Hold Shift when clicking or using a keyboard shortcut to reset the column instead
 
-***
-
 ### Custom reply account
 * Allows customizing the automatically selected reply account per column
 * Contains an expansive configuration, which can be both configured to a specific account or preset (such as the account used to log in, or keeping the last selected account), but also supports a custom script to determine the account per column
 
-***
-
 ### Polls in timelines
 * Experimental plugin that adds poll results directly into timelines, as opposed to having to click each tweet
-
-***
 
 ### Revert TweetDeck design changes
 * Moves action menu to the right and hides it by default
