@@ -1,0 +1,1 @@
+**Please, visit the [official website](https://tweetduck.chylex.com/#troubleshooting) for a list of common issues and their solutions.**
