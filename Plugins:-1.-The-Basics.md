@@ -1,7 +1,9 @@
 All custom plugins are placed in the **plugins/user** folder. A plugin is a folder that contains a **.meta** file, and then either **browser.js** or **notification.js**, or both based on where the plugin should run.
 
 ### Tips
-When debugging a plugin, run TweetDuck with the **-log** program argument to enable writing console info and errors into **debug.log** file.
+When debugging a plugin, run TweetDuck with the `-log` program argument to enable writing JavaScript console info and errors into a `debug.log` file located in the installation folder.
+
+You can see the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for reference and examples.
 
 ***
 
@@ -112,4 +114,4 @@ Implementing **constructor()** is not necessary as there are currently no option
 ### Tips
 Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
 
-Since version `1.4.1`, example notifications have a `td-example-notification` attribute on the \<body\> tag.
+View the [full collection of tips](https://github.com/chylex/TweetDuck/wiki/Plugins:-5.-Notification-Window).
