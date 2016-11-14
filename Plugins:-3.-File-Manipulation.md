@@ -2,6 +2,8 @@ Both `browser.js` and `notification.js` can manipulate with files using the foll
 
 All of them require the plugin's randomly generated token, which can be retrieved using `this.$token`. Any paths can only be relative to the plugin's root folder, otherwise the functions throw an exception.
 
+Each plugin has its own data folder, the contents of which are also saved when exporting profiles. Since version 1.5, the data folder is not the same as the plugin root folder. In order to read files from the root, you can use the alternative `*Root` functions.
+
 The functions return a Promise object, which uses callbacks to process the data and handle exceptions. Call `.then(func)` on the Promise object to add a success callback (function that takes the result), and `.catch(func)` to add an error callback (function that takes an exception object).
 
 ***
@@ -34,7 +36,14 @@ $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!").then(() => {
 | Since | `1.3.1` |
 | | |
 
-Reads the file contents as a string. Will throw an exception if the file or directory does not exist.
+
+| | |
+| --- | :-- |
+| Signature | `promise<string> readFileRoot(token, path)` |
+| Since | `1.5` |
+| | |
+
+Reads the file contents as a string. Will throw an exception if the file or directory does not exist. The `readFileRoot` version will always use cache.
 
 ### Parameters
 * **cache** - true to use internal file cache to retrieve the contents without re-reading the file
@@ -77,6 +86,12 @@ $TDP.deleteFile(this.$token, "data/hello_world.txt").then(() => {
 | --- | :-- |
 | Signature | `promise<bool> checkFileExists(token, path)` |
 | Since | `1.3.3` |
+| | |
+
+| | |
+| --- | :-- |
+| Signature | `promise<bool> checkFileExistsRoot(token, path)` |
+| Since | `1.5` |
 | | |
 
 ### Caution
