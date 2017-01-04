@@ -6,6 +6,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * **Settings** and **Plugins** can be opened by clicking the Settings button in TweetDeck, or by using the global context menu items described below
 * **Spell check** with an English dictionary can be enabled in the **Settings**
 * Middle-clicking or holding Ctrl when clicking on a **link** will open it in your browser
+* Muting notifications will pause both desktop and sound notifications (the option persists across restarts)
 * TweetDuck only supports videos that use free and open formats (such as YouTube videos), others are replaced with a link to open them in the browser
 * If the old TweetDeck is installed when running TweetDuck for the first time, you have an option to **Migrate** your account, and optionally also completely **Purge** the old installation (removed in `1.5.1`)
 
@@ -15,7 +16,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * Right-click anywhere in the browser window to display a global **context menu**
   * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications** setting
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
-* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one)
+* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet as if it appeared in a large pop-up notification
 * Right-click on a link to display the **Open link in browser** and **Copy link address** items
 * Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
 
@@ -29,7 +30,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 ### Desktop Notifications
-Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the column settings. The notifications are highly configurable.
+Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the settings of each column. The notifications are highly configurable.
 
 * The window has a **timer** bar that counts down and cycles though the tweets one by one
   * The bar can be configured to be hidden, or count up instead of down
@@ -44,6 +45,13 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 
 ***
 
+### Sound Notifications
+Columns also have an option to enable **Sound notifications**.
+
+* The notification sound can be configured with a custom .wav file (TweetDeck has its own default sound)
+
+***
+
 ### TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
 * Copying links bypasses the **t.co** shortener
@@ -51,6 +59,7 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 * **Extra mouse buttons** can be used for easier navigation
   * The **forward** button opens the hovered tweet
   * The **back** button closes modal dialogs, and allows quick returning back to timeline if a tweet is opened (either the hovered column, or all at once if none is hovered)
+* Holding Shift with column settings open turns the Clear button into a **Reset** button
 * Fixed a TweetDeck bug where **Scheduled** tweets would often not immediately display in the column
 * Fixed account names and the Verified badges that were cut off
 * Fixed alignment of the Keyboard Shortcuts dialog
@@ -71,17 +80,19 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Edit CEF Arguments** open a text input window that allows configuring the console arguments for Chromium Embedded Framework
   * **Edit CSS** opens a text input window that allows custom CSS to be injected into browser and notification windows (there are several examples in the [wiki](https://github.com/chylex/TweetDuck/wiki))
   * **Restart** buttons allow restarting TweetDuck, optionally with debug logging enabled
-  * **Open Program Folder** opens the installation folder, which also contains the debug log file
-* All settings, login session, and plugins and their configuration can be exported and imported using the **Export/Import Profile** button in **Settings -> Advanced**
+  * **Open Program Folder** opens the installation folder
+  * **Open Data Folder** opens the current data folder
+* All settings, login session, and plugin data can be exported and imported using the **Export/Import Profile** button in **Settings -> Advanced**
 
 ***
 
 ### Command Line Arguments
-* `-log` enables logging of JavaScript console into a `debug.txt` file in the installation folder
+* `-log` enables logging of JavaScript console into a `debug.txt` file in the data folder
 * `-datafolder <path>` allows changing the storage folder for configuration and cache
   * if the path is a plain folder name, it will be located in `AppData\Local\<path>`
   * if the path is an absolute path to a folder, the storage folder will be set the exact path (any environment variables such as `%LOCALAPPDATA%` are automatically expanded)
 * `-locale <code>` sets the UI and spell check locale (uses a two letter language code)
+* `-debugupdates` allows the update system to detect pre-releases
 
 ***
 
