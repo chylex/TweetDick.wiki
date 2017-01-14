@@ -16,7 +16,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * Right-click anywhere in the browser window to display a global **context menu**
   * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications** setting
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
-* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet as if it appeared in a large pop-up notification
+* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet as if it appeared in a large pop-up notification (with or without the window border)
 * Right-click on a link to display the **Open link in browser** and **Copy link address** items
 * Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
 
@@ -41,7 +41,6 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * **Skip tweet** goes to the next tweet in the queue, or hides the window if there are no more tweets left
   * **Freeze** pauses the timer bar
   * There are options to **Copy tweet address** and **Copy quoted tweet address**
-* There is also a **Legacy Loading System** option which can be used if pop-ups are not displaying (the cause is unknown, but can happen on a small number of systems)
 
 ***
 
