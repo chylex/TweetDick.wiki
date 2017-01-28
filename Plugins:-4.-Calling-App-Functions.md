@@ -12,6 +12,8 @@ None of the methods have a return value.
 * `$TD.displayTooltip(text, isInNotification)` `1.2.2`
   * Displays a tooltip that follows the mouse, either in the browser or notification window
   * Hides the tooltip if text is an empty string or null
+* `$TD.loadNextNotification()` `1.4.1`
+  * Skips the currently displayed tweet in the popup notification
 * `$TD.openBrowser(url)` `0.9.1`
   * Opens the specified URL in the external browser
 * `$TD.alert(type, contents)` `1.3.3`
