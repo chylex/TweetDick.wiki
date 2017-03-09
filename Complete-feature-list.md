@@ -7,7 +7,8 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * **Spell check** with an English dictionary can be enabled in the **Settings**
 * Middle-clicking or holding Ctrl when clicking on a **link** will open it in your browser
 * Muting notifications will pause both desktop and sound notifications (the option persists across restarts)
-* TweetDuck only supports videos that use free and open formats (such as YouTube videos), others are replaced with a link to open them in the browser
+* TweetDuck only supports videos that use free and open formats (such as YouTube videos), unsupported video formats show a red play button and open in the browser when clicked on
+* Copying text from TweetDeck will automatically strip custom formatting (with the exception of links)
 * If the old TweetDeck is installed when running TweetDuck for the first time, you have an option to **Migrate** your account, and optionally also completely **Purge** the old installation (removed in `1.5.1`)
 
 ***
@@ -58,6 +59,7 @@ Columns also have an option to enable **Sound notifications**.
 * **Extra mouse buttons** can be used for easier navigation
   * The **forward** button opens the hovered tweet
   * The **back** button closes modal dialogs, and allows quick returning back to timeline if a tweet is opened (either the hovered column, or all at once if none is hovered)
+* Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts
 * Holding Shift with column settings open turns the Clear button into a **Reset** button
 * Fixed a TweetDeck bug where **Scheduled** tweets would often not immediately display in the column
 * Fixed account names and the Verified badges that were cut off
@@ -102,6 +104,9 @@ TweetDuck comes with plugin support, including several official plugins. Some of
 
 ***
 
+### Emoji keyboard
+* Adds a button that brings up an emoji picker in the New Tweet drawer
+
 ### Clear columns
 * Adds buttons and keyboard shortcuts to quickly clear columns
 * Hold Shift when clicking or using a keyboard shortcut to reset the column instead
@@ -114,5 +119,6 @@ TweetDuck comes with plugin support, including several official plugins. Some of
 * Experimental plugin that adds poll results directly into timelines, as opposed to having to click each tweet
 
 ### Revert TweetDeck design changes
+* Individually configurable options to revert and tweak TweetDeck design changes
 * Moves action menu to the right and hides it by default
 * Reverts interactive texts around tweets (such as 'Details' or 'Conversation')
