@@ -1,6 +1,6 @@
-Here is a collection of useful features and tips for `notification.js` starting from TweetDuck `1.4.1`.
+Here is a collection of useful features and tips for `notification.js`.
 
-### Mouse Hover
+### Mouse Hover `1.4.1`
 The &lt;body&gt; element has a `td-hover` class when the notification window is hovered (without needing to be focused). This can be used for CSS animations, for example an element that fades in on hover and then fades out if mouse leaves the window:
 
 ```css
@@ -14,7 +14,7 @@ The &lt;body&gt; element has a `td-hover` class when the notification window is 
 }
 ```
 
-### Example Notification
+### Example Notification `1.4.1`
 The example notification in **Settings -> Notification** has an extra attribute on the &lt;body&gt; element:
 
 ```js
