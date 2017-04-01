@@ -33,7 +33,7 @@ When an injection is applied, the `search` property is used to find where the `h
 
 To view the HTML structure of the notification contents, see [example.html](https://github.com/chylex/TweetDuck/blob/master/Resources/Scripts/pages/example.html). The contents are placed into a simple generated HTML structure which can be viewed in [TweetNotification.cs](https://github.com/chylex/TweetDuck/blob/master/Core/Notification/TweetNotification.cs#L80).
 
-There is no guarantee on the order of injections (the only guarantee is that injections of each individual plugin will be applied in a single batch).
+There is no guarantee on the order of injections (the only guarantee is that injections of each individual plugin will be applied in a single batch). When a plugin is disabled, all of its injections will be removed.
 
 ### Examples
 
