@@ -1,6 +1,8 @@
 Both `browser.js` and `notification.js` have access to a special object called `$TDP`, which has several functions that communicate directly with TweetDuck. These functions can access the file system, which cannot be normally done in pure JavaScript.
 
-All bridge functions require the plugin's randomly generated token which can be retrieved using `this.$token`, and return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) object which uses callbacks to process the output and handle exceptions. Call `.then(func)` on the Promise to add a success callback (function that takes the output, if there is any), and `.catch(func)` to add an error callback (function that takes an [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) object).
+All bridge functions require the plugin's randomly generated token which can be retrieved using `this.$token`, and return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) object which uses callbacks to process the output and handle exceptions.
+
+Call `.then(func)` on the Promise object to add a success callback (function that takes the output, if there is any), and `.catch(func)` to add an error callback (function that takes an [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) object).
 
 ***
 
@@ -23,9 +25,13 @@ All bridge functions require the plugin's randomly generated token which can be 
 | Since | `1.7` |
 | | |
 
-TODO
+When modifying the DOM inside `notification.js`, it may take a short amount of time which causes a visible update a split second after a notification is displayed. To remedy that, a plugin can use these functions to insert their own HTML into the notification before it's shown.
 
-To view the HTML structure of the notification contents, see [example.html](https://github.com/chylex/TweetDuck/blob/master/Resources/Scripts/pages/example.html).
+Each plugin controls its own list of injections. Each injection has a unique string `key` which identifies it (if the same key is used twice, the old injection will be replaced).
+
+When an injection is applied, the `search` property is used to find where the `html` should be inserted. Note that only the first occurrence will be updated.
+
+To view the HTML structure of the notification contents, see [example.html](https://github.com/chylex/TweetDuck/blob/master/Resources/Scripts/pages/example.html). The contents are placed into a simple generated HTML structure which can be viewed in [TweetNotification.cs](https://github.com/chylex/TweetDuck/blob/master/Core/Notification/TweetNotification.cs#L80).
 
 ### Examples
 
