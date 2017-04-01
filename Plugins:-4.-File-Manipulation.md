@@ -1,8 +1,10 @@
 File manipulation uses a special `$TDP` object which communicates with the app. See the [Bridge Object](https://github.com/chylex/TweetDuck/wiki/Plugins:-3.-Bridge-Object) page for more information on how to process the output and handle exceptions.
 
-Each plugin has its own **data folder**, the contents of which are saved when exporting profiles, and a **root folder** which contains the metadata, scripts, and any additional files placed there by the developer of the plugin. The root folder can only be read.
+Each plugin has a **root folder** which contains the metadata, scripts, and any additional files placed there by the developer of the plugin, and a **data folder** which can be used to store settings and state.
 
-All paths have to be relative to the plugin's root or data folder, otherwise the functions throw an exception. The functions may also throw exceptions if the IO operation fails, so it's a good idea to use `.catch(func)` to show the user an error message.
+The root folder can only be read. The data folder can be both read and written to, and its contents will be saved when the user exports their profile.
+
+All paths have to be relative to the plugin's root or data folder, otherwise the functions throw an exception. The functions will also throw exceptions if the IO operation fails, so it's a good idea to use `.catch(func)` and show the user an error message if that happens.
 
 ***
 
