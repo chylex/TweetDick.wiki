@@ -36,7 +36,6 @@ $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!").then(() => {
 | Since | `1.3.1` |
 | | |
 
-
 | | |
 | --- | :-- |
 | Signature | `promise<string> readFileRoot(token, path)` |
