@@ -1,10 +1,8 @@
-Both `browser.js` and `notification.js` can manipulate with files using the following functions which are defined in the `$TDP` object.
+File manipulation uses a special `$TDP` object which communicates with the app. See the [Bridge Object](https://github.com/chylex/TweetDuck/wiki/Plugins:-3.-Bridge-Object) page for more information on how to process the output and handle exceptions.
 
-All of them require the plugin's randomly generated token, which can be retrieved using `this.$token`. Any paths can only be relative to the plugin's root folder, otherwise the functions throw an exception.
+Each plugin has its own **data folder**, the contents of which are saved when exporting profiles, and a **root folder** which contains the metadata, scripts, and any additional files placed there by the developer of the plugin. The root folder can only be read.
 
-Each plugin has its own data folder, the contents of which are also saved when exporting profiles. Since version 1.5, the data folder is not the same as the plugin root folder. In order to read files from the root, you can use the alternative `*Root` functions.
-
-The functions return a Promise object, which uses callbacks to process the data and handle exceptions. Call `.then(func)` on the Promise object to add a success callback (function that takes the result), and `.catch(func)` to add an error callback (function that takes an exception object).
+All paths have to be relative to the plugin's root or data folder, otherwise the functions throw an exception. The functions may also throw exceptions if the IO operation fails, so it's a good idea to use `.catch(func)` to show the user an error message.
 
 ***
 
