@@ -1,6 +1,6 @@
-Here is a collection of useful features and tips for `browser.js` starting from TweetDuck `1.7`.
+Here is a collection of useful features and tips for `browser.js`.
 
-### Screenshot Exclusion
+### Screenshot Exclusion `1.7`
 If your plugin adds new elements to tweets and you want to exclude them from screenshots, add the `td-screenshot-remove` class to the parent element. For example:
 
 ```html
