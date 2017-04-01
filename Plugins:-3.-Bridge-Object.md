@@ -29,7 +29,7 @@ When modifying the DOM inside `notification.js`, it may take a short amount of t
 
 Each injection has a unique string `key` which identifies it (if the same key is used twice, the old injection will be replaced). Keys are only unique within the context of each individual plugin.
 
-When an injection is applied, the `search` property is used to find where the `html` should be inserted. Note that only the first occurrence will be updated, and `search` cannot be empty.
+When an injection is applied, the `search` property is used to find where the `html` should be inserted. If `search` is empty, it will count as the beginning of the notification HTML. Note that only the first occurrence will be updated.
 
 To view the HTML structure of the notification contents, see [example.html](https://github.com/chylex/TweetDuck/blob/master/Resources/Scripts/pages/example.html). The contents are placed into a simple generated HTML structure which can be viewed in [TweetNotification.cs](https://github.com/chylex/TweetDuck/blob/master/Core/Notification/TweetNotification.cs#L80).
 
