@@ -27,7 +27,7 @@ Call `.then(func)` on the Promise object to add a success callback (function tha
 
 When modifying the DOM inside `notification.js`, it may take a short amount of time which causes a visible update a split second after a notification is displayed. To remedy that, a plugin can use these functions to insert their own HTML into the notification before it's shown.
 
-Each plugin controls its own list of injections. Each injection has a unique string `key` which identifies it (if the same key is used twice, the old injection will be replaced).
+Each injection has a unique string `key` which identifies it (if the same key is used twice, the old injection will be replaced). Keys are only unique within the context of each individual plugin.
 
 When an injection is applied, the `search` property is used to find where the `html` should be inserted. Note that only the first occurrence will be updated.
 
