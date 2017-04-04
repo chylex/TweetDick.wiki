@@ -15,10 +15,11 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 
 ### Context Menu
 * Right-click anywhere in the browser window to display a global **context menu**
-  * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications** setting
+  * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications**
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
 * Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet as if it appeared in a large pop-up notification (with or without the window border)
 * Right-click on a link to display the **Open link in browser** and **Copy link address** items
+* Right-click on an account link to display the **Open account in browser**, **Copy account address**, and **Copy account username** items
 * Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
 
 ***
@@ -31,13 +32,15 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 ### Desktop Notifications
-Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the settings of each column. The notifications are highly configurable.
+Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the settings of each column. The notifications are highly configurable in the app settings.
 
 * The window has a **timer** bar that counts down and cycles though the tweets one by one
   * The bar can be configured to be hidden, or count up instead of down
   * The timer speed is customizable, and is based on the amount of characters in the tweet
 * The position of the window can be set to several presets (set which screen they should display on, which corner of the screen, and how far from the corner), or use a **Custom** setting and move the window manually
 * The window can be focused by using the scroll wheel over it (it's not required to click on the window to scroll through the tweet contents)
+* There is an option to avoid notifications from showing if the cursor is in the way, and to pause notifications when idle
+* Long notifications can be scrolled using the mouse wheel (the window does not have to be focused as long as the cursor is above it)
 * Right-clicking anywhere in the notification window brings up a **context menu**
   * **Skip tweet** goes to the next tweet in the queue, or hides the window if there are no more tweets left
   * **Freeze** pauses the timer bar
@@ -46,15 +49,16 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
 ***
 
 ### Sound Notifications
-Columns also have an option to enable **Sound notifications**.
+Columns also have an option to enable **Sound notifications**, which can also be configured in the app settings.
 
-* The notification sound can be configured with a custom .wav file (TweetDeck has its own default sound)
+* By default, TweetDeck has a default notification sound which can be replaced with a custom sound file
+* All major formats (including `.mp3`, `.wav`, `.wma`, and many others) are supported if Windows Media Player is available on the system (if not, the app can only play `.wav` files without special codecs)
 
 ***
 
 ### TweetDeck Improvements
 * Hovering over **shortened links** expands them, or displays a tooltip (configurable)
-* Copying links bypasses the **t.co** shortener
+* Copying links bypasses the `t.co` shortener
 * **Images** can be pasted **directly** from clipboard when writing a tweet
 * **Extra mouse buttons** can be used for easier navigation
   * The **forward** button opens the hovered tweet
@@ -64,6 +68,7 @@ Columns also have an option to enable **Sound notifications**.
 * Fixed a TweetDeck bug where **Scheduled** tweets would often not immediately display in the column
 * Fixed account names and the Verified badges that were cut off
 * Fixed alignment of the Keyboard Shortcuts dialog
+* Fixed certain `youtu.be` links not showing previews
 
 ***
 
@@ -80,7 +85,7 @@ Columns also have an option to enable **Sound notifications**.
   * **Clear Cache** displays how many MB the cache is using, and allows clearing it on exit
   * **Edit CEF Arguments** open a text input window that allows configuring the console arguments for Chromium Embedded Framework
   * **Edit CSS** opens a text input window that allows custom CSS to be injected into browser and notification windows (there are several examples in the [wiki](https://github.com/chylex/TweetDuck/wiki))
-  * **Restart** buttons allow restarting TweetDuck, optionally with debug logging enabled
+  * **Restart** buttons allow restarting TweetDuck, with customizable command line arguments (see below)
   * **Open Program Folder** opens the installation folder
   * **Open Data Folder** opens the current data folder
 * All settings, login session, and plugin data can be exported and imported using the **Export/Import Profile** button in **Settings -> Advanced**
@@ -106,6 +111,11 @@ TweetDuck comes with plugin support, including several official plugins. Some of
 
 ### Emoji keyboard
 * Adds a button that brings up an emoji picker in the New Tweet drawer
+
+### Edit layout & design
+* Adds new layout and design configuration, which can be accessed via **Settings - Edit layout & design**
+* Includes fully customizable column width, font size, and avatar shape
+* Also has options to move and hide tweet actions, revert reply style, tweak scroll bar borders, and other
 
 ### Clear columns
 * Adds buttons and keyboard shortcuts to quickly clear columns
