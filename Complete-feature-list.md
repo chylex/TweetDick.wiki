@@ -67,7 +67,7 @@ Columns also have an option to enable **Sound notifications**, which can also be
 * Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts
 * Holding Shift with column settings open turns the Clear button into a **Reset** button
 * Disabled TweetDeck's realtime metrics system
-* Fixed a TweetDeck bug where **Scheduled** tweets would often not immediately display in the column
+* Fixed a bug where **Scheduled** tweets often wouldn't immediately display in the column
 * Fixed account names and the Verified badges that were cut off
 * Fixed alignment of the Keyboard Shortcuts dialog
 * Fixed DM reply box not being focused after opening a conversation
