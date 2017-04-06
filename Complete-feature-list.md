@@ -17,7 +17,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * Right-click anywhere in the browser window to display a global **context menu**
   * The menu allows opening **Settings**, **Plugins**, or the **About TweetDuck** window, as well as an item to **Reload browser** and toggle **Mute notifications**
   * You can also open **Settings** and **Plugins** by clicking the Settings button in TweetDeck
-* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet as if it appeared in a large pop-up notification (with or without the window border)
+* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet
 * Right-click on a link to display the **Open link in browser** and **Copy link address** items
 * Right-click on an account link to display the **Open account in browser**, **Copy account address**, and **Copy account username** items
 * Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
@@ -34,6 +34,7 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ### Desktop Notifications
 Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the settings of each column. The notifications are highly configurable in the app settings.
 
+* The window title contains the amount of remaining tweets if there are more than one, and can also display the **column name** if enabled in the Settings
 * The window has a **timer** bar that counts down and cycles though the tweets one by one
   * The bar can be configured to be hidden, or count up instead of down
   * The timer speed is customizable, and is based on the amount of characters in the tweet
@@ -65,9 +66,11 @@ Columns also have an option to enable **Sound notifications**, which can also be
   * The **back** button closes modal dialogs, and allows quick returning back to timeline if a tweet is opened (either the hovered column, or all at once if none is hovered)
 * Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts
 * Holding Shift with column settings open turns the Clear button into a **Reset** button
+* Disabled TweetDeck's realtime metrics system
 * Fixed a TweetDeck bug where **Scheduled** tweets would often not immediately display in the column
 * Fixed account names and the Verified badges that were cut off
 * Fixed alignment of the Keyboard Shortcuts dialog
+* Fixed DM reply box not being focused after opening a conversation
 * Fixed certain `youtu.be` links not showing previews
 
 ***
