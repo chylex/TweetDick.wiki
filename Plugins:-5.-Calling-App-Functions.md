@@ -21,13 +21,15 @@ None of the methods have a return value and should not throw exceptions.
   * Type can be either `error`, `warning`, `info`, or empty
 
 # Properties
-There is also a `$TDX` object, which has several properties. These should only be read and not written to, as they are automatically updated by the app at runtime. Some of these properties are only available in the browser window.
+There is also a `$TDX` object, which has several properties. These should only be read and not written to, as they are automatically updated by the app at runtime. Some of these properties are only available in either the browser or the notification window.
 * `$TDX.expandLinksOnHover` `1.5.3` `Browser & Notification`
   * Whether to expand (true) or show tooltip (false) when hovering over links
 * `$TDX.muteNotifications` `1.5.3` `Browser`
   * Whether desktop notifications are muted
 * `$TDX.hasCustomNotificationSound` `1.5.3` `Browser`
   * Whether the user has set a path to a custom notification sound
+* `$TDX.skipOnLinkClick` `1.7.2` `Notification`
+  * Whether to skip current notification when a link inside it is clicked
 
 ### Legacy Information
 Before version `1.5.3`, the following properties were a part of the global `$TD` object, and were available in both the browser and notification window.
