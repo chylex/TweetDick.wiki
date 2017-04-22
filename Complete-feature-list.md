@@ -28,7 +28,6 @@ Each column can be configured to display **Desktop pop-up notifications** by tic
   * The bar can be configured to be hidden, or count up instead of down
   * The timer speed is customizable, and is based on the amount of characters in the tweet
 * The position of the window can be set to several presets (set which screen they should display on, which corner of the screen, and how far from the corner), or use a **Custom** setting and move the window manually
-* The window can be focused by using the scroll wheel over it (it's not required to click on the window to scroll through the tweet contents)
 * There is an option to avoid notifications from showing if the cursor is in the way, and to pause notifications when idle
 * Long notifications can be scrolled using the mouse wheel (the window does not have to be focused as long as the cursor is above it)
 * Right-clicking anywhere in the notification window brings up a **context menu**
@@ -87,7 +86,7 @@ Columns also have an option to enable **Sound notifications**, which can also be
   * Copying text from the website will automatically strip custom formatting (with the exception of links)
   * Hold **Alt** if you want to select text from links or other interactive elements
   * Hold **Ctrl** or use the **middle mouse button** when clicking on special links (such as account names) to open them in your browser instead
-* You can change the **Zoom** level in the Settings
+* You can change the **Zoom** level in the Settings, which affects the main window, notifications, and screenshots
 * TweetDuck only supports videos that use free and open formats (such as YouTube videos), unsupported video formats show a red play button and open in the browser when clicked on
 
 ***
