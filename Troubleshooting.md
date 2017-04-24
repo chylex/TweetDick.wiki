@@ -1,1 +1,3 @@
-**Please, visit the [official website](https://tweetduck.chylex.com/#troubleshooting) for a list of common issues and their solutions.**
+### TweetDuck is not displaying correctly
+
+The app uses hardware acceleration by default, which improves performance but can cause issues on certain graphics devices. If you experience issues with displaying TweetDuck, please **disable hardware acceleration** by opening the **Settings -> Advanced** tab and unchecking **Hardware Acceleration**.
