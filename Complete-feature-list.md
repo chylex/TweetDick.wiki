@@ -62,7 +62,7 @@ Columns also have an option to enable **Sound notifications**, which can also be
 * **Special mouse buttons** can be used for easier navigation
   * The **forward** button opens the hovered tweet
   * The **back** button closes modal dialogs, and allows quick returning back to timeline if a tweet is opened (either the hovered column, or all at once if none is hovered)
-* Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts
+* Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts (can be toggled in the settings)
 * Holding Shift with column settings open turns the Clear button into a **Reset** button
 * Disabled TweetDeck's realtime metrics system
 * Fixed a bug where **Scheduled** tweets often wouldn't immediately display in the column
@@ -100,7 +100,7 @@ Columns also have an option to enable **Sound notifications**, which can also be
   * **Restart** buttons allow restarting TweetDuck, with customizable command line arguments (see below)
   * **Open Program Folder** opens the installation folder
   * **Open Data Folder** opens the current data folder
-* All settings, login session, and plugin data can be exported and imported using the **Export/Import Profile** button in **Settings -> Advanced**
+  * Program settings, login session, and plugin data can be exported and imported using the **Export/Import Profile** button
 
 ***
 
