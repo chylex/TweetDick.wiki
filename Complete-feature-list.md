@@ -69,7 +69,8 @@ Columns also have an option to enable **Sound notifications**, which can also be
 * Fixed cut off account names and Verified badges
 * Fixed alignment of the Keyboard Shortcuts dialog
 * Fixed DM reply box not being focused after opening a conversation
-* Fixed certain `youtu.be` links not showing previews
+* Fixed DM notifications not getting triggered when the conversation is open
+* Fixed some `youtu.be` links not showing previews
 * Fixed various other (hopefully temporary) TweetDeck bugs such as broken tooltips, misaligned usernames, and other design/layout issues
 
 ***
@@ -127,6 +128,7 @@ TweetDuck comes with plugin support, including several official plugins. Some of
 ### Edit layout & design
 * Adds new layout and design configuration, which can be accessed via **Settings - Edit layout & design**
 * Includes fully customizable column width, font size, and avatar shape
+* Improves colors and contrast of some elements based on the selected theme
 * Also has options to move and hide tweet actions, revert reply style, tweak scroll bar borders, and other
 
 ### Clear columns
