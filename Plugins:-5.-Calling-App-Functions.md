@@ -3,22 +3,73 @@ Some functionality requires communicating with the app, as it isn't available in
 Besides the mentioned properties and methods, the object also contains several other undocumented properties and methods used internally that are likely to be changed or removed, and should not be used by plugins.
 
 # Methods
-None of the methods have a return value and should not throw exceptions.
+None of these methods should throw exceptions.
 
-* `$TD.onTweetPopup(tweetHtml, tweetUrl, characterAmount)` `1.2.2`
-  * Displays a desktop notification (unless muted) containing the provided HTML
-  * The `tweetUrl` parameter is used for the *Copy tweet address* context menu
-  * Character amount determines how long the notification should be displayed for
-* `$TD.displayTooltip(text, isInNotification)` `1.2.2`
-  * Displays a tooltip that follows the mouse, either in the browser or notification window
-  * Hides the tooltip if text is an empty string or null
-* `$TD.loadNextNotification()` `1.4.1`
-  * Skips the currently displayed tweet in the popup notification
-* `$TD.openBrowser(url)` `0.9.1`
-  * Opens the specified URL in the external browser
-* `$TD.alert(type, contents)` `1.3.3`
-  * Displays a Windows message box with an OK button
-  * Type can be either `error`, `warning`, `info`, or empty
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.onTweetPopup(columnName, tweetHtml, characterAmount, tweetUrl, quoteUrl)` |
+| Since | `1.7.1` |
+| | |
+
+* Displays a desktop notification (unless muted) containing the provided HTML
+* Character amount determines how long the notification should be displayed for
+* The `tweetUrl` and `quoteUrl` parameters are used for the *Copy tweet/quoted tweet address* context menu
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.displayTooltip(text, isInNotification)` |
+| Since | `1.2.2` |
+| | |
+
+* Displays a tooltip that follows the mouse, either in the browser or notification window
+* Hides the tooltip if text is an empty string or null
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.loadNextNotification()` |
+| Since | `1.4.1` |
+| | |
+
+* Skips the currently displayed tweet in the popup notification
+
+| | |
+| --- | :-- |
+| Signature | `promise<int> $TD.getIdleSeconds()` |
+| Since | `1.7.5` |
+| | |
+
+* Returns the amount of seconds since Windows received the last mouse/keyboard input
+* If you need to check this periodically, use `window.setInterval` with a 1 second timer
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.openBrowser(url)` |
+| Since | `0.9.1` |
+| | |
+
+* Opens the specified URL in the external browser
+* Only valid HTTP, HTTPS, FTP, and MAILTO URLs are accepted, otherwise the user sees a *Blocked URL* warning message
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.alert(type, contents)` |
+| Since | `1.3.3` |
+| | |
+
+* Displays a Windows message box with an OK button
+* Type can be either `error`, `warning`, `info`, or empty
+
+### Legacy Information
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.onTweetPopup(tweetHtml, tweetUrl, characterAmount)` |
+| Since | `1.2.2` |
+| | |
+
+* Displays a desktop notification (unless muted) containing the provided HTML
+* The `tweetUrl` parameter is used for the *Copy tweet address* context menu
+* Character amount determines how long the notification should be displayed for
 
 # Properties
 There is also a `$TDX` object, which has several properties. These should only be read and not written to, as they are automatically updated by the app at runtime. Some of these properties are only available in either the browser or the notification window.
