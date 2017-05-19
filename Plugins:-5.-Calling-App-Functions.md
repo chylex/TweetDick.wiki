@@ -15,6 +15,8 @@ None of these methods should throw exceptions.
 * Character amount determines how long the notification should be displayed for
 * The `tweetUrl` and `quoteUrl` parameters are used for the *Copy tweet/quoted tweet address* context menu
 
+***
+
 | | |
 | --- | :-- |
 | Signature | `promise<void> $TD.displayTooltip(text, isInNotification)` |
@@ -24,6 +26,8 @@ None of these methods should throw exceptions.
 * Displays a tooltip that follows the mouse, either in the browser or notification window
 * Hides the tooltip if text is an empty string or null
 
+***
+
 | | |
 | --- | :-- |
 | Signature | `promise<void> $TD.loadNextNotification()` |
@@ -31,6 +35,8 @@ None of these methods should throw exceptions.
 | | |
 
 * Skips the currently displayed tweet in the popup notification
+
+***
 
 | | |
 | --- | :-- |
@@ -41,6 +47,8 @@ None of these methods should throw exceptions.
 * Returns the amount of seconds since Windows received the last mouse/keyboard input
 * If you need to check this periodically, use `window.setInterval` with a 1 second timer
 
+***
+
 | | |
 | --- | :-- |
 | Signature | `promise<void> $TD.openBrowser(url)` |
@@ -49,6 +57,8 @@ None of these methods should throw exceptions.
 
 * Opens the specified URL in the external browser
 * Only valid HTTP, HTTPS, FTP, and MAILTO URLs are accepted, otherwise the user sees a *Blocked URL* warning message
+
+***
 
 | | |
 | --- | :-- |
