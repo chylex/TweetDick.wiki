@@ -63,9 +63,10 @@ Columns also have an option to enable **Sound notifications**, which can also be
   * The **forward** button opens the hovered tweet
   * The **back** button closes modal dialogs, and allows quick returning back to timeline if a tweet is opened (either the hovered column, or all at once if none is hovered)
 * Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts (can be toggled in the settings)
-* Holding Shift with column settings open turns the Clear button into a **Reset** button
+* Holding Shift with column settings open turns the Clear button into a **Restore** button
 * Disabled TweetDeck's realtime metrics system
 * Fixed a bug where **Scheduled** tweets often wouldn't immediately display in the column
+* Fixed a bug where tooltips for column header icons would not show if the mouse was not directly over the icon
 * Fixed cut off account names and Verified badges
 * Fixed alignment of the Keyboard Shortcuts dialog
 * Fixed DM reply box not being focused after opening a conversation
@@ -133,7 +134,7 @@ TweetDuck comes with plugin support, including several official plugins. Some of
 
 ### Clear columns
 * Adds buttons and keyboard shortcuts to quickly clear columns
-* Hold Shift when clicking or using a keyboard shortcut to reset the column instead
+* Hold Shift when clicking or using a keyboard shortcut to restore the column instead
 
 ### Custom reply account
 * Allows customizing the automatically selected reply account per column
