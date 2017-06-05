@@ -92,7 +92,7 @@ Please, make sure your plugin is functional when disabled and re-enabled in the 
 
 The *requiresPageReload* property is usually not necessary. Even some changes to the layout are immediate and do not require reloading the page, but it has to be tested individually for each plugin.
 
-If your plugin supports being disabled/enabled without reloading the page, use `$$` as the prefix of your property (for example `this.$$property`) for any properties you want to remain after the plugin is disabled and re-enabled; all other properties are automatically deleted starting from version `1.8`.
+If your plugin supports being disabled/enabled without reloading the page, use `$$` as a property prefix for any properties you want to remain after the plugin is disabled and re-enabled (for example `this.$$property = 10;`); all other properties are automatically deleted starting from version `1.8`.
 
 ***
 
