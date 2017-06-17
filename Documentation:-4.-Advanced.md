@@ -1,19 +1,38 @@
 # Advanced Options
 Right-click anywhere, and select **Options -> Advanced** to get access to advanced options:
+
+***
+
 * **Hardware Acceleration**
   * Improves performance by utilizing the GPU, but causes visual glitches on some systems
 * **Clear Cache**
   * TweetDuck saves resources such as images and scripts into cache, so that it doesn't have to re-download them every time
   * Cache can use several hundred megabytes on your system drive, so it's useful to clear it every once in a while
+
+***
+
+* **Edit CEF Arguments**
+  * See [Chromium Arguments](#chromium-arguments)
+* **Edit CSS**
+  * See [Editing CSS](#editing-css)
+
+***
+
 * **Open Program Folder**
   * Opens the installation folder, usually `C:\Program Files (x86)\TweetDuck`
 * **Open Data Folder**
   * Opens the data storage folder, usually `C:\Users\<user>\AppData\Local\TweetDuck`
+* **Restart the Program**
+  * Restarts TweetDuck
+* **Restart with Arguments**
+  * See [Command Line Arguments](#command-line-arguments)
+
+***
+
 * **Export/Import Profile**
   * Allows saving program options, login session, and/or plugin data into a file that can be used as a backup, or to transfer TweetDuck settings to another computer
 * **Restore Defaults**
   * Resets program options (without affecting login session and plugins)
-* Other options are explained in greater detail below
 
 # Editing CSS
 It is possible to customize the style of both the browser and the notification windows using CSS. To do that, right-click anywhere, select **Options -> Advanced**, and click **Edit CSS**. Browser styles are applied as you type, so you can see the result immediately.
@@ -34,5 +53,3 @@ You can apply these manually (by editing the desktop shortcut for example), or r
 TweetDuck is based on **Chromium Embedded Framework**. To edit arguments used for the browser process, right-click anywhere, select **Options -> Advanced**, and click **Edit CEF Arguments**.
 
 You can find a list of arguments on [peter.sh](http://peter.sh/experiments/chromium-command-line-switches) but keep in mind that none of them are officially supported - some arguments will not have any effect, and some may break TweetDuck. If you want to experiment anyways, type the arguments exactly as you see them on the website, separated by spaces or new lines.
-
-TODO
