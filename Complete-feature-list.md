@@ -94,9 +94,9 @@ Columns also have an option to enable **Sound notifications**, which can also be
 ***
 
 # Advanced
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation:-4.-Advanced)
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation꞉-4.-Advanced)
 
 ***
 
 # Plugins
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation:-3.-Plugins)
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation꞉-3.-Plugins)

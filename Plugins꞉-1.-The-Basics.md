@@ -116,4 +116,4 @@ Implementing **constructor()** is not necessary as there are currently no option
 ### Tips
 Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
 
-View the [full collection of tips](https://github.com/chylex/TweetDuck/wiki/Plugins:-5.-Notification-Window).
+View the [full collection of tips](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-7.-Notification-Window).

@@ -1,6 +1,6 @@
 TweetDuck comes with an extensive plugin support, including several official plugins for people who want extra functionality in TweetDuck.
 
-This page contains information about the **Plugins** window and details about the official plugins. If you're looking to create a plugin, start with the [Plugins: 1. The Basics](https://github.com/chylex/TweetDuck/wiki/Plugins:-1.-The-Basics) page.
+This page contains information about the **Plugins** window and details about the official plugins. If you're looking to create a plugin, start with the [Plugins: 1. The Basics](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-1.-The-Basics) page.
 
 # Managing Plugins
 To view the Plugins window, right-click anywhere and select **Plugins**. The opened window has a list of all available plugins and information about them. Use the tabs on top to switch between Official plugins and Custom (non-official) plugins.
