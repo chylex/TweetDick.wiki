@@ -94,56 +94,9 @@ Columns also have an option to enable **Sound notifications**, which can also be
 ***
 
 # Advanced
-* Additional options are available in **Settings -> Advanced**
-  * **Hardware Acceleration** can be toggled in case there are issues with display or drivers
-  * **Clear Cache** displays how many MB the cache is using, and allows clearing it on exit
-  * **Edit CEF Arguments** open a text input window that allows configuring the console arguments for Chromium Embedded Framework
-  * **Edit CSS** opens a text input window that allows custom CSS to be injected into browser and notification windows (there are several examples in the [wiki](https://github.com/chylex/TweetDuck/wiki))
-  * **Restart** buttons allow restarting TweetDuck, with customizable command line arguments (see below)
-  * **Open Program Folder** opens the installation folder
-  * **Open Data Folder** opens the current data folder
-  * Program settings, login session, and plugin data can be exported and imported using the **Export/Import Profile** button
-
-***
-
-### Command Line Arguments
-* `-log` enables logging of JavaScript console into a `debug.txt` file in the data folder
-* `-datafolder <path>` allows changing the storage folder for configuration and cache
-  * if the path is a plain folder name, it will be located in `AppData\Local\<path>`
-  * if the path is an absolute path to a folder, the storage folder will be set the exact path (any environment variables such as `%LOCALAPPDATA%` are automatically expanded)
-* `-locale <code>` sets the UI and spell check locale (uses a two letter language code)
-* `-debugupdates` allows the update system to detect pre-releases
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation:-4.-Advanced)
 
 ***
 
 # Plugins
-TweetDuck comes with plugin support, including several official plugins. Some of the official plugins are disabled by default, and need to be enabled manually if the user wants their functionality.
-
-* **Plugins** can be enabled, disabled, and reloaded directly in the app
-
-***
-
-### Emoji keyboard
-* Adds a button that brings up an emoji picker in the New Tweet drawer
-
-### Edit layout & design
-* Adds new layout and design configuration, which can be accessed via **Settings - Edit layout & design**
-* Includes fully customizable column width, font size, and avatar shape
-* Improves colors and contrast of some elements based on the selected theme
-* Also has options to move and hide tweet actions, revert reply style, tweak scroll bar borders, and other
-
-### Clear columns
-* Adds buttons and keyboard shortcuts to quickly clear columns
-* Hold Shift when clicking or using a keyboard shortcut to restore the column instead
-
-### Custom reply account
-* Allows customizing the automatically selected reply account per column
-* Contains an expansive configuration, which can be both configured to a specific account or preset (such as the account used to log in, or keeping the last selected account), but also supports a custom script to determine the account per column
-
-### Polls in timelines
-* Experimental plugin that adds poll results directly into timelines, as opposed to having to click each tweet
-
-### Revert TweetDeck design changes
-* Individually configurable options to revert and tweak TweetDeck design changes
-* Moves action menu to the right and hides it by default
-* Reverts interactive texts around tweets (such as 'Details' or 'Conversation')
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation:-3.-Plugins)
