@@ -43,4 +43,10 @@ The following items can be configured:
 
 ### Templates
 
+Adds a templating system to make tweeting easier. Click **Manage templates** in the **New Tweet** drawer to open a dialog where you can edit and use templates. Click **New Template** to open the template editor.
+
+After creating a template, it will show up in the list and you can click the pencil icon to edit, cross icon to delete, or click its name to apply the template. If you hold Shift when applying a template, it will be added to the end of the tweet contents; otherwise, the tweet contents are replaced.
+
+Templates also support **tokens**, which are special keywords that allow setting the cursor position and selection after applying the template, or loading text from a website (for example a public API). List of tokens can be viewed under the **Advanced** button when creating/editing a template.
+
 TODO
