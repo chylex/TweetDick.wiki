@@ -26,17 +26,17 @@ Adds a heart button in the **New Tweet** drawer, which opens a list of Twitter e
 Adds lots of additional visual TweetDeck customization. You can access the options via **Settings -> Edit layout & design**, including default TweetDeck settings such as theme, font size, and column width.
 
 The following items can be configured:
-* Theme
+* **Theme**
   * Light / Dark
-* Font size
+* **Font size**
   * Multiple presets
   * Custom size
-* Column width
+* **Column width**
   * Fixed width, including custom width
   * Dynamic width to show a set amount of columns on the screen
-* Avatar shape
+* **Avatar shape**
   * 4 levels between a square and a circle
-* Reverting to old design
+* **Reverting to old design**
   * Tweet actions are hidden by default, and can be moved to the right side
   * Option to revert the icon design and reply style
   * Various color design improvements
@@ -45,22 +45,22 @@ The following items can be configured:
 
 Adds a templating system to make tweeting easier. Click **Manage templates** in the **New Tweet** drawer to open a dialog where you can edit and use templates. Click **New Template** to open the template editor.
 
-After creating a template, it will show up in the list and you can click the pencil icon to edit, cross icon to delete, or click its name to apply the template. If you hold Shift when applying a template, it will be added to the end of the tweet contents; otherwise, the tweet contents are replaced.
+After creating a template, it will show up in the list and you can click the pencil icon to edit, cross icon to delete, or click its name to apply the template. If you hold `Shift` when applying a template, it will be added to the end of the tweet contents; otherwise, the tweet contents are replaced.
 
 Templates also support **tokens**, which are special keywords that allow setting the cursor position and selection after applying the template, or loading text from a website (for example a public API). List of tokens can be viewed under the **Advanced** button when creating/editing a template.
 
 ### Clear columns
 
-Adds a quick way to clear and restore columns. Each column has a droplet icon that clears that column when clicked, or restores it when clicked while holding Shift. The left side menu has a **Clear columns** button that works the same way, but applies to all columns at once.
+Adds a quick way to clear and restore columns. Each column has a droplet icon that clears that column when clicked, or restores it when clicked while holding `Shift`. The left side menu has a **Clear columns** button that works the same way, but applies to all columns at once.
 
 The plugin also adds keyboard shortcuts:
-* [1-9] + Del
+* `[1-9] + Del`
   * Clears a single column
-* [1-9] + Shift + Del
+* `[1-9] + Shift + Del`
   * Restores a single column
-* Alt + Del
+* `Alt + Del`
   * Clears all columns
-* Alt + Shift + Del
+* `Alt + Shift + Del`
   * Restores all columns
 
 ### Custom reply account
