@@ -17,13 +17,17 @@ Some plugins also have a **Configure** button. Clicking it will open the plugin'
 
 # Official Plugins
 
+### Emoji keyboard
+
+Adds a heart button in the **New Tweet** drawer, which opens a list of Twitter emoji. You can search for emoji in the list, and change the skin tone modifier for emoji that support it. Click an emoji icon to insert it at the cursor position.
+
 ### Edit layout & design
 
 This plugin adds lots of additional visual TweetDeck customization. You can access the options via **Settings -> Edit layout & design**, including default TweetDeck settings such as theme, font size, and column width.
 
 The following items can be configured:
 * Theme
-  * Light, dark
+  * Light / Dark
 * Font size
   * Multiple presets
   * Custom size
@@ -36,3 +40,7 @@ The following items can be configured:
   * Tweet actions are hidden by default, and can be moved to the right side
   * Option to revert the icon design and reply style
   * Various color design improvements
+
+### Templates
+
+TODO
