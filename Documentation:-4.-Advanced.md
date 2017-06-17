@@ -1,7 +1,16 @@
+# Advanced Options
+Right-click anywhere, and select **Options -> Advanced** to get access to advanced options. Some are explained in  greater detail below, the other options are:
+* **Hardware Acceleration**
+  * Improves performance by utilizing the GPU, but causes visual glitches on some systems
+* **Clear Cache**
+  * TweetDuck saves resources such as images and scripts into cache, so that it doesn't have to re-download them every time
+  * Cache can use several hundred megabytes on your system drive, so it's useful to clear it every once in a while
+* TODO
+
 # Editing CSS
 It is possible to customize the style of both the browser and the notification windows using CSS. To do that, right-click anywhere, select **Options -> Advanced**, and click **Edit CSS**. Browser styles are applied as you type, so you can see the result immediately.
 
-You can use **Chrome Dev Tools** to see TweetDeck's sources and layout, which will help you create the custom CSS. Dev Tools can be enabled by downloading [devtools_resources.pak](https://github.com/chylex/TweetDuck/raw/master/bld/Resources/devtools_resources.pak), placing the file in the program folder, and restarting TweetDuck. Then you can right-click into the browser and notification windows (including the example notification in **Options -> Notifications**), and select **Open dev tools**.
+You can use **Chrome Dev Tools** to see TweetDeck's sources and layout, which will help you create the custom CSS. Dev Tools can be enabled by downloading [devtools_resources.pak](https://github.com/chylex/TweetDuck/raw/master/bld/Resources/devtools_resources.pak), placing the file in the program folder, and restarting TweetDuck. Then right-click in the browser or notification window (you can use the example notification in **Options -> Notifications**), and select **Open dev tools**.
 
 # Command Line Arguments
 * `-log` enables logging of JavaScript console into a `debug.txt` file in the data folder
