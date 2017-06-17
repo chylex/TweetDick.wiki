@@ -1,22 +1,20 @@
 # Advanced Options
 Right-click anywhere, and select **Options -> Advanced** to get access to advanced options:
 
-***
-
 * **Hardware Acceleration**
   * Improves performance by utilizing the GPU, but causes visual glitches on some systems
 * **Clear Cache**
   * TweetDuck saves resources such as images and scripts into cache, so that it doesn't have to re-download them every time
   * Cache can use several hundred megabytes on your system drive, so it's useful to clear it every once in a while
 
-***
+###
 
 * **Edit CEF Arguments**
   * See [Chromium Arguments](#chromium-arguments)
 * **Edit CSS**
   * See [Editing CSS](#editing-css)
 
-***
+###
 
 * **Open Program Folder**
   * Opens the installation folder, usually `C:\Program Files (x86)\TweetDuck`
@@ -27,7 +25,7 @@ Right-click anywhere, and select **Options -> Advanced** to get access to advanc
 * **Restart with Arguments**
   * See [Command Line Arguments](#command-line-arguments)
 
-***
+###
 
 * **Export/Import Profile**
   * Allows saving program options, login session, and/or plugin data into a file that can be used as a backup, or to transfer TweetDuck settings to another computer
