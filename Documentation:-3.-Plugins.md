@@ -65,4 +65,14 @@ The plugin also adds keyboard shortcuts:
 
 ### Custom reply account
 
-Allows customizing which account is automatically selected when replying to tweets. TODO
+Allows customizing which account is automatically selected when replying to tweets. This plugin has a configuration file where you can use a preset, or create a JavaScript function that returns which account to use based on the column where the reply was triggered.
+
+The available presets are:
+* `#preferred` for the preferred TweetDeck account (the one used to log into TweetDeck)
+* `#last` for the account that was selected last time
+* `#default` for default TweetDeck behavior
+* `@myAccount` for an exact account handle
+
+### Polls in timelines
+
+Experimental plugin that adds poll results into timelines, without having to click individual tweets. The polls do not display in some cases, the plugin is still in development.
