@@ -10,9 +10,6 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 * **Duration**
   * Changes how long notifications display for, using *milliseconds per character* units to make tweets with lots of text display for longer amounts of time
   * Use the timer bar to judge whether you have enough time to comfortably read the example notification
-
-###
-
 * **Display Column Name**
   * Includes type of the column in the window title (for example: `TweetDuck - Home`)
 * **Display Notification Timer**
@@ -20,11 +17,11 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 * **Timer Counts Down**
   * If the timer bar is enabled, it drains instead of filling up
 * **Skip On Link Click**
-  * Closes the notification (or skips to the next tweet if available) when a link in the notification is clicked
+  * Closes the notification (or skips to the next tweet if available) when you click a link in the notification
 * **Non-Intrusive Popups**
-  * Prevents notifications from appearing if the user is active and the notification window would appear above the cursor, to prevent accidental clicks
+  * Prevents notifications from appearing when you're actively using the computer and the notification window would appear above the cursor, to prevent accidental clicks
 * **Pause When Idle**
-  * Sets how much time the user has to be idle for notifications to be paused; they will be resumed once the user becomes active again
+  * Sets how much time the computer has to be idle for notifications to be paused; once paused, notifications will resume once you become active (move the mouse or press a key)
 
 TODO?
 
