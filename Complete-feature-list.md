@@ -20,31 +20,9 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 
 ***
 
-### Desktop Notifications
-Each column can be configured to display **Desktop pop-up notifications** by ticking the box in **Alerts** section in the settings of each column. The notifications are highly configurable in the app settings.
+### Notifications
 
-* The window title contains the amount of remaining tweets if there are more than one, and can also display the **column name** if enabled in the Settings
-* The window has a **timer** bar that counts down and cycles though the tweets one by one
-  * The bar can be configured to be hidden, or count up instead of down
-  * The timer speed is customizable, and is based on the amount of characters in the tweet
-* The position of the window can be set to several presets (set which screen they should display on, which corner of the screen, and how far from the corner), or use a **Custom** setting and move the window manually
-* There is an option to avoid notifications from showing if the cursor is in the way, and to pause notifications when idle
-* Long notifications can be scrolled using the mouse wheel (the window does not have to be focused as long as the cursor is above it)
-* Right-clicking anywhere in the notification window brings up a **context menu**
-  * **Skip tweet** goes to the next tweet in the queue, or hides the window if there are no more tweets left
-  * **Freeze** pauses the timer bar
-  * You can easily **Copy tweet address** and **Copy quoted tweet address**
-* **Special mouse buttons** can be used over the notification window
-  * The **forward** button skips the current tweet
-  * The **back** button closes the notification window
-
-***
-
-### Sound Notifications
-Columns also have an option to enable **Sound notifications**, which can also be configured in the app settings.
-
-* By default, TweetDeck has a default notification sound which can be replaced with a custom sound file
-* All major formats (including `.mp3`, `.wav`, `.wma`, and many others) are supported if Windows Media Player is available on the system (if not, the app can only play most `.wav` files, unless they use special codecs)
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications)
 
 ***
 
