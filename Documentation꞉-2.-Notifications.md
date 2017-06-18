@@ -4,4 +4,6 @@ Each TweetDeck column can be configured to have [desktop](#desktop-notifications
 TODO
 
 # Sound Notifications
-TODO
+TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. Clicking **Reset** will return back to the default sound effect.
+
+Note: Windows Media Player is required to support file formats such as `mp3`, `wma`, `midi`, `aif`, and many others. If WMP is not installed, TweetDuck can only play basic `wav` files.
