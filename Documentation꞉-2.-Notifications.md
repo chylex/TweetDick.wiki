@@ -7,7 +7,26 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 * **Location**
   * Includes 4 presets for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
   * Note that the regular notification window cannot be moved to prevent accidents - to use a custom location, you have to tick **Custom** and then move the *example notification* window to the desired location
-* TODO
+* **Duration**
+  * Changes how long notifications display for, using *milliseconds per character* units to make tweets with lots of text display for longer amounts of time
+  * Use the timer bar to judge whether you have enough time to comfortably read the example notification
+
+###
+
+* **Display Column Name**
+  * Includes type of the column in the window title (for example: `TweetDuck - Home`)
+* **Display Notification Timer**
+  * Toggles the blue timer bar on the bottom
+* **Timer Counts Down**
+  * If the timer bar is enabled, it drains instead of filling up
+* **Skip On Link Click**
+  * Closes the notification (or skips to the next tweet if available) when a link in the notification is clicked
+* **Non-Intrusive Popups**
+  * Prevents notifications from appearing if the user is active and the notification window would appear above the cursor, to prevent accidental clicks
+* **Pause When Idle**
+  * Sets how much time the user has to be idle for notifications to be paused; they will be resumed once the user becomes active again
+
+TODO?
 
 # Sound Notifications
 TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. Clicking **Reset** will return back to the default sound effect.
