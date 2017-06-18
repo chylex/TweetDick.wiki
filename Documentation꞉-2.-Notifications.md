@@ -23,7 +23,21 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 * **Pause When Idle**
   * Sets how much time the computer has to be idle for notifications to be paused; once paused, notifications will resume once you become active (move the mouse or press a key)
 
-TODO?
+### Context Menu
+Right-click the notification window to display the following options:
+* **Skip tweet**
+  * Skips the current notification and displays the next one, or closes the window if there aren't any more notifications
+* **Freeze**
+  * Pauses/unpauses the timer
+* **Copy tweet address** & **Copy quoted tweet address**
+  * Copies the link to clipboard
+* Other options are available when clicking links, images, or user accounts (TODO link to UI page)
+
+### Tips
+* If the notification is tall and has a scroll bar, you can use the scroll wheel without clicking the window
+* If your mouse supports extra buttons, you can use them over the notification window:
+  * Press **forward** to skip the current notification
+  * Press **back** to skip all queued up notifications and close the window
 
 # Sound Notifications
 TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. Clicking **Reset** will return back to the default sound effect.
