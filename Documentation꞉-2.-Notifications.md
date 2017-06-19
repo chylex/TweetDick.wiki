@@ -26,7 +26,7 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 ### Context Menu
 Right-click the notification window to display the following options:
 * **Skip tweet**
-  * Skips the current notification and displays the next one, or closes the window if there aren't any left
+  * Displays the next notification, or closes the window if there aren't any notifications left
 * **Freeze**
   * Pauses/unpauses the timer
 * **Copy tweet address** & **Copy quoted tweet address**
