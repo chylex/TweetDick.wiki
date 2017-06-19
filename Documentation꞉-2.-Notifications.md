@@ -28,7 +28,7 @@ Right-click the notification window to display the following options:
 * **Skip tweet**
   * Displays the next notification, or closes the window if there aren't any notifications left
 * **Freeze**
-  * Pauses/unpauses the timer
+  * Pauses or unpauses the timer
 * **Copy tweet address** / **Copy quoted tweet address**
   * Copies the appropriate link to clipboard
 
