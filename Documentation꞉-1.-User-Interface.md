@@ -33,3 +33,12 @@ Right-click the tray icon for the following options:
   * See [Notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#mute-notifications)
 * **Close**
   * Exits TweetDuck
+
+# Updates
+It's highly recommended to update TweetDuck whenever a new version is available, especially since older versions may stop working as TweetDeck keeps changing.
+
+When **Check Updates Automatically** is enabled, TweetDuck will notify you about updates within an hour of the release. You can also check for updates manually using the **Check Updates Now** button, if for example you see an announcement from the [official Twitter account](https://twitter.com/TryTweetDuck).
+
+The update notification appears in the bottom left corner. Clicking **Download** performs the update, **Dismiss** will mark that update as ignored until either a newer update comes out, or a manual check is performed.
+
+Updates are typically lightweight and only take a couple seconds, but major updates may trigger a download of the full installer which will take longer depending on your internet connection speed.
