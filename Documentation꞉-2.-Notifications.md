@@ -26,11 +26,11 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 ### Context Menu
 Right-click the notification window to display the following options:
 * **Skip tweet**
-  * Skips the current notification and displays the next one, or closes the window if there aren't any more notifications
+  * Skips the current notification and displays the next one, or closes the window if there aren't any left
 * **Freeze**
   * Pauses/unpauses the timer
 * **Copy tweet address** & **Copy quoted tweet address**
-  * Copies the link to clipboard
+  * Copies the appropriate link to clipboard
 
 When clicking links, images, or user accounts, additional context menu items are available just like in the [browser](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#context-menu).
 
