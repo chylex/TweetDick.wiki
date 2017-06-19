@@ -6,7 +6,17 @@ The main window which displays the TweetDeck website is referred to as the **bro
 TweetDuck adds a large amount of improvements to the TweetDeck website itself to give you a much better experience compared to the original client or using a regular browser.
 
 ### Improvements
-* TODO
+* Press `Ctrl+V` when writing a tweet, reply, or DM to **paste an image from the clipboard**
+* If your mouse supports extra buttons, you can use them for easier navigation:
+  * Press **forward** to open the hovered tweet (unlike a regular click, this will not trigger links)
+  * Press **back** to close modal dialogs or return back to timeline (press back when hovering an opened column to return to timeline, or elsewhere to return all columns to timeline)
+* If you want to restore a cleared column, hold `Shift` with column preferences open to turn the **Clear** button into a **Restore** button
+
+Many other improvements and features are also added by [official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins), such as:
+* [Emoji keyboard](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#emoji-keyboard)
+* [Templates](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#templates)
+* [Design & layout customization](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)
+* and more...
 
 ### Notes
 * Since TweetDuck is based on a browser engine, you can use many browser keyboard shortcuts, including:
@@ -20,7 +30,7 @@ TweetDuck adds a large amount of improvements to the TweetDeck website itself to
 # Context Menu
 Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element.
 
-Besides the typical browser context items (such as **Open image in browser**, **Save image as...**, **Copy image address** for images), there are additional TweetDeck-specific contexts for convenience.
+Besides the typical browser context items (such as **Open image in browser**, **Save image as...**, **Copy image address** for images), there are additional TweetDeck-specific contexts for convenience. Also note that when copying links, TweetDuck will copy the direct link instead of the `t.co` shortener link.
 
 ### Tweets
 Right-click anywhere inside a tweet or a [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) for the following items:
