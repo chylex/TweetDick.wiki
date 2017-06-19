@@ -49,4 +49,4 @@ When clicking links, images, or user accounts, additional context menu items are
 # Sound Notifications
 TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. Clicking **Reset** will return back to the default sound effect.
 
-Note: Windows Media Player is required to support file formats such as `mp3`, `wma`, `midi`, `aif`, and many others. If Windows Media Player is not installed, TweetDuck can only play basic `wav` files. You can test whether the file can be played using the **Play** button.
+> Note: Windows Media Player is required to support file formats such as `mp3`, `wma`, `midi`, `aif`, and many others. If Windows Media Player is not installed, TweetDuck can only play basic `wav` files. You can test whether the file can be played using the **Play** button.
