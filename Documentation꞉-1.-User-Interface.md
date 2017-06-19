@@ -11,6 +11,7 @@ TweetDuck adds a large amount of improvements to the TweetDeck website itself to
   * Press **forward** to open the hovered tweet (unlike a regular click, this will not trigger links)
   * Press **back** to close modal dialogs or return back to timeline (press back when hovering an opened column to return to timeline, or elsewhere to return all columns to timeline)
 * If you want to restore a cleared column, hold `Shift` with column preferences open to turn the **Clear** button into a **Restore** button
+* Fixed many visual and functional issues TweetDeck keeps having
 
 Many other improvements and features are also added by [official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins), such as:
 * [Emoji keyboard](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#emoji-keyboard)
