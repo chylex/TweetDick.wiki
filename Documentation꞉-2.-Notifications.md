@@ -33,8 +33,8 @@ Right-click the notification window to display the following options:
   * Copies the link to clipboard
 * Other options are available when clicking links, images, or user accounts (TODO link to UI page)
 
-### Tips
-* If the notification is tall and has a scroll bar, you can use the scroll wheel without clicking the window
+### Tips & Tricks
+* If the notification has a scroll bar, you can use the scroll wheel without clicking the window
 * If your mouse supports extra buttons, you can use them over the notification window:
   * Press **forward** to skip the current notification
   * Press **back** to skip all queued up notifications and close the window
