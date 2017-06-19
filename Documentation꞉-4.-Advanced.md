@@ -50,4 +50,4 @@ You can apply these manually (by editing the desktop shortcut for example), or r
 # Chromium Arguments
 TweetDuck is based on **Chromium Embedded Framework**. To edit arguments used for the browser process, right-click anywhere, select **Options -> Advanced**, and click **Edit CEF Arguments**.
 
-You can find a list of arguments on [peter.sh](http://peter.sh/experiments/chromium-command-line-switches) but keep in mind that none of them are officially supported - some arguments will not have any effect, and some may break TweetDuck. If you want to experiment anyways, type the arguments exactly as you see them on the website, separated by spaces or new lines.
+You can find a list of arguments on [peter.sh](http://peter.sh/experiments/chromium-command-line-switches) but keep in mind that none of them are officially supported - some arguments will not have any effect, and some may break TweetDuck. If you want to experiment anyways, type the arguments exactly as you see them on the website separated by spaces or new lines.
