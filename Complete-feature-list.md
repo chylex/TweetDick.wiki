@@ -59,16 +59,6 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 
 ***
 
-### Miscellaneous
-* TweetDuck is based on the **Chromium Embedded Framework**, and lets you use many features from Chrome but also tweaks others
-  * Copying text from the website will automatically strip custom formatting (with the exception of links)
-  * Hold **Alt** if you want to select text from links or other interactive elements
-  * Hold **Ctrl** or use the **middle mouse button** when clicking on special links (such as account names) to open them in your browser instead
-* You can change the **Zoom** level in the Settings, which affects the main window, notifications, and screenshots
-* TweetDuck only supports videos that use free and open formats (such as YouTube videos), unsupported video formats show a red play button and open in the browser when clicked on
-
-***
-
 # Advanced
 [Moved](https://github.com/chylex/TweetDuck/wiki/Documentation꞉-4.-Advanced)
 
