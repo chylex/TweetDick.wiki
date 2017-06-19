@@ -18,19 +18,47 @@ TweetDuck adds a large amount of improvements to the TweetDeck website itself to
   * **Blue play icon** indicates supported videos (such as YouTube), **red play icon** indicates unsupported videos that will be opened in your main browser when clicked
 
 # Context Menu
-Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element:
-* TODO
-* (always visible)
-  * **Reload browser**
-    * Reloads the TweetDeck website
-  * **Mute notifications**
-    * See [Notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#mute-notifications)
-  * **Options**
-    * See [Options](#options)
-  * **Plugins**
-    * See [Plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins)
-  * **About TweetDuck**
-    * Displays information about TweetDuck with external links
+Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element.
+
+### Links
+Right-click a link for the following items:
+* **Open link in browser**
+* **Copy link address**
+
+### Images
+Right-click an image for the following items:
+* **Open image in browser**
+* **Save image as...**
+* **Copy image address**
+
+### Tweets
+Right-click anywhere inside a tweet for the following items:
+* **Open tweet in browser**
+* **Copy tweet address**
+* **Screenshot tweet to clipboard**
+
+If the tweet contains a quote, these items are also available:
+* **Open quoted tweet in browser**
+* **Copy quoted tweet address**
+
+### User Accounts
+Right-click a user account (avatar or a link) for the following items:
+* **Open account in browser**
+* **Copy account address**
+* **Copy account username**
+
+### Other
+These items are always available:
+* **Reload browser**
+  * Reloads the TweetDeck website
+* **Mute notifications**
+  * See [Notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#mute-notifications)
+* **Options**
+  * See [Options](#options)
+* **Plugins**
+  * See [Plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins)
+* **About TweetDuck**
+  * Displays information about TweetDuck with external links
 
 # Options
 Right-click anywhere and select **Options** to configure TweetDuck. This page only includes the **General** tab, the other tabs are covered in other parts of the documentation.
