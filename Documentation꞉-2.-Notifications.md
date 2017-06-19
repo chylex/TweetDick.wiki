@@ -31,7 +31,8 @@ Right-click the notification window to display the following options:
   * Pauses/unpauses the timer
 * **Copy tweet address** & **Copy quoted tweet address**
   * Copies the link to clipboard
-* Other options are available when clicking links, images, or user accounts (TODO link to UI page)
+
+When clicking links, images, or user accounts, additional context menu items are available just like in the [browser](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#context-menu).
 
 ### Tips & Tricks
 * If the notification has a scroll bar, you can use the scroll wheel without clicking the window
