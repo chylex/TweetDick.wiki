@@ -5,17 +5,32 @@ The main window which displays the TweetDeck website is referred to as the **bro
 # TweetDeck
 TweetDuck adds a large amount of improvements to the TweetDeck website itself to give you a much better experience compared to the original client or using a regular browser.
 
+### Improvements
+* TODO
+
 ### Notes
 * Since TweetDuck is based on a browser engine, you can use many browser keyboard shortcuts, including:
-  * Hold `Alt` to select text from links or other interactive elements without triggering them
   * Hold `Ctrl` or use the middle mouse button to open special links in your main browser
+  * Hold `Alt` to select text from links or other interactive elements without triggering them
   * When copying text from a browser, it is common that pasting it into a rich text editor retains all text formatting; for convenience, TweetDuck will only retain links and strip all other formatting
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
 * Twitter uses MP4 videos for "GIFs", which are not supported in TweetDuck due to licensing
   * **Blue play icon** indicates supported videos (such as YouTube), **red play icon** indicates unsupported videos that will be opened in your main browser when clicked
 
 # Context Menu
-Right-click inside the browser window to open the context menu. TODO
+Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element:
+* TODO
+* (always visible)
+  * **Reload browser**
+    * Reloads the TweetDeck website
+  * **Mute notifications**
+    * See [Notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#mute-notifications)
+  * **Options**
+    * See [Options](#options)
+  * **Plugins**
+    * See [Plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins)
+  * **About TweetDuck**
+    * Displays information about TweetDuck with external links
 
 # Options
 Right-click anywhere and select **Options** to configure TweetDuck. This page only includes the **General** tab, the other tabs are covered in other parts of the documentation.
