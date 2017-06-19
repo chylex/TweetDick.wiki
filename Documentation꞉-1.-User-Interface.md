@@ -8,7 +8,7 @@ TweetDuck adds a large amount of improvements to the TweetDeck website itself to
 ### Notes
 * Since TweetDuck is based on a browser engine, you can use many browser keyboard shortcuts, including:
   * Hold `Alt` to select text from links or other interactive elements without triggering them
-  * Hold `Ctrl` or use the middle mouse button to force links to be opened in your main browser
+  * Hold `Ctrl` or use the middle mouse button to open special links in your main browser
   * When copying text from a browser, it is common that pasting it into a rich text editor retains all text formatting; for convenience, TweetDuck will only retain links and strip all other formatting
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
 * Twitter uses MP4 videos for "GIFs", which are not supported in TweetDuck due to licensing
