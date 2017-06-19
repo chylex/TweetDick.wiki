@@ -1,4 +1,6 @@
-TweetDuck is a highly customizable desktop client for [TweetDeck](https://tweetdeck.twitter.com), based on the discontinued official client. After installing and launching TweetDuck for the first time, you will be asked to login with your Twitter account. The main window which displays the Twitter or TweetDeck website is referred to as the **browser window**.
+TweetDuck is a highly customizable desktop client for [TweetDeck](https://tweetdeck.twitter.com), based on the discontinued official client. After installing and launching TweetDuck for the first time, you will be asked to login with your Twitter account.
+
+The main window which displays the TweetDeck website is referred to as the **browser window** in the documentation.
 
 TODO
 
