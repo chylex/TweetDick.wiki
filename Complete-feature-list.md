@@ -27,9 +27,8 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 ### Updates
-* The update notification system displays a small pop-up in the main window whenever there is an update available
-  * You can download and install the update within TweetDuck, or dismiss the update which will hide it until another update is released
-  * Automatic update checking is an option in **Settings -> General**, you can also check updates manually there
+
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface)
 
 ***
 
@@ -55,9 +54,8 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 ### System Tray
-* There is a variety of settings for the Tray icon - **Disabled**, **Display Icon Only**, **Minimize to Tray**, **Close to Tray**, and **Combined** which both minimizes and closes to tray
-* If **tray highlight** is enabled, the icon changes whenever there is a new tweet in a column with any Alert enabled, and resets back to default when the TweetDuck window is opened or focused again
-* Right-clicking on the icon allows you to **Restore** or **Close** the window, and toggle **Mute Notifications**
+
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface)
 
 ***
 
