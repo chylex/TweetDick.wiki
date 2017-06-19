@@ -11,12 +11,8 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 ### Context Menu
-* Right-click anywhere in the browser window (or click **Settings -> TweetDuck** on the website) to display a global **context menu**
-  * The menu gives you access to the **Settings**, **Plugins**, and **About TweetDuck** dialogs, as well as an option to **Reload browser** and toggle **Mute notifications**
-* Right-click on a tweet to display the **Open tweet in browser** and **Copy tweet address** items (plus ones for quoted tweet if there is one), and a **Screenshot tweet to clipboard** option which takes a screenshot of the full tweet
-* Right-click on a link to display the **Open link in browser** and **Copy link address** items
-* Right-click on an account link to display the **Open account in browser**, **Copy account address**, and **Copy account username** items
-* Right-click on an image to display the **Open image in browser**, **Save image as...**, and **Copy image address** items
+
+[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#context-menu)
 
 ***
 
@@ -33,15 +29,12 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 ### TweetDeck Improvements
-* Hovering over **shortened links** expands them, or displays a tooltip (configurable)
 * Copying links bypasses the `t.co` shortener
 * **Images** can be pasted **directly** from clipboard when writing a tweet
 * **Special mouse buttons** can be used for easier navigation
   * The **forward** button opens the hovered tweet
   * The **back** button closes modal dialogs, and allows quick returning back to timeline if a tweet is opened (either the hovered column, or all at once if none is hovered)
-* Swapped the Shift key functionality when selecting accounts, so that clicking on an account selects only that account, and holding Shift allows toggling individual accounts (can be toggled in the settings)
 * Holding Shift with column settings open turns the Clear button into a **Restore** button
-* Disabled TweetDeck's realtime metrics system
 * Fixed a bug where **Scheduled** tweets often wouldn't immediately display in the column
 * Fixed a bug where tooltips for column header icons would not show if the mouse was not directly over the icon
 * Fixed cut off account names and Verified badges
