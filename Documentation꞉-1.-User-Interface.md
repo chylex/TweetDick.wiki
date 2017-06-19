@@ -7,7 +7,24 @@ TODO
 # Options
 Right-click anywhere and select **Options** to configure TweetDuck. This page only includes the **General** tab, the other tabs are covered in other parts of the documentation.
 
-TODO
+* **Expand Links When Hovered**
+  * When hovering over a shortened link, it will be expanded to reveal the full URL
+  * If disabled, a tooltip is displayed instead
+* **Shift Selects Multiple Accounts**
+  * When selecting accounts in **New Tweet** or when retweeting, click an account to select only that account, or hold `Shift` and click to select multiple accounts
+  * If disabled, this behavior is reversed to how TweetDeck works by default, i.e. click to select multiple accounts, hold `Shift` and click to select one account
+* **Enable Spell Check**
+  * Toggles spell check when writing tweets
+  * The default dictionary is English; if you want to use a different language, change the [locale](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-4.-Advanced#command-line-arguments)
+* **Zoom**
+  * Changes the zoom level in the browser window to a value between 50% and 200%
+
+###
+
+* **System Tray**
+  * See [System Tray](#system-tray)
+* **Updates**
+  * See [Updates](#updates)
 
 # System Tray
 TweetDuck allows you to display an icon in the system tray with some basic controls. You can pick between:
@@ -39,6 +56,6 @@ It's highly recommended to update TweetDuck whenever a new version is available,
 
 When **Check Updates Automatically** is enabled, TweetDuck will notify you about updates within an hour of the release. You can also check for updates manually using the **Check Updates Now** button, if for example you see an announcement from the [official Twitter account](https://twitter.com/TryTweetDuck).
 
-The update notification appears in the bottom left corner. Clicking **Download** performs the update, **Dismiss** will mark that update as ignored until either a newer update comes out, or a manual check is performed.
+The update notification appears in the bottom left corner. Clicking **Download** performs the update, **Dismiss** will mark that update as ignored until a newer update comes out or a manual check is performed.
 
 Updates are typically lightweight and only take a couple seconds, but major updates may trigger a download of the full installer which will take longer depending on your internet connection speed.
