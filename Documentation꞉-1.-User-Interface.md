@@ -20,19 +20,10 @@ TweetDuck adds a large amount of improvements to the TweetDeck website itself to
 # Context Menu
 Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element.
 
-### Links
-Right-click a link for the following items:
-* **Open link in browser**
-* **Copy link address**
-
-### Images
-Right-click an image for the following items:
-* **Open image in browser**
-* **Save image as...**
-* **Copy image address**
+Besides the typical browser context items (such as **Open image in browser**, **Save image as...**, **Copy image address** for images), there are additional TweetDeck-specific contexts for convenience.
 
 ### Tweets
-Right-click anywhere inside a tweet for the following items:
+Right-click anywhere inside a tweet or a [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) for the following items:
 * **Open tweet in browser**
 * **Copy tweet address**
 * **Screenshot tweet to clipboard**
@@ -48,7 +39,7 @@ Right-click a user account (avatar or a link) for the following items:
 * **Copy account username**
 
 ### Other
-These items are always available:
+Right-clicking anywhere will always display these items:
 * **Reload browser**
   * Reloads the TweetDeck website
 * **Mute notifications**
@@ -58,7 +49,7 @@ These items are always available:
 * **Plugins**
   * See [Plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins)
 * **About TweetDuck**
-  * Displays information about TweetDuck with external links
+  * Displays information about TweetDuck with links to the [official website](https://tweetduck.chylex.com), [wiki](https://github.com/chylex/TweetDuck/wiki), and [issues](https://github.com/chylex/TweetDuck/issues)
 
 # Options
 Right-click anywhere and select **Options** to configure TweetDuck. This page only includes the **General** tab, the other tabs are covered in other parts of the documentation.
