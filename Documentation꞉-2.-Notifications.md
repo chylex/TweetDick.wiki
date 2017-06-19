@@ -1,5 +1,11 @@
 Each TweetDeck column can be configured to have [desktop](#desktop-notifications) or [sound](#sound-notifications) notifications. When a new column is created, all notifications for that column are disabled. In order to turn them on, click the 'two sliders' icon on top of the column, expand the **Preferences** section, and tick **Enable sound** and/or **Enable desktop notifications**.
 
+### Mute Notifications
+
+If you want to temporarily mute all notifications, you can right-click anywhere in the browser or on the [system tray](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#system-tray) icon, and select **Mute notifications**. This option persists when you restart TweetDuck.
+
+Desktop notifications are still queued up in the background while TweetDuck is running, and will be displayed once notifications are unmuted again.
+
 # Desktop Notifications
 Desktop/popup notifications are very similar to those of the discontinued TweetDeck client. When a new tweet comes in, a small notification window is displayed with the tweet and a timer indicated by a blue bar on the bottom. Once the bar fills up, the next tweet is displayed or the notification disappears if there are no more tweets.
 
