@@ -29,7 +29,7 @@ Right-click the notification window to display the following options:
   * Displays the next notification, or closes the window if there aren't any notifications left
 * **Freeze**
   * Pauses/unpauses the timer
-* **Copy tweet address** & **Copy quoted tweet address**
+* **Copy tweet address** / **Copy quoted tweet address**
   * Copies the appropriate link to clipboard
 
 When clicking links, images, or user accounts, additional context menu items are available just like in the [browser](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#context-menu).
