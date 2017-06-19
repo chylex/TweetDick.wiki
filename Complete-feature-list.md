@@ -3,27 +3,6 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 ***
 
 # General
-* **Settings** and **Plugins** can be opened by clicking the Settings button in TweetDeck, or by using the global context menu items described below
-* **Spell check** with an English dictionary can be enabled in the **Settings**
-* **Muting notifications** will pause both desktop and sound notifications (the option persists across restarts)
-* If the old TweetDeck is installed when running TweetDuck for the first time, you have an option to **Migrate** your account, and optionally also completely **Purge** the old installation (removed in `1.5.1`)
-
-***
-
-### Context Menu
-
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#context-menu)
-
-***
-
-### Notifications
-
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications)
-
-***
-
-### Updates
-
 [Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface)
 
 ***
@@ -43,19 +22,3 @@ TweetDuck is a highly customizable desktop client for the TweetDeck web interfac
 * Fixed DM notifications not getting triggered when the conversation is open
 * Fixed some `youtu.be` links not showing previews
 * Fixed various other (hopefully temporary) TweetDeck bugs such as broken tooltips, misaligned usernames, and other design/layout issues
-
-***
-
-### System Tray
-
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface)
-
-***
-
-# Advanced
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation꞉-4.-Advanced)
-
-***
-
-# Plugins
-[Moved](https://github.com/chylex/TweetDuck/wiki/Documentation꞉-3.-Plugins)
