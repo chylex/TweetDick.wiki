@@ -2,7 +2,7 @@ Each TweetDeck column can be configured to have [desktop](#desktop-notifications
 
 ### Mute Notifications
 
-If you want to temporarily mute all notifications, you can right-click anywhere in the browser or on the [system tray](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#system-tray) icon, and select **Mute notifications**. This option persists when you restart TweetDuck.
+If you want to temporarily mute all notifications, you can right-click anywhere in the browser or on the [system tray](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-1.-User-Interface#system-tray) icon, and select **Mute notifications**. The option persists when you restart TweetDuck.
 
 Desktop notifications are still queued up in the background while TweetDuck is running, and will be displayed once notifications are unmuted again.
 
