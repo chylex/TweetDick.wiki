@@ -9,3 +9,5 @@ If your plugin adds new elements to tweets and you want to exclude them from scr
   <p><a href="#" onclick="...">Do Awesome Stuff</a></p>
 </div>
 ```
+
+TODO: https://github.com/chylex/TweetDuck/commit/225e6b369a0a9f0b2310ee1ec08c65e91ee007d5
