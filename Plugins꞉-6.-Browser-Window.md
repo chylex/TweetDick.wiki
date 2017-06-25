@@ -10,4 +10,18 @@ If your plugin adds new elements to tweets and you want to exclude them from scr
 </div>
 ```
 
-TODO: https://github.com/chylex/TweetDuck/commit/225e6b369a0a9f0b2310ee1ec08c65e91ee007d5
+### Theme
+You can easily detect the current TweetDeck theme from the `data-td-theme` attribute on the `<html>` element. The values can be `light`, `dark`, or possibly another value a plugin may insert into it.
+
+The intended use is to make CSS creation easier. Here is an example that changes a color based on the theme:
+
+```js
+this.css = window.TDPF_createCustomStyle(this);
+this.css.insert("html[data-td-theme='dark'] .quoted-tweet .td-timeline-poll { color: #e1e8ed; }");
+```
+
+You can also check the value using JavaScript. Keep in mind that the attribute will only be available after TweetDeck has loaded, so the following code should only be used inside your plugin's `ready()` method!
+
+```js
+var currentTheme = document.documentElement.getAttribute("data-td-theme");
+```
