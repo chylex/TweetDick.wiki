@@ -1,7 +1,7 @@
 Here is a collection of useful features and tips for `browser.js`.
 
 ### Theme `1.8.1`
-You can easily detect the current TweetDeck theme from the `data-td-theme` attribute on the `<html>` element. The values can be `light`, `dark`, or possibly another value a plugin may insert into it.
+You can easily detect the current TweetDeck theme from the `data-td-theme` attribute on the `<html>` element. The values can be `light`, `dark`, or another value a plugin may insert into it.
 
 The intended use is to make CSS creation easier. Here is an example that changes a color based on the theme:
 
