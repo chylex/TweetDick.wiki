@@ -123,6 +123,6 @@ It's highly recommended to update TweetDuck whenever a new version is available,
 
 When **Check Updates Automatically** is enabled, TweetDuck will notify you about updates within an hour of the release. You can also check for updates manually using the **Check Updates Now** button, if for example you see an announcement from the [official Twitter account](https://twitter.com/TryTweetDuck).
 
-The update notification appears in the bottom left corner. Clicking **Download** performs the update, **Dismiss** will mark that update as ignored until a newer update comes out or a manual check is performed.
+The update notification appears in the bottom left corner. Clicking **Update now** performs the update, **Remind me later** hides the update until TweetDuck is reloaded, and **Ignore this update** will stop notifying you until a newer update comes out or a manual check is performed.
 
 Updates are typically lightweight and only take a couple seconds, but major updates may trigger a download of the full installer which will take longer depending on your internet connection speed.
