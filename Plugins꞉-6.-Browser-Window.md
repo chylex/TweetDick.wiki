@@ -1,16 +1,6 @@
 Here is a collection of useful features and tips for `browser.js`.
 
-### Screenshot Exclusion `1.7`
-If your plugin adds new elements to tweets and you want to exclude them from screenshots, add the `td-screenshot-remove` class to the parent element. For example:
-
-```html
-<div class="td-screenshot-remove">
-  <p>My Advanced Tweet Functionality</p>
-  <p><a href="#" onclick="...">Do Awesome Stuff</a></p>
-</div>
-```
-
-### Theme
+### Theme `1.8.1`
 You can easily detect the current TweetDeck theme from the `data-td-theme` attribute on the `<html>` element. The values can be `light`, `dark`, or possibly another value a plugin may insert into it.
 
 The intended use is to make CSS creation easier. Here is an example that changes a color based on the theme:
@@ -30,4 +20,14 @@ You can also check the value using JavaScript. Keep in mind that the attribute w
 
 ```js
 var currentTheme = document.documentElement.getAttribute("data-td-theme");
+```
+
+### Screenshot Exclusion `1.7`
+If your plugin adds new elements to tweets and you want to exclude them from screenshots, add the `td-screenshot-remove` class to the parent element. For example:
+
+```html
+<div class="td-screenshot-remove">
+  <p>My Advanced Tweet Functionality</p>
+  <p><a href="#" onclick="...">Do Awesome Stuff</a></p>
+</div>
 ```
