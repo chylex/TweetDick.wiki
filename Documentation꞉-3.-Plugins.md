@@ -3,7 +3,7 @@ TweetDuck comes with an extensive plugin support, including several official plu
 This page contains information about the **Plugins** window and details about the official plugins. If you're looking to create a plugin, start with the [Plugins: 1. The Basics](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-1.-The-Basics) page.
 
 # Managing Plugins
-To view the Plugins window, right-click anywhere and select **Plugins**. The opened window has a list of all available plugins and information about them. Use the tabs on top to switch between Official plugins and Custom (non-official) plugins.
+To view the Plugins window, right-click anywhere and select **Plugins**. The opened window has a list of all available plugins and information about them, including a color-coded bar to easily distinguish between official and custom plugins.
 
 ### Installing a Plugin
 If you downloaded an unofficial plugin (usually an archive with a folder in it), click **Open Plugin Folder** and extract the archive contents into it (for example, if the archive is called `plugin.zip` and contains a folder called `plugin`, copy that folder into the plugin folder). Finally, click **Reload All** to refresh plugins and reload TweetDeck. New plugins will be automatically enabled.
