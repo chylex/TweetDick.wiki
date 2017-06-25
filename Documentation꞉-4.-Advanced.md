@@ -1,6 +1,17 @@
 # Advanced Options
 Right-click anywhere, and select **Options -> Advanced** to get access to advanced options:
 
+* **Open Program Folder**
+  * Opens the installation folder, usually `C:\Program Files (x86)\TweetDuck`
+* **Open Data Folder**
+  * Opens the data storage folder, usually `C:\Users\<user>\AppData\Local\TweetDuck`
+* **Restart the Program**
+  * Restarts TweetDuck
+* **Restart with Arguments**
+  * See [Command Line Arguments](#command-line-arguments)
+
+###
+
 * **Hardware Acceleration**
   * Improves performance by utilizing the GPU, but causes visual glitches on some systems
 * **Clear Cache**
@@ -13,24 +24,6 @@ Right-click anywhere, and select **Options -> Advanced** to get access to advanc
   * See [Chromium Arguments](#chromium-arguments)
 * **Edit CSS**
   * See [Editing CSS](#editing-css)
-
-###
-
-* **Open Program Folder**
-  * Opens the installation folder, usually `C:\Program Files (x86)\TweetDuck`
-* **Open Data Folder**
-  * Opens the data storage folder, usually `C:\Users\<user>\AppData\Local\TweetDuck`
-* **Restart the Program**
-  * Restarts TweetDuck
-* **Restart with Arguments**
-  * See [Command Line Arguments](#command-line-arguments)
-
-###
-
-* **Export/Import Profile**
-  * Allows saving program options, login session, and/or plugin data into a file that can be used as a backup, or to transfer TweetDuck settings to another computer
-* **Restore Defaults**
-  * Resets program options (without affecting login session and plugins)
 
 # Editing CSS
 It is possible to customize the style of both the browser and the notification windows using CSS. To do that, right-click anywhere, select **Options -> Advanced**, and click **Edit CSS**. Browser styles are applied as you type, so you can see the result immediately.
