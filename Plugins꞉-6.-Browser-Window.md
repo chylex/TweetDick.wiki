@@ -17,7 +17,13 @@ The intended use is to make CSS creation easier. Here is an example that changes
 
 ```js
 this.css = window.TDPF_createCustomStyle(this);
-this.css.insert("html[data-td-theme='dark'] .quoted-tweet .td-timeline-poll { color: #e1e8ed; }");
+this.css.insert(`
+
+html[data-td-theme='dark'] .quoted-tweet .td-timeline-poll {
+  color: #e1e8ed;
+}
+
+`);
 ```
 
 You can also check the value using JavaScript. Keep in mind that the attribute will only be available after TweetDeck has loaded, so the following code should only be used inside your plugin's `ready()` method!
