@@ -85,6 +85,14 @@ Right-click anywhere and select **Options** to configure TweetDuck. This page on
 * **Updates**
   * See [Updates](#updates)
 
+### Managing Options
+Click **Manage Options** to open a dialog where you can:
+* **Import Profile** from a file
+* **Export Profile** into a file
+* **Restore Defaults** to reset program options
+
+Profiles can contain program options, your login session, and plugin data. You can select which of these you want to save/load when exporting and importing a profile.
+
 # System Tray
 TweetDuck allows you to display an icon in the system tray with some basic controls. You can pick between:
 * **Disabled**
