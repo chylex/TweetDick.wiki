@@ -10,24 +10,33 @@ Desktop notifications are still queued up in the background while TweetDuck is r
 Desktop/popup notifications are very similar to those of the discontinued TweetDeck client. When a new tweet comes in, a small notification window is displayed with the tweet and a timer indicated by a blue bar on the bottom. Once the bar fills up, the next tweet is displayed or the notification disappears if there are no more tweets.
 
 Many aspects of desktop notifications can be configured by right-clicking anywhere, and selecting **Options -> Notifications**. This will also display an *example notification* where you can immediately see the changes. You can configure:
-* **Location**
-  * Includes 4 presets for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
-  * Note that the regular notification window cannot be moved to prevent accidents - to use a custom location, you have to tick **Custom** and then move the *example notification* window to the desired location
-* **Duration**
-  * Changes how long notifications display for, using *milliseconds per character* units to make tweets with lots of text display for longer amounts of time
-  * Use the timer bar to judge whether you have enough time to comfortably read the example notification
+
+#### General
 * **Display Column Name**
   * Includes type of the column in the window title (for example: `TweetDuck - Home`)
+* **Skip On Link Click**
+  * Closes the notification (or skips to the next tweet if available) when you click a link in the notification
+* **Pause When Idle**
+  * Sets how much time the computer has to be idle for notifications to be paused; once paused, notifications will resume once you become active (move the mouse or press a key)
+
+#### Location
+* Includes 4 presets for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
+* Note that the regular notification window cannot be moved to prevent accidental movements - to use a custom location, you have to tick **Custom** and then move the *example notification* window to the desired location
+
+#### Timer
 * **Display Notification Timer**
   * Toggles the blue timer bar on the bottom
 * **Timer Counts Down**
   * If the timer bar is enabled, it drains instead of filling up
-* **Skip On Link Click**
-  * Closes the notification (or skips to the next tweet if available) when you click a link in the notification
+* **Duration**
+  * Changes how long notifications display for, using *milliseconds per character* units to make tweets with lots of text display for longer amounts of time
+  * Use the timer bar to judge whether you have enough time to comfortably read the example notification
+
+#### Miscellaneous
 * **Non-Intrusive Popups**
   * Prevents notifications from appearing when you're actively using the computer and the notification window would appear above the cursor, to prevent accidental clicks
-* **Pause When Idle**
-  * Sets how much time the computer has to be idle for notifications to be paused; once paused, notifications will resume once you become active (move the mouse or press a key)
+* **Scroll Speed**
+  * Changes the scroll bar speed to a percentage value between 25% and 200%
 
 ### Context Menu
 Right-click the notification window to display the following options:
