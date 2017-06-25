@@ -49,6 +49,10 @@ After creating a template, it will show up in the list and you can click the pen
 
 Templates also support **tokens**, which are special keywords that allow setting the cursor position and selection after applying the template, or loading text from a website (for example a public API). List of tokens can be viewed under the **Advanced** button when creating/editing a template.
 
+### Polls in timelines
+
+Displays poll results directly in timelines and quoted tweets until TweetDeck adds support for it. Expand a tweet with a poll to vote.
+
 ### Clear columns
 
 Adds a quick way to clear and restore columns. Each column has a droplet icon that clears that column when clicked, or restores it when clicked while holding `Shift`. The left side menu has a **Clear columns** button that works the same way, but applies to all columns at once.
@@ -72,7 +76,3 @@ The available presets are:
 * `#last` for the account that was selected last time
 * `#default` for default TweetDeck behavior
 * `@myAccount` for an exact account handle
-
-### Polls in timelines
-
-Experimental plugin that adds poll results into timelines, without having to click individual tweets. The polls do not display in some cases, the plugin is still in development.
