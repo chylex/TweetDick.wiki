@@ -32,7 +32,7 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 
 #### Location & Size
 * Includes 4 presets for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
-* Note that the regular notification window cannot be moved or resized to prevent accidental movements; to use a custom location or size, you have to tick **Custom** and then you will be able to move or resize the *example notification* window
+* Note that the regular notification window cannot be moved or resized; to use a **custom location or size**, you have to tick **Custom** and then you will be able to move or resize the *example notification* window
 * **Scroll Speed**
   * Changes the scroll bar speed to a percentage value between 25% and 200%
 
