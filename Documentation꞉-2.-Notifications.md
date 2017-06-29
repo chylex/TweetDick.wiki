@@ -16,12 +16,10 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
   * Includes type of the column in the window title (for example: `TweetDuck - Home`)
 * **Skip On Link Click**
   * Closes the notification (or skips to the next tweet if available) when you click a link in the notification
+* **Non-Intrusive Popups**
+  * Prevents notifications from appearing when you're actively using the computer and the notification window would appear above the cursor, to prevent accidental clicks
 * **Pause When Idle**
   * Sets how much time the computer has to be idle for notifications to be paused; once paused, notifications will resume once you become active (move the mouse or press a key)
-
-#### Location
-* Includes 4 presets for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
-* Note that the regular notification window cannot be moved to prevent accidental movements - to use a custom location, you have to tick **Custom** and then move the *example notification* window to the desired location
 
 #### Timer
 * **Display Notification Timer**
@@ -32,9 +30,9 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
   * Changes how long notifications display for, using *milliseconds per character* units to make tweets with lots of text display for longer amounts of time
   * Use the timer bar to judge whether you have enough time to comfortably read the example notification
 
-#### Miscellaneous
-* **Non-Intrusive Popups**
-  * Prevents notifications from appearing when you're actively using the computer and the notification window would appear above the cursor, to prevent accidental clicks
+#### Location & Size
+* Includes 4 presets for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
+* Note that the regular notification window cannot be moved or resized to prevent accidental movements; to use a custom location or size, you have to tick **Custom** and then you will be able to move or resize the *example notification* window
 * **Scroll Speed**
   * Changes the scroll bar speed to a percentage value between 25% and 200%
 
