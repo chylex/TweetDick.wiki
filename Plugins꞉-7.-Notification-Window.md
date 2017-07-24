@@ -24,4 +24,4 @@ if (document.body.hasAttribute("td-example-notification")){
 ```
 
 ### Screenshots `1.8.3`
-Since version `1.8.3`, injected HTML (via the [bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-3.-Bridge-Object)) is included in tweet screenshots. The &lt;body&gt; element on these notifications has an additional `.td-screenshot` class you can use in your CSS rules to hide or modify elements in screenshots specifically.
+Since version `1.8.3`, injected HTML (via the [bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-3.-Bridge-Object)) is included in tweet screenshots. The &lt;body&gt; element on these notifications has a `td-screenshot` class you can use in your CSS rules to hide or modify elements in screenshots specifically.
