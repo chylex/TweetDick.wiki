@@ -14,6 +14,9 @@ The &lt;body&gt; element has a `td-hover` class when the notification window is 
 }
 ```
 
+### Screenshots `1.8.3`
+Since version `1.8.3`, injected HTML via the [bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-3.-Bridge-Object) is included in tweet screenshots. The &lt;body&gt; element on these notifications has an additional `.td-screenshot` class you can use in your CSS rules to hide or modify elements in screenshots specifically.
+
 ### Example Notification `1.4.1`
 The example notification in **Settings -> Notification** has an extra attribute on the &lt;body&gt; element:
 
