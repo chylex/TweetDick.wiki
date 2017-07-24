@@ -17,6 +17,9 @@ Right-click anywhere, and select **Options -> Advanced** to get access to advanc
 * **Clear Cache**
   * TweetDuck saves resources such as images and scripts into cache, so that it doesn't have to re-download them every time
   * Cache can use several hundred megabytes on your system drive, so it's useful to clear it every once in a while
+* **Enable Browser Memory Threshold**
+  * The TweetDeck website is very resource-intensive and uses lots of RAM after running for an entire day or longer
+  * This option reloads the browser soon after its RAM usage crosses a set threshold, as long as there are no *unfinished actions* such as an open tweet/reply box, open modal dialogs, or columns that aren't scrolled to the top
 
 ###
 
