@@ -131,4 +131,6 @@ The update notification appears in the bottom left corner with the following opt
 * **Ignore this update**
   * Stops notifying you until a newer update comes out or a manual check is performed
 
+You may also click **View update information** which displays the same list of changes you can see on the [releases](https://github.com/chylex/TweetDuck/releases) page for that particular update.
+
 Updates are typically lightweight and only take a couple seconds, but major updates may trigger a download of the full installer which will take longer depending on your internet connection speed.
