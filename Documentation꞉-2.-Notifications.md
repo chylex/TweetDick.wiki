@@ -14,6 +14,9 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 #### General
 * **Display Column Name**
   * Includes type of the column in the window title (for example: `TweetDuck - Home`)
+* **Show Media Previews**
+  * Displays images and thumbnails in the notification
+  * When disabled, the notification lists *badges* that describe the media in the tweet
 * **Skip On Link Click**
   * Closes the notification (or skips to the next tweet if available) when you click a link in the notification
 * **Non-Intrusive Popups**
@@ -51,7 +54,11 @@ When clicking links, images, or user accounts, additional context menu items are
 * If the notification has a scroll bar, you can use the scroll wheel without clicking the window
 * If your mouse supports extra buttons, you can use them over the notification window:
   * Press **forward** to skip the current notification
-  * Press **back** to skip all queued up notifications and close the window
+  * Press **back** to close the window
+* When the notification window is focused, you can also use the following keys:
+  * Press **Enter** to skip the current notification
+  * Press **Escape** to close the window
+  * Press **Space** to pause/unpause the timer
 
 # Sound Notifications
 TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. Clicking **Reset** will return back to the default sound effect.
