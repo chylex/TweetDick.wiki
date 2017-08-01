@@ -19,7 +19,7 @@ Some plugins also have a **Configure** button. Clicking it will open the plugin'
 
 ### Emoji keyboard
 
-Adds a heart button in the **New Tweet** drawer, which opens a list of Twitter emoji. You can search for emoji in the list, and change the skin tone modifier for emoji that support it. Click an emoji icon to insert it at the cursor position.
+Adds a heart button in the **New Tweet** drawer, which opens a list of Twitter emoji. You can search for emoji, and change the skin tone modifier for emoji that support it. Click an emoji icon to insert it at the cursor position.
 
 ### Edit layout & design
 
@@ -38,7 +38,7 @@ The following items can be configured:
   * 4 levels between a square and a circle
 * **Reverting to old design**
   * Tweet actions are hidden by default, and can be moved to the right side
-  * Option to revert the icon design and reply style
+  * Option to revert the icon design
   * Various color design improvements
 
 ### Templates
