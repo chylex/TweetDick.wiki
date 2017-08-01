@@ -43,6 +43,9 @@ If the tweet contains a quote, these items are also available:
 * **Open quoted tweet in browser**
 * **Copy quoted tweet address**
 
+If the tweet contains multiple images, right-clicking any of those images also brings up this item next to the other image-related items:
+* **Save all images as...**
+
 ### User Accounts
 Right-click a user account (avatar or a link) for the following items:
 * **Open account in browser**
@@ -74,6 +77,8 @@ Right-click anywhere and select **Options** to configure TweetDuck. This page on
 * **Enable Spell Check**
   * Toggles spell check when writing tweets
   * The default dictionary is English; if you want to use a different language, change the [locale](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-4.-Advanced#command-line-arguments)
+* **Best Image Quality**
+  * Image context menu options (open, copy, save, save all) will always use links to highest quality images (`:orig` in the image URL)
 * **Zoom**
   * Changes the zoom level in the browser window to a value between 50% and 200%
   * Note that this option also affects the size of [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) and tweet screenshots
