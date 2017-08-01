@@ -43,7 +43,7 @@ If the tweet contains a quote, these items are also available:
 * **Open quoted tweet in browser**
 * **Copy quoted tweet address**
 
-If the tweet contains multiple images, right-clicking any of those images also brings up this item next to the other image-related items:
+If the tweet contains multiple images, right-clicking any of those images lets you save all of them:
 * **Save all images as...**
 
 ### User Accounts
