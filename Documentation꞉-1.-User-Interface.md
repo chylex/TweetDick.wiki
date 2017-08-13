@@ -25,8 +25,6 @@ Many other improvements and features are also added by [official plugins](https:
   * Hold `Alt` to select text from links or other interactive elements without triggering them
   * When copying text from a browser, it is common that pasting it into a rich text editor retains all text formatting; for convenience, TweetDuck will only retain links and strip all other formatting
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
-* Twitter uses MP4 videos for "GIFs", which are not supported in TweetDuck due to licensing
-  * **Blue play icon** indicates supported videos (such as YouTube), **red play icon** indicates unsupported videos that will be opened in your main browser when clicked
 
 # Context Menu
 Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element.
@@ -139,3 +137,12 @@ The update notification appears in the bottom left corner with the following opt
 You may also click **View update information** which displays the same list of changes you can see on the [releases](https://github.com/chylex/TweetDuck/releases) page for that particular update.
 
 Updates are typically lightweight and only take a couple seconds, but major updates may trigger a download of the full installer which will take longer depending on your internet connection speed.
+
+# Videos
+Twitter videos and GIFs are marked with a purple play icon to indicate that they will use a custom video player. Click the thumbnail to play it, or click while holding `Ctrl` to open the video in your browser instead.
+
+* Move your mouse over the video to display the seek bar and volume controls
+* Click the video to pause/unpause, double-click to toggle fullscreen
+* Click outside the player or use the back mouse button to close the video
+
+> The custom video player requires Windows Media Player to be installed on your system. Support varies based on your system - some videos may display an unknown format error on older versions of Windows.
