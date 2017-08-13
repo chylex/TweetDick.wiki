@@ -5,19 +5,23 @@ The main window which displays the TweetDeck website is referred to as the **bro
 # TweetDeck
 TweetDuck adds a large amount of improvements to the TweetDeck website itself to give you a much better experience compared to the original client or using a regular browser.
 
-### Improvements
+### Major Features
+Many new features are added by [official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins):
+* **Settings -> [Edit layout & design](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)** opens a dialog where you can customize many aspects of the website
+  * Choose between a **Dark / Light** theme, various avatar shapes, fully customize column width, font size, and [many other options](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)
+* **New Tweet** drawer has been improved:
+  * Heart icon opens an [emoji keyboard](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#emoji-keyboard)
+  * [Manage templates](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#templates) button lets you create both static and dynamic tweet templates
+* See a detailed [list of official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins)
+
+### Tips
 * Press `Ctrl+V` when writing a tweet, reply, or DM to **paste an image from the clipboard**
 * If your mouse supports extra buttons, you can use them for easier navigation:
   * Press **forward** to open the hovered tweet (unlike a regular click, this will not trigger links)
   * Press **back** to close modal dialogs or return back to timeline (press back when hovering an opened column to return to timeline, or elsewhere to return all columns to timeline)
 * If you want to restore a cleared column, hold `Shift` with column preferences open to turn the **Clear** button into a **Restore** button
+* Middle-clicking a reply icon opens the reply in the drawer (shortcut to **Popout**)
 * Fixed many visual and functional issues TweetDeck keeps having
-
-Many other improvements and features are also added by [official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins), such as:
-* [Emoji keyboard](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#emoji-keyboard)
-* [Templates](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#templates)
-* [Design & layout customization](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)
-* and more...
 
 ### Notes
 * Since TweetDuck is based on a browser engine, you can use many browser keyboard shortcuts, including:
