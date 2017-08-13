@@ -33,9 +33,7 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
 
 # Context Menu
-Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element.
-
-Besides the typical browser context items (such as **Open image in browser**, **Save image as...**, **Copy image address** for images), there are additional TweetDeck-specific contexts for convenience. Also note that when copying links, TweetDuck will copy the direct link instead of the `t.co` shortener link.
+Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element. Note that copying links will bypass Twitter's `t.co` shortener!
 
 ### Tweets
 Right-click anywhere inside a tweet or a [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) for the following items:
