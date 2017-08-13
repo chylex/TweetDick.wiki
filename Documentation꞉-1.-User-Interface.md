@@ -8,7 +8,9 @@ TweetDuck adds a large amount of improvements to the TweetDeck website itself to
 ### Major Features
 Many new features are added by [official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins):
 * **Settings -> [Edit layout & design](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)** opens a dialog where you can customize the website
-  * Choose between a **Dark / Light** theme, various avatar shapes, fully customize column width, font size, and [many other options](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)
+  * Choose between a Dark / Light theme
+  * Pick one of 4 avatar shapes
+  * Fully customize column width, font size, and [many other options](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#edit-layout--design)
 * **New Tweet** drawer has been improved:
   * Heart icon opens an [emoji keyboard](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#emoji-keyboard)
   * [Manage templates](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#templates) button lets you create both static and dynamic tweet templates
