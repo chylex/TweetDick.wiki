@@ -146,7 +146,7 @@ Updates are typically lightweight and only take a couple seconds, but major upda
 Twitter videos and GIFs are marked with a purple play icon to indicate that they will use a custom video player. Click the thumbnail to play it, or click while holding `Ctrl` to open the video in your browser instead.
 
 * Move your mouse over the video to display the seek bar and volume controls
-* Click the video to pause/unpause, double-click to toggle fullscreen
+* Click the video or press `Space` to pause/unpause, double-click to toggle fullscreen
 * Click outside the player or use the back mouse button to close the video
 
 > The custom video player requires Windows Media Player to be installed on your system. Support varies based on your system - some videos may display an unknown format error on older versions of Windows.
