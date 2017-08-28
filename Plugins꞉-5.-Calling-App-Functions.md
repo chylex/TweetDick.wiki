@@ -68,6 +68,7 @@ None of these methods should throw exceptions.
 
 * Displays a Windows message box with an OK button
 * Type can be either `error`, `warning`, `info`, or empty
+* Unlike default JS `alert` function, this one will not block the browser
 
 ### Legacy Information
 
