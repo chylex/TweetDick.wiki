@@ -1,6 +1,6 @@
 Both `browser.js` and `notification.js` can use the following functions which are defined in the `window` object.
 
-All of them require the plugin object (`this`) as the first parameter, and are called by invoking `window.TDPF_<functionName>`.
+Those starting with `TDPF_` are called by invoking `window.TDPF_<functionName>` and require the plugin object (`this`) as the first parameter. However, they will automatically clean up when the plugin is disabled, that is still up to you.
 
 ***
 
@@ -59,3 +59,20 @@ disabled(){
   this.css.remove();
 }
 ```
+
+***
+
+# alert/confirm/prompt
+| | |
+| --- | :-- |
+| Signature | `void alert(text)` |
+| Signature | `bool confirm(text)` |
+| Signature | `string prompt(text)` |
+| Since | `1.9` |
+| | |
+
+These 3 functions are from regular JavaScript. They have no icon by default, but a custom icon can be set by prefixing the message text:
+* `info|your message`
+* `question|your message`
+* `warning|your message`
+* `error|your message`
