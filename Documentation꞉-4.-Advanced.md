@@ -38,10 +38,13 @@ You can use **Chrome Dev Tools** to see TweetDeck's sources and layout, which wi
 * `-datafolder <path>` allows changing the storage folder for configuration and cache
   * If the path is a plain folder name, it will be located in `AppData\Local\<path>`
   * If the path is an absolute path to a folder, the storage folder will be set the exact path (any environment variables such as `%LOCALAPPDATA%` are automatically expanded)
+  * This option is ignored for portable installs
 * `-locale <code>` sets the UI and spell check locale (uses a two letter language code)
 * `-debugupdates` allows the update system to detect pre-releases
 
-You can apply these manually (by editing the desktop shortcut for example), or right-click anywhere, select **Options -> Advanced**, and click **Restart with Arguments** which opens a dialog where you can configure all of the listed arguments. Clicking **Restart the Program** retains the same arguments TweetDuck was launched with.
+You can apply these manually using a shortcut or command line, or go into **Options -> Advanced** and click **Restart with Arguments** to open a dialog where you can configure all of the listed arguments. The dialog contains a field called **shortcut target** that you can use when creating a shortcut in Windows (right-click inside a folder or your desktop, go to **New -> Shortcut**, and paste the shortcut target there).
+
+Note that clicking **Restart the Program** in the **Options -> Advanced** tab lets you quickly restart TweetDuck with the same arguments it was launched with.
 
 # Chromium Arguments
 TweetDuck is based on **Chromium Embedded Framework**. To edit arguments used for the browser process, right-click anywhere, select **Options -> Advanced**, and click **Edit CEF Arguments**.
