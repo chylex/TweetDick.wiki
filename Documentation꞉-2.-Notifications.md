@@ -41,6 +41,8 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 
 ### Context Menu
 Right-click the notification window to display the following options:
+* **View detail**
+  * Expands the tweet in its column, and brings the browser into focus
 * **Skip tweet**
   * Displays the next notification, or closes the window if there aren't any notifications left
 * **Freeze**
@@ -61,6 +63,6 @@ When clicking links, images, or user accounts, additional context menu items are
   * Press **Space** to pause/unpause the timer
 
 # Sound Notifications
-TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. Clicking **Reset** will return back to the default sound effect.
+TweetDeck has a default sound effect, but you can set a custom one by right-clicking anywhere, selecting **Options -> Sounds**, and clicking **Browse...** which opens a dialog to select the sound file. You can then set the volume of the sound notification, and click **Play** to test it. Clicking **Reset** will revert back to the default sound effect.
 
-> Windows Media Player is required to support file formats such as `mp3`, `wma`, `midi`, `aif`, and many others. If Windows Media Player is not installed, TweetDuck can only play basic `wav` files. You can test whether the file can be played using the **Play** button.
+> Windows Media Player is required to support file formats such as `mp3`, `wma`, `midi`, `aif`, and many others. If Windows Media Player is not installed, TweetDuck can only play basic `wav` files and cannot change the volume. You can test whether the file can be played using the **Play** button.
