@@ -42,7 +42,7 @@ You can use **Chrome Dev Tools** to see TweetDeck's sources and layout, which wi
 * `-locale <code>` sets the UI and spell check locale (uses a two letter language code)
 * `-debugupdates` allows the update system to detect pre-releases
 
-You can apply these manually using a shortcut or command line, or go into **Options -> Advanced** and click **Restart with Arguments** to open a dialog where you can configure all of the listed arguments. The dialog contains a field called **shortcut target** that you can use when creating a shortcut in Windows (right-click inside a folder or your desktop, go to **New -> Shortcut**, and paste the shortcut target there).
+You can apply these manually using a shortcut or command line, or go into **Options -> Advanced** and click **Restart with Arguments** to open a dialog where you can configure all of the listed arguments. The dialog also contains a field called **shortcut target** that you can use when creating a shortcut in Windows (right-click inside a folder or your desktop, go to **New -> Shortcut**, and paste the shortcut target there).
 
 Note that clicking **Restart the Program** in the **Options -> Advanced** tab lets you quickly restart TweetDuck with the same arguments it was launched with.
 
