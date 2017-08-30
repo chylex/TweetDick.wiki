@@ -32,41 +32,6 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
   * When copying text from a browser, it is common that pasting it into a rich text editor retains all text formatting; for convenience, TweetDuck will only retain links and strip all other formatting
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
 
-# Context Menu
-Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element. Note that copying links will bypass Twitter's `t.co` shortener!
-
-### Tweets
-Right-click anywhere inside a tweet or a [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) for the following items:
-* **Open tweet in browser**
-* **Copy tweet address**
-* **Screenshot tweet to clipboard**
-
-If the tweet contains a quote, these items are also available:
-* **Open quoted tweet in browser**
-* **Copy quoted tweet address**
-
-If the tweet contains multiple images, right-clicking any of those images lets you save all of them:
-* **Save all images as...**
-
-### User Accounts
-Right-click a user account (avatar or a link) for the following items:
-* **Open account in browser**
-* **Copy account address**
-* **Copy account username**
-
-### Other
-Right-clicking anywhere will always display these items:
-* **Reload browser**
-  * Reloads the TweetDeck website
-* **Mute notifications**
-  * See [Notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#mute-notifications)
-* **Options**
-  * See [Options](#options)
-* **Plugins**
-  * See [Plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins)
-* **About TweetDuck**
-  * Displays information about TweetDuck with links to the [official website](https://tweetduck.chylex.com), [wiki](https://github.com/chylex/TweetDuck/wiki), and [issues](https://github.com/chylex/TweetDuck/issues)
-
 # Options
 Right-click anywhere and select **Options** to configure TweetDuck. This page only includes the **General** tab, the other tabs are covered in other parts of the documentation.
 
@@ -96,9 +61,9 @@ Right-click anywhere and select **Options** to configure TweetDuck. This page on
 Click **Manage Options** to open a dialog where you can:
 * **Import Profile** from a file
 * **Export Profile** into a file
-* **Restore Defaults** to reset program options
+* **Restore Defaults** to reset your configuration
 
-Profiles can contain program options, your login session, and plugin data. You can select which of these you want to save/load when exporting and importing a profile.
+All of these options let you choose what you want to import/export/reset - you can pick any combination of **Program Options**, **Login Session**, and **Plugin Data**.
 
 # System Tray
 TweetDuck allows you to display an icon in the system tray with some basic controls. You can pick between:
@@ -143,10 +108,61 @@ You may also click **View update information** which displays the same list of c
 Updates are typically lightweight and only take a couple seconds, but major updates may trigger a download of the full installer which will take longer depending on your internet connection speed.
 
 # Videos
-Twitter videos and GIFs are marked with a purple play icon to indicate that they will use a custom video player. Click the thumbnail to play it, or click while holding `Ctrl` to open the video in your browser instead.
+Twitter videos and GIFs are marked with a purple play icon to indicate that they will use a custom video player. Click the thumbnail to play it, click while holding `Ctrl` to open the video in your browser instead, or right-click the thumbnail for additional options.
 
-* Move your mouse over the video to display the seek bar and volume controls
-* Click the video or press `Space` to pause/unpause, double-click to toggle fullscreen
-* Click outside the player or use the back mouse button to close the video
+* Move your mouse over the video to display the control panel which contains:
+  * **Close**, **Download**, and **Fullscreen** buttons
+  * **Seek bar**
+  * **Volume slider**
+* In addition to the buttons, you can also use the following shortcuts:
+  * Click the video or press `Space` to pause/unpause
+  * Double-click the video to toggle fullscreen, press `Escape` to exit fullscreen
+  * Click outside the player, use the back mouse button, or press `Escape` when not in fullscreen to close the video
 
 > The custom video player requires Windows Media Player to be installed on your system. Support varies based on your system - some videos may display an unknown format error on older versions of Windows.
+
+# Context Menu
+Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element. Note that copying links will bypass Twitter's `t.co` shortener!
+
+### Tweets
+Right-click anywhere inside a tweet for the following items:
+* **Open tweet in browser**
+* **Copy tweet address**
+* **Screenshot tweet to clipboard**
+
+If the tweet contains a quote, you can also:
+* **Open quoted tweet in browser**
+* **Copy quoted tweet address**
+
+### User Accounts
+Right-click a user account (avatar or a username link) for the following items:
+* **Open account in browser**
+* **Copy account address**
+* **Copy account username**
+
+### Media
+Right-click an image for the following items:
+* **Open image in browser**
+* **Copy image address**
+* **Save image as...**
+
+When right-clicking an image inside a tweet that contains multiple images, you will also be given an option to save all of them:
+* **Save all images as...**
+
+When right-clicking a video thumbnail marked with a purple play button, you will be able to:
+* **Open video in browser**
+* **Copy video address**
+* **Save video as...**
+
+### Other
+Right-clicking anywhere will always display these items:
+* **Reload browser**
+  * Reloads the TweetDeck website
+* **Mute notifications**
+  * See [Notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#mute-notifications)
+* **Options**
+  * See [Options](#options)
+* **Plugins**
+  * See [Plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins)
+* **About TweetDuck**
+  * Displays information about TweetDuck with links to the [official website](https://tweetduck.chylex.com), [wiki](https://github.com/chylex/TweetDuck/wiki), and [issues](https://github.com/chylex/TweetDuck/issues)
