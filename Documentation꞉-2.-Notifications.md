@@ -16,6 +16,7 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
   * Includes type of the column in the window title (for example: `TweetDuck - Home`)
 * **Show Media Previews**
   * Displays images and thumbnails in the notification
+  * Sensitive media will only be displayed if you turn on *Display media that may contain sensitive content* in your TweetDeck settings
   * When disabled, the notification lists *badges* that describe the media in the tweet
 * **Skip On Link Click**
   * Closes the notification (or skips to the next tweet if available) when you click a link in the notification
