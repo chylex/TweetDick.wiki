@@ -8,6 +8,8 @@ This page contains information about the **Plugins** window and details about th
 
 Adds a heart button in the **New Tweet** drawer, which opens a list of Twitter emoji. You can search for emoji, and change the skin tone modifier for emoji that support it. Click an emoji icon to insert it at the cursor position.
 
+When typing into the search bar, press `Enter` to insert the first found emoji into your tweet, and press `Escape` to close the emoji keyboard.
+
 ### Edit layout & design
 
 Adds lots of additional visual TweetDeck customization. You can access the options via **Settings -> Edit layout & design**, including default TweetDeck settings such as theme, font size, and column width.
