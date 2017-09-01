@@ -10,4 +10,4 @@ When you export a profile and tick **login session**, your current **authenticat
 
 The only solution is to **log in again, and then re-export your profile**. However, if your profile gets stolen, you can log out from any computer that is using that profile, which will make it impossible for the attacker to use the profile to get into your account (note that you should still update your passswords).
 
-You can log out without invalidating your token by going to **Options -> Manage Options -> Restore Defaults** and selecting **Login Session** (uncheck all other boxes that are selected by default).
+You can log out without invalidating your token by going to **Options -> Manage Options -> Restore Defaults** and checking **Login Session** (uncheck all other boxes that are selected by default).
