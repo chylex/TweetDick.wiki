@@ -8,6 +8,6 @@ If you experience issues with displaying TweetDuck, please **disable hardware ac
 
 When you export a profile and tick **login session**, your current **authentication token** is saved in the exported file. If you log out of TweetDeck via **Settings -> Log out** on the website, that token is invalidated, which logs you out of all instances of TweetDuck and also prevents the old token in the exported profile from being used again.
 
-The only solution is to **log in again, and then re-export your profile**.
+The only solution is to **log in again, and then re-export your profile**. However, if your profile gets stolen, you can log out from any computer that is using that profile, which will make it impossible for the attacker to use the profile to get into your account (note that you should still update your passswords).
 
-However, if your profile (with a valid token) gets stolen, you can log out from any computer that is using that profile, which will make it impossible for the attacker to get into your account (note that you should still update your password afterwards).
+You can log out without invalidating your token by going to **Options -> Manage Options -> Restore Defaults** and selecting **Login Session** (uncheck all other boxes that are selected by default).
