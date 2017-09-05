@@ -17,6 +17,7 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
 * See a detailed [list of official plugins](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-3.-Plugins#official-plugins)
 
 ### Tips
+* The `t.co` link shortener is bypassed when clicking or copying links
 * Press `Ctrl+V` when writing a tweet, reply, or DM to **paste an image from the clipboard**
 * If your mouse supports extra buttons, you can use them for easier navigation:
   * Press **forward** to open the hovered tweet (unlike a regular click, this will not trigger links)
@@ -122,7 +123,7 @@ Twitter videos and GIFs are marked with a purple play icon to indicate that they
 > The custom video player requires Windows Media Player to be installed on your system. Support varies based on your system - some videos may display an unknown format error on older versions of Windows.
 
 # Context Menu
-Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element. Note that copying links will bypass Twitter's `t.co` shortener!
+Right-click inside the browser window to open the context menu. Available items depend on the type of the right-clicked element.
 
 ### Tweets
 Right-click anywhere inside a tweet for the following items:
