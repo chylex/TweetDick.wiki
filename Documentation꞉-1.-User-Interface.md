@@ -24,6 +24,7 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
   * Press **back** to close modal dialogs or return back to timeline (press back when hovering an opened column to return to timeline, or elsewhere to return all columns to timeline)
 * If you want to restore a cleared column, hold `Shift` with column preferences open to turn the **Clear** button into a **Restore** button
 * Middle-clicking a reply icon opens the reply in the drawer (shortcut to **Popout**)
+* Dragging a tweet link from another program onto a column in TweetDuck opens that tweet in detail view
 * Fixed many visual and functional issues TweetDeck keeps having
 
 ### Notes
@@ -34,7 +35,7 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
 
 # Options
-Right-click anywhere and select **Options** to configure TweetDuck. This page only includes the **General** tab, the other tabs are covered in other parts of the documentation.
+Right-click anywhere and select **Options** to configure TweetDuck. The following options are available in the **General** tab, the other tabs are covered in other parts of the documentation.
 
 * **Expand Links When Hovered**
   * When hovering over a shortened link, it will be expanded to reveal the full URL
@@ -42,6 +43,9 @@ Right-click anywhere and select **Options** to configure TweetDuck. This page on
 * **Shift Selects Multiple Accounts**
   * When selecting accounts in **New Tweet** or when retweeting, click an account to select only that account, or hold `Shift` and click to select multiple accounts
   * If disabled, this behavior is reversed to how TweetDeck works by default, i.e. click to select multiple accounts, hold `Shift` and click to select one account
+* **Add Search Columns Before First Column**
+  * When performing a search, a new Search column is usually added after your last column
+  * This option places newly spawned Search columns before the first column instead, which eliminates sudden scrolling and lets you immediately see the search results
 * **Enable Spell Check**
   * Toggles spell check when writing tweets
   * The default dictionary is English; if you want to use a different language, change the [locale](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-4.-Advanced#command-line-arguments)
@@ -50,13 +54,8 @@ Right-click anywhere and select **Options** to configure TweetDuck. This page on
 * **Zoom**
   * Changes the zoom level in the browser window to a value between 50% and 200%
   * Note that this option also affects the size of [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) and tweet screenshots
-
-###
-
-* **System Tray**
-  * See [System Tray](#system-tray)
 * **Updates**
-  * See [Updates](#updates)
+  * See the [Updates](#Updates) section
 
 ### Managing Options
 Click **Manage Options** to open a dialog where you can:
