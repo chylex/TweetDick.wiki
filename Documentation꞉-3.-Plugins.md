@@ -72,7 +72,7 @@ To view the Plugins window, right-click anywhere and select **Plugins**. The ope
 ### Installing a Plugin
 If you downloaded an unofficial plugin (usually an archive with a folder in it), click **Open Plugin Folder** and extract the archive contents into it (for example, if the archive is called `plugin.zip` and contains a folder called `plugin`, copy that folder into the plugin folder). Finally, click **Reload All** to refresh plugins and reload TweetDeck. New plugins will be automatically enabled.
 
-Please, be careful about installing random plugins, as they may contain malicious code. TweetDuck does its best to protect your computer, but plugins can still access your account token or read your tweets since they run on the website. If you want check whether a plugin is safe, create a [new issue](https://github.com/chylex/TweetDuck/issues/new) with a link to the plugin and I will take a look.
+Please, be careful about installing random plugins, as they may contain malicious code. TweetDuck does its best to protect your computer, but plugins can still access your account token or read your tweets since they run on the website. If you want to check whether a plugin is safe, create a [new issue](https://github.com/chylex/TweetDuck/issues/new) with a link to the plugin and I will take a look.
 
 ### Configuring Plugins
 Each plugin in the list has an **Enable** or **Disable** button. Some plugins may reload TweetDeck when enabled or disabled. Disabled plugins are always listed on the bottom.
