@@ -1,4 +1,4 @@
-File manipulation uses a special `$TDP` object which communicates with the app. See the [Bridge Object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-Object) page for more information on how to process the output and handle exceptions.
+File manipulation uses a special `$TDP` object which communicates with the app. See the [Bridge Object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-object) page for more information on how to process the output and handle exceptions.
 
 Each plugin has a **root folder** which contains the metadata, scripts, and any additional files placed there by the plugin developer, and a **data folder** which can be used to store settings and state.
 
