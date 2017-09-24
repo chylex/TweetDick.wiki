@@ -1,4 +1,4 @@
-Some functionality requires communicating with the app, as it isn't available in JavaScript. This is similar to how the [Bridge Object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-Object) works, but uses global objects which do not require the plugin's token.
+Some functionality requires communicating with the app, as it isn't available in JavaScript. This is similar to how the [Bridge Object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-object) works, but uses global objects which do not require the plugin's token.
 
 Besides the mentioned properties and methods, the object also contains several other undocumented methods used internally that should not be used by plugins.
 
