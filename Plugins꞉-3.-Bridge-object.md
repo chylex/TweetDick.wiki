@@ -8,7 +8,7 @@ Call `.then(func)` on the Promise object to add a success callback (function tha
 
 # File Manipulation
 
-### See the [File Manipulation](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-4.-File-Manipulation) page
+### See the [File Manipulation](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-4.-File-manipulation) page
 
 ***
 
