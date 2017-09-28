@@ -16,18 +16,18 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
 
 ### What kind of data will be collected
 
-* Your version TweetDuck and Windows
-* Anonymized program options
+* **Version of TweetDuck and Windows**
+* **Anonymized program options**
   * Values of checkboxes, sliders, and drop-downs
   * Lengths of text inputs, but not their contents
   * File extension of the custom notification sound
   * Which command line arguments are used
-* Anonymized plugin data
+* **Anonymized plugin data**
   * Names and versions of installed plugins, and whether they are enabled or not
   * Select data from plugin configuration
     * Your `Edit layout & design` settings
     * How many `Templates` you have
-    * Whether you use a preset or completely custom configuration in `Custom reply account`
+    * Whether you use a preset or custom configuration in `Custom reply account`
 
 TweetDuck will not send any information about your Twitter accounts or TweetDeck columns. Numerical data, such as timestamps and lengths of text inputs, will be truncated (for example, timestamps will be truncated to a multiple of 4 hours at minimum, with minutes and seconds removed completely).
 
