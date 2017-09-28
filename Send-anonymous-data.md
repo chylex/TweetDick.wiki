@@ -1,4 +1,4 @@
-### Initial draft, this page may be updated before version 1.10 is released
+**TL;DR: In the future, I'd like to collect anonymous data about how people configure and customize TweetDuck so that I can focus on improving features people use, and the introduction dialog is a good way to ask for permission.**
 
 When you run TweetDuck for the first time, you will see an introduction dialog that includes an option to `Send anonymous usage data`. You can also find it in **Options - Feedback**.
 
@@ -8,7 +8,7 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
 
 # Plans
 
-### How is data collection going to work
+### How data collection is going to work
 
 * In the **Feedback** tab, you will always be able to see exactly what will be sent, and turn data collection on/off
 * When enabled, TweetDuck will send data 1 day after each update, and then once every 7 days
@@ -21,6 +21,7 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
   * Values of checkboxes, sliders, and drop-downs
   * Lengths of text inputs, but not their contents
   * File extension of the custom notification sound
+  * Which command line arguments are used
 * Anonymized plugin data
   * Names and versions of installed plugins, and whether they are enabled or not
   * Select data from plugin configuration
@@ -30,6 +31,6 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
 
 TweetDuck will not send any information about your Twitter accounts or TweetDeck columns. Numerical data, such as timestamps and lengths of text inputs, will be truncated (for example, timestamps will be truncated to a multiple of 4 hours at minimum, with minutes and seconds removed completely).
 
-A part of your IP address and the user agent will be hashed and temporarily stored in a separate location to prevent data duplication. Hashing is a one-way operation that will prevent anyone with database access from retrieving the original information.
+A part of your IP address and the user agent will be hashed and temporarily stored in separately from collected data to prevent data duplication. Hashing is a one-way operation that will prevent anyone with database access from retrieving the original information.
 
-The statistics will not be publicly available, but interesting statistics aggregated by TweetDuck version may be commented about on Twitter.
+The data will not be publicly available, but interesting statistics may be commented about on Twitter.
