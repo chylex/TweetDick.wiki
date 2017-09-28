@@ -29,7 +29,7 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
     * How many `Templates` you have
     * Whether you use a preset or custom configuration in `Custom reply account`
 
-TweetDuck will not send any information about your Twitter accounts or TweetDeck columns. Numerical data, such as timestamps and lengths of text inputs, will be truncated (for example, timestamps will be truncated to a multiple of 4 hours at minimum, with minutes and seconds removed completely).
+TweetDuck will not send any information about your Twitter accounts or TweetDeck columns. Numerical data, such as timestamps and lengths of text inputs, will be rounded or truncated (for example, timestamps will be rounded down to a multiple of 4 hours).
 
 A part of your IP address and the user agent will be hashed and temporarily stored in separately from collected data to prevent data duplication. Hashing is a one-way operation that will prevent anyone with database access from retrieving the original information.
 
