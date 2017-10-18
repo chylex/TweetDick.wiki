@@ -1,6 +1,20 @@
-Both `browser.js` and `notification.js` can use the following functions which are defined in the `window` object.
+Plugins have access to the following functions which are defined globally in the `window` object.
 
-Those starting with `TDPF_` are called by invoking `window.TDPF_<functionName>` and require the plugin object (`this`) as the first parameter. However, they will automatically clean up when the plugin is disabled, that is still up to you.
+Please note that not all functions are available in both `browser.js` and `notification.js`, and some functions have a `pluginObject` parameter which requires you to pass the plugin object itself into the function - you can do that by passing `this`, but don't forget that `this` will have different meaning based on the context:
+
+```js
+enabled(){
+    let obj = this; // 'this' is the plugin object
+    
+    let f = () => {
+        // arrow function does not change the context, 'this' is still the plugin object
+    };
+    
+    let h = function(){
+        // normal function changes the context, 'this' is not the plugin object!
+    };
+}
+```
 
 ***
 
@@ -8,6 +22,7 @@ Those starting with `TDPF_` are called by invoking `window.TDPF_<functionName>` 
 | | |
 | --- | :-- |
 | Signature | `void TDPF_loadConfigurationFile(pluginObject, fileNameUser, fileNameDefault, onSuccess, onDefault)` |
+| Available | `browser.js` `notification.js` |
 | Since | `1.3.3` |
 | | |
 
@@ -34,13 +49,14 @@ window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.defau
 | | |
 | --- | :-- |
 | Signature | `object TDPF_createCustomStyle(pluginObject)` |
+| Available | `browser.js` `notification.js` |
 | Since | `1.4.1` |
 | | |
 
 Creates a new \<style\> element on the page, and returns an object with the following properties:
 * **element** - variable containing the HTMLElement object
 * **insert(rule)** - function that takes a CSS-formatted string and inserts it into the style element
-* **remove()** - function that removes the style element, use when the plugin is disabled
+* **remove()** - function that removes the style element, don't forget to call this in `disabled()`
 
 ### Example
 Taken from the official *design-revert* plugin
@@ -62,12 +78,27 @@ disabled(){
 
 ***
 
+# playVideo
+| | |
+| --- | :-- |
+| Signature | `void TDPF_playVideo(url, username)` |
+| Available | `browser.js` |
+| Since | `1.10.3` |
+| | |
+
+Plays a video file from URL using the integrated video player.
+* **url** is the direct link to a video file
+* **username** is an optional username which will be used in the file name when a user downloads the video file
+
+***
+
 # alert/confirm/prompt
 | | |
 | --- | :-- |
 | Signature | `void alert(text)` |
 | Signature | `bool confirm(text)` |
 | Signature | `string prompt(text)` |
+| Available | `browser.js` `notification.js` |
 | Since | `1.9` |
 | | |
 
