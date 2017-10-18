@@ -52,17 +52,6 @@ None of these methods should throw exceptions.
 
 | | |
 | --- | :-- |
-| Signature | `promise<void> $TD.playVideo(url)` |
-| Since | `1.8.6` |
-| | |
-
-* Plays a video file from URL using the integrated video player
-* Note that this function does not automatically add an overlay to the browser, see [code.js](https://github.com/chylex/TweetDuck/blob/eeaf6949c5e1b51db68eb47ec7455844e6693369/Resources/Scripts/code.js#L844-L850) for an example of how to implement an overlay
-
-***
-
-| | |
-| --- | :-- |
 | Signature | `promise<int> $TD.getIdleSeconds()` |
 | Since | `1.7.5` |
 | | |
@@ -114,6 +103,16 @@ None of these methods should throw exceptions.
 * Displays a desktop notification (unless muted) containing the provided HTML
 * The `tweetUrl` parameter is used for the *Copy tweet address* context menu
 * Character amount determines how long the notification should be displayed for
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.playVideo(url)` |
+| Since | `1.8.6` |
+| | |
+
+* Plays a video file from URL using the integrated video player
+* Note that this function does not automatically add an overlay to the browser, see [code.js](https://github.com/chylex/TweetDuck/blob/eeaf6949c5e1b51db68eb47ec7455844e6693369/Resources/Scripts/code.js#L844-L850) for an example of how to implement an overlay
+* **Deprecated in favor of [window.TDPF_playVideo](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-2.-Global-functions#playvideo), using this function will fail due to parameter changes
 
 # Properties
 There is also a `$TDX` object, which has several properties. These should only be read and not written to, as they are automatically updated by the app at runtime. Some of these properties are only available in either the browser or the notification window.
