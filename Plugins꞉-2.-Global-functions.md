@@ -1,6 +1,6 @@
-Plugins have access to the following functions which are defined globally in the `window` object.
+Plugins have access to the following functions which are defined globally in the `window` object. Please note that not all functions are available in both `browser.js` and `notification.js`.
 
-Please note that not all functions are available in both `browser.js` and `notification.js`, and some functions have a `pluginObject` parameter which requires you to pass the plugin object itself into the function - you can do that by passing `this`, but don't forget that `this` will have different meaning based on the context:
+Some functions have a `pluginObject` parameter which requires you to pass the plugin object itself into the function - you can do that by passing `this`, but don't forget that `this` will have different meaning based on the context:
 
 ```js
 enabled(){
