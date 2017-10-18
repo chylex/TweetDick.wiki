@@ -7,7 +7,7 @@ enabled(){
     let obj = this; // 'this' is the plugin object
     
     let f = () => {
-        // arrow function does not change the context, 'this' is still the plugin object
+        // arrow function does not change the context, 'this' is the plugin object
     };
     
     let h = function(){
