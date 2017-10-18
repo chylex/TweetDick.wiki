@@ -6,9 +6,11 @@ This page contains information about the **Plugins** window and details about th
 
 ### Emoji keyboard
 
-Adds a heart button in the **New Tweet** drawer, which opens a list of Twitter emoji. You can search for emoji, and change the skin tone modifier for emoji that support it. Click an emoji icon to insert it at the cursor position.
+Adds a heart button in the **New Tweet** panel, which opens an emoji picker. You can search for emoji, and change the skin tone modifier for emoji that support it. Click an emoji icon to insert it at the cursor position.
 
 When typing into the search bar, press `Enter` to insert the first found emoji into your tweet, and press `Escape` to close the emoji keyboard.
+
+You can also type `:emoji_name:` in the **New Tweet** panel, which automatically searches for an emoji using those keywords. If a single emoji is found, it will be inserted into the tweet (press `Backspace` or `Escape` to revert it). If multiple emojis are found, it will open the emoji picker where you can refine the search, or press `Escape` to go back.
 
 ### Edit layout & design
 
@@ -18,8 +20,8 @@ The following items can be configured:
 * **Theme**
   * Light / Dark
 * **Font size**
-  * Multiple presets
-  * Custom size
+  * Multiple presets & custom size
+  * Tweak font size in quoted tweets and input boxes
 * **Column width**
   * Fixed width, including custom width
   * Dynamic width to show a set amount of columns on the screen
