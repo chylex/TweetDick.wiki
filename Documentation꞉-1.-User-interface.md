@@ -22,8 +22,11 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
 * If your mouse supports extra buttons, you can use them for easier navigation:
   * Press **forward** to open the hovered tweet (unlike a regular click, this will not trigger links)
   * Press **back** to close modal dialogs or return back to timeline (press back when hovering an opened column to return to timeline, or elsewhere to return all columns to timeline)
+* You can also middle-click icons under tweets for quick actions:
+  * Middle-click the **reply icon** to open the reply in the left panel (shortcut to **Popout**)
+  * Middle-click the **retweet icon** to quote the tweet
+  * Middle-click the **like icon** to select which accounts you want to like the tweet from
 * If you want to restore a cleared column, hold `Shift` with column preferences open to turn the **Clear** button into a **Restore** button
-* Middle-clicking a reply icon opens the reply in the drawer (shortcut to **Popout**)
 * Dragging a tweet link from another program onto a column in TweetDuck opens that tweet in detail view
 * Fixed many visual and functional issues TweetDeck keeps having
 
@@ -142,6 +145,7 @@ Right-click a user account (avatar or a username link) for the following items:
 
 ### Media
 Right-click an image for the following items:
+* **View image in photo viewer**
 * **Open image in browser**
 * **Copy image address**
 * **Save image as...**
