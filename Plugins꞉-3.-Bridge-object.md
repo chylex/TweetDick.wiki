@@ -4,6 +4,8 @@ All bridge functions require the plugin's randomly generated token which can be 
 
 Call `.then(func)` on the Promise object to add a success callback (function that takes the output, if there is any), and `.catch(func)` to add an error callback (function that takes an [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) object).
 
+Note: Don't forget when using `this.$token`, that `this` may have a [different meaning based on the context](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-2.-Global-functions).
+
 ***
 
 # File Manipulation
