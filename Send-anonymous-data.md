@@ -17,13 +17,16 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
 ### What kind of data will be collected
 
 * **Version of TweetDuck and Windows**
+* **Hardware information**
+  * Memory and graphics card
+  * Amount of monitors, and the resolution and DPI of the active monitor
 * **Anonymized program options**
   * Values of checkboxes, sliders, and drop-downs
   * Lengths of text inputs, but not their contents
   * File extension of the custom notification sound
   * Which command line arguments are used
 * **Anonymized plugin data**
-  * Names and versions of installed plugins, and whether they are enabled or not
+  * Names of installed plugins, and whether they are enabled or not
   * Select data from plugin configuration
     * Your `Edit layout & design` settings
     * How many `Templates` you have
@@ -34,3 +37,7 @@ TweetDuck will not send any information about your Twitter accounts or TweetDeck
 A part of your IP address and the user agent will be hashed and temporarily stored in separately from collected data to prevent data duplication. Hashing is a one-way operation that will prevent anyone with database access from retrieving the original information.
 
 The data will not be publicly available, but interesting statistics may be commented about on Twitter.
+
+### Recent Updates
+* Added hardware information to the list
+* Removed plugin versions from the list
