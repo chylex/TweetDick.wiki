@@ -16,7 +16,10 @@ TweetDuck **currently does not collect any data**, but there are plans to implem
 
 ### What kind of data will be collected
 
-* **Version of TweetDuck and Windows**
+* **System information**
+  * Version of TweetDuck
+  * Exact version of Windows
+  * System locale
 * **Hardware information**
   * Memory and graphics card
   * Amount of monitors, and the resolution and DPI of the active monitor
@@ -39,5 +42,5 @@ A part of your IP address and the user agent will be hashed and temporarily stor
 The data will not be publicly available, but interesting statistics may be commented about on Twitter.
 
 ### Recent Updates
-* Added hardware information to the list
+* Added hardware information and system locale to the list
 * Removed plugin versions from the list
