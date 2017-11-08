@@ -2,7 +2,9 @@ When you run TweetDuck for the first time, you will see an introduction dialog t
 
 ### How it works
 
-In the **Feedback** tab, you can view your **Analytics Report** which contains all data that will be sent, and turn data collection on/off. When enabled, TweetDuck will send data a few hours after each update, and then once every 7 days. Data is sent over a secure connection to an API endpoint on the official website ([tweetduck.chylex.com](https://tweetduck.chylex.com)).
+In the **Feedback** tab, you can view your **Analytics Report** which contains all data that will be sent, and turn data collection on/off.
+
+When enabled, TweetDuck will send data a few hours after each update, and then once every 7 days. Data is sent over a secure connection to an API endpoint on the official website ([tweetduck.chylex.com](https://tweetduck.chylex.com)).
 
 ### What kind of data will be collected
 
