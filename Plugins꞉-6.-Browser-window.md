@@ -36,3 +36,6 @@ If your plugin adds new elements to tweets and you want to exclude them from scr
   <p><a href="#" onclick="...">Do Awesome Stuff</a></p>
 </div>
 ```
+
+### CSS Selector Priority `1.11.1`
+The `<html>` element has an ID `#tduck`, which can be used in front of CSS selectors when `!important` is not sufficient.
