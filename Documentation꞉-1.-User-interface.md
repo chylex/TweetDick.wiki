@@ -35,6 +35,7 @@ Many new features are added by [official plugins](https://github.com/chylex/Twee
   * Hold `Ctrl` or use the middle mouse button to open special links in your main browser
   * Hold `Alt` to select text from links or other interactive elements without triggering them
   * When copying text from a browser, it is common that pasting it into a rich text editor retains all text formatting; for convenience, TweetDuck will only retain links and strip all other formatting
+* When selecting text inside an input box, you can **Apply ROT13** which is often used to encrypt spoilers on social media
 * TweetDuck protects your privacy by disabling TweetDeck's metrics system and Google Analytics on all visited websites
 
 # Options
@@ -49,11 +50,14 @@ Right-click anywhere and select **Options** to configure TweetDuck. The followin
 * **Add Search Columns Before First Column**
   * When performing a search, a new Search column is usually added after your last column
   * This option places newly spawned Search columns before the first column instead, which eliminates sudden scrolling and lets you immediately see the search results
+* **Best Image Quality**
+  * Image context menu options (open, copy, save, save all) will always use links to highest quality images (`:orig` in the image URL)
+* **Enable Animated Avatars**
+  * Toggles animated avatars
+  * The option toggles all GIF animations, but actual GIFs are only found in some very old avatars
 * **Enable Spell Check**
   * Toggles spell check when writing tweets
   * The default dictionary is English; if you want to use a different language, change the [locale](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-4.-Advanced#command-line-arguments)
-* **Best Image Quality**
-  * Image context menu options (open, copy, save, save all) will always use links to highest quality images (`:orig` in the image URL)
 * **Zoom**
   * Changes the zoom level in the browser window to a value between 50% and 200%
   * Note that this option also affects the size of [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) and tweet screenshots
