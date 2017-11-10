@@ -38,7 +38,7 @@ Many aspects of desktop notifications can be configured by right-clicking anywhe
 * **Location**
   * **4 presets** for corners of the screen, a monitor selection for multi-monitor setups, and a distance from the edge
   * **Custom** lets you manually drag the window
-  * Note that unless **Custom** is ticked, the notification window cannot be normally moved; if the window obstructs something behind it, you can **temporarily** move it by holding `Alt` and dragging it, and the window will return to its original location after you close it or middle-click the title bar
+  * Note that unless **Custom** is ticked, the window cannot be moved; if the notification obstructs something behind it, you can **temporarily** move it by holding `Alt` and dragging it, and the window will return to its original location after you close it or middle-click the title bar
 * **Size**
   * **Auto** adjusts the window size based on your font size, zoom level, and screen DPI
   * **Custom** lets you manually resize the window
