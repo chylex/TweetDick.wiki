@@ -28,3 +28,6 @@ Since version `1.8.3`, injected HTML (via the [bridge object](https://github.com
 
 ### Theme & Font Size `1.10.2`
 The `<html>` element has the same `data-td-theme` and `data-td-font` attributes (with the same values and usage) as the [browser window](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-6.-Browser-window).
+
+### CSS Selector Priority `1.11.1`
+The `<html>` element has an ID `#tduck`, which can be used in front of CSS selectors when `!important` is not sufficient.
