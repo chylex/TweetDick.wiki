@@ -27,6 +27,7 @@ When enabled, TweetDuck will send data a few hours after each update, and then o
     * How many `Templates` you have
     * Whether you use a preset or custom configuration in `Custom reply account`
 * **Feature usage data**
+  * Whether Dev Tools are installed
   * How often are certain features used (such as keyboard shortcuts or context menu items)
 
 TweetDuck will not send any information about your Twitter accounts or TweetDeck columns. Numerical data, such as timestamps and lengths of text inputs, will be rounded or truncated (for example, timestamps will be rounded down to a multiple of 4 hours).
