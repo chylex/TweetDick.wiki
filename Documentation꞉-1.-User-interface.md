@@ -55,14 +55,21 @@ Right-click anywhere and select **Options** to configure TweetDuck. The followin
 * **Enable Animated Avatars**
   * Toggles animated avatars
   * The option toggles all GIF animations, but actual GIFs are only found in some very old avatars
-* **Enable Spell Check**
-  * Toggles spell check when writing tweets
-  * The default dictionary is English; if you want to use a different language, change the [locale](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-4.-Advanced#command-line-arguments)
 * **Zoom**
   * Changes the zoom level in the browser window to a value between 50% and 200%
   * Note that this option also affects the size of [desktop notifications](https://github.com/chylex/TweetDuck/wiki/Documentation%EA%9E%89-2.-Notifications#desktop-notifications) and tweet screenshots
 * **Updates**
   * See the [Updates](#Updates) section
+
+### Locales
+By default, TweetDuck will use English for its spell check dictionary and tweet translations, even if your system is set to a different locale. You can customize this and other related options in the **Locales** tab.
+
+* **Enable Spell Check**
+  * Toggles spell check when writing tweets
+* **App Language**
+  * Sets the dictionary for spell check, and also affects some context menu items
+* **Bing Translator Target Language**
+  * Sets the language tweets are translated into
 
 ### Managing Options
 Click **Manage Options** to open a dialog where you can:
