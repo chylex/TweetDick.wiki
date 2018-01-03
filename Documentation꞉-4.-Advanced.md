@@ -16,10 +16,7 @@ Right-click anywhere, and select **Options -> Advanced** to get access to advanc
   * Improves performance by utilizing the GPU, but causes visual glitches on some systems
 * **Clear Cache**
   * TweetDuck saves resources such as images and scripts into cache, so that it doesn't have to re-download them every time
-  * Cache can use several hundred megabytes on your system drive, so it's useful to clear it every once in a while
-* **Enable Browser Memory Threshold**
-  * The TweetDeck website is very resource-intensive and uses lots of RAM after running for an entire day or longer
-  * This option reloads the browser soon after its RAM usage crosses a set threshold, as long as there are no *unfinished actions* such as an open tweet/reply box, open modal dialogs, or columns that aren't scrolled to the top
+  * Cache can use several hundred megabytes on your system drive, you can clear it manually or use the option to automatically clear it when it exceeds a set size (enabled by default, with a threshold of 250 MB)
 
 ###
 
@@ -39,7 +36,6 @@ You can use **Chrome Dev Tools** to see TweetDeck's sources and layout, which wi
   * If the path is a plain folder name, it will be located in `AppData\Local\<path>`
   * If the path is an absolute path to a folder, the storage folder will be set the exact path (any environment variables such as `%LOCALAPPDATA%` are automatically expanded)
   * This option is ignored for portable installs
-* `-locale <code>` sets the UI and spell check locale (uses a two letter language code)
 * `-debugupdates` allows the update system to detect pre-releases
 
 You can apply these manually using a shortcut or command line, or go into **Options -> Advanced** and click **Restart with Arguments** to open a dialog where you can configure all of the listed arguments. The dialog also contains a field called **shortcut target** that you can use when creating a shortcut in Windows (right-click inside a folder or your desktop, go to **New -> Shortcut**, and paste the shortcut target there).
