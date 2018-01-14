@@ -12,6 +12,8 @@ When typing into the search bar, press `Enter` to insert the first found emoji i
 
 You can also type `:emoji_name:` in the **New Tweet** panel, which automatically searches for an emoji using those keywords. If a single emoji is found, it will be inserted into the tweet (press `Backspace` or `Escape` to revert it). If multiple emojis are found, it will open the emoji picker where you can refine the search, or press `Escape` to go back.
 
+Typing `:emoji_name:` is also possible inside replies and DMs without opening the **New Tweet** panel, as long as the emoji name is unambiguous.
+
 ### Edit layout & design
 
 Adds lots of additional visual TweetDeck customization. You can access the options via **Settings -> Edit layout & design**, including default TweetDeck settings such as theme, font size, and column width.
