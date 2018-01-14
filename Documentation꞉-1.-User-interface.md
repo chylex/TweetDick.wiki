@@ -50,6 +50,8 @@ Right-click anywhere and select **Options** to configure TweetDuck. The followin
 * **Add Search Columns Before First Column**
   * When performing a search, a new Search column is usually added after your last column
   * This option places newly spawned Search columns before the first column instead, which eliminates sudden scrolling and lets you immediately see the search results
+* **Keep Like/Follow Dialogs Open**
+  * Allows liking/following from multiple accounts at once, instead of closing the dialog after taking an action
 * **Best Image Quality**
   * Image context menu options (open, copy, save, save all) will always use links to highest quality images (`:orig` in the image URL)
 * **Enable Animated Avatars**
@@ -66,8 +68,8 @@ By default, TweetDuck will use English for its spell check dictionary and tweet 
 
 * **Enable Spell Check**
   * Toggles spell check when writing tweets
-* **App Language**
-  * Sets the dictionary for spell check, and also affects some context menu items
+* **Spell Check Language**
+  * Sets the dictionary language, which is downloaded from Chrome's spell check repository
 * **Bing Translator Target Language**
   * Sets the language tweets are translated into
 
