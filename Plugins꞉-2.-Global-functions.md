@@ -92,6 +92,20 @@ Plays a video file from URL using the integrated video player.
 
 ***
 
+# prioritizeNewestEvent
+| | |
+| --- | :-- |
+| Signature | `void TDPF_prioritizeNewestEvent(element, event)` |
+| Available | `browser.js` |
+| Since | `1.11` |
+| | |
+
+Event handlers are normally executed in the same order they were added. This function reprioritizes the most recently added event handler to run first instead, to allow stopping its propagation before it hits events added by TweetDeck. The event must be added using jQuery (using `.on`, `.delegate`, or a shortcut function such as `.click`).
+* **element** is the target element object (the element must not be wrapped in a jQuery object)
+* **event** is the name of the event
+
+***
+
 # alert/confirm/prompt
 | | |
 | --- | :-- |
