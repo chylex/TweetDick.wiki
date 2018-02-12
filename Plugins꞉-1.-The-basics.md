@@ -59,7 +59,10 @@ This file is a script that runs in the main browser window.
 ```js
 constructor(){
   super({
-    requiresPageReload: true // reloads page when manually enabled or disabled
+    // reloads page when manually enabled or disabled; not recommended, as it's
+    // always better when a plugin can be toggled seamlessly without reloading,
+    // but the option is available if needed (default: false)
+    requiresPageReload: true
   });
 }
 
@@ -68,21 +71,27 @@ enabled(){
   // head tag or add overlay elements to the body tag), or when manually enabled
   // in the program
 
-  // prepare variables, modify global variables, update stylesheets
+  // prepare variables and functions, create stylesheets
 }
 
 ready(){
   // runs once the main app (.js-app div element) is displayed (the columns
-  // themselves may not be loaded yet), or when the user relogs
+  // themselves may not be loaded yet); will also be called immediately after
+  // enabled() if the plugin is manually enabled after the page has loaded
 
   // modify the contents as the page has finished loading, add event listeners
 }
 
+configure(){
+  // if this method is present, the plugin will have a 'Configure' button
+  // in the UI, which calls this method when clicked (requires version 1.13+)
+}
+
 disabled(){
-  // runs when manually disabled in the program
+  // runs when the plugin is manually disabled in the program
 
   // remove event listeners and revert everything to original state
-  // it is not necessary to revert changes done to the page if 'requiresPageReload' is set to true
+  // not necessary to use this if 'requiresPageReload' is set to true
 }
 ```
 All functions are optional. If you implement **constructor()**, please DO NOT run any code in it besides the super call with plugin settings, since the constructor runs even when the plugin is disabled.
