@@ -1,9 +1,8 @@
 All custom plugins are placed in the **plugins/user** folder. A plugin is a folder that contains a **.meta** file, and then either **browser.js** or **notification.js**, or both based on where the plugin should run.
 
 ### Tips
-When debugging a plugin, run TweetDuck with the `-log` program argument to enable writing JavaScript console info and errors into a `TD_console.txt` file located in the data folder.
 
-You can view the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for working examples.
+View the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for working examples. When debugging a plugin, download [dev tools](https://tweetduck.chylex.com/guide/#dev-tools) to use the JavaScript console in the app.
 
 ***
 
@@ -47,8 +46,7 @@ configuration.default.js
 * **[configdefault]** points to the file with default configuration
   * if both this and [configfile] exist, TweetDuck will copy the default configuration file to the file specified by [configfile], as long as this would not overwrite an existing file
 * **[requires]** specifies the minimum required version of TweetDuck to run the plugin
-  * defaults to a wildcard (\*) which accepts any version
-  * caution: 1.2.3 is not the same as 1.2.3.0
+  * omit to allow the plugin to run on any version of TweetDuck
 
 ***
 
