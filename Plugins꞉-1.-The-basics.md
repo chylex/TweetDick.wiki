@@ -101,11 +101,11 @@ disabled(){
 All functions are optional. If you implement **constructor()**, please DO NOT run any code in it besides the super call with plugin settings, since the constructor runs even when the plugin is disabled.
 
 ### Tips
-Please, make sure your plugin is functional when disabled and re-enabled in the program, and also does not break if the user logs out and logs in again.
+Please, make sure your plugin is functional when disabled and re-enabled in the program. If it's not possible to support seamless `disable()`, use the `requiresPageReload` property to force a page reload.
 
-The *requiresPageReload* property is usually not necessary. Even some changes to the layout are immediate and do not require reloading the page, but it has to be tested individually for each plugin.
+Save any persistent data as soon as possible, as the user may close the app or reload the browser anytime, which immediately stops all plugin execution.
 
-If your plugin supports being disabled/enabled without reloading the page, use the `$$` prefix for properties you want to remain after the plugin is disabled and re-enabled (for example `this.$$property = 10`). All other properties are automatically deleted starting from version `1.8`.
+Starting from version `1.8`, all properties of the plugin object are deleted when the plugin is seamlessly disabled. If you want to persist some data when the plugin is disabled and re-enabled, use the `$$` prefix (for example `this.$$property = 10`). Of course, if the browser is reloaded at any point, this data will be lost.
 
 ***
 
