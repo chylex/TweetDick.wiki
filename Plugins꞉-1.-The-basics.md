@@ -1,15 +1,19 @@
-All custom plugins are placed in the **plugins/user** folder. A plugin is a folder that contains a **.meta** file, and then either **browser.js** or **notification.js**, or both based on where the plugin should run.
+All unofficial plugins are placed in `<installation folder>/plugins/user`. Each plugin is a folder that contains a [.meta](#meta) file describing the plugin, and then [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment. This is called the **root folder**.
+
+When a plugin interacts with the [file system](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-4.-File-manipulation), TweetDuck automatically creates a **data folder** inside which the plugin can freely write and read files, and which can be also exported and imported as part of the user profile. It is also possible to read files from the root folder.
 
 ### Tips
 
-View the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for working examples. When debugging a plugin, download [dev tools](https://tweetduck.chylex.com/guide/#dev-tools) to use the JavaScript console in the app.
+View the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for working examples, however note that the `.meta` file structure is different between official and unofficial plugins.
+
+When debugging a plugin, download [dev tools](https://tweetduck.chylex.com/guide/#dev-tools) to use the JavaScript console in the app.
 
 ***
 
 # .meta
-The metadata file contains information about the plugin, which is displayed in the Plugins screen and used for compatibility checking.
+The metadata file contains information about the plugin, which is displayed in the Plugins window and used for compatibility checking.
 
-### Structure of the .meta file
+### Example .meta file
 ```ini
 [name]
 Example plugin
@@ -31,22 +35,21 @@ https://chylex.com
 configuration.js
 
 [configdefault]
-configuration.default.js
+resources/configuration.default.js
 
 [requires]
 1.2.3
 ```
 
-* **[name]** is required, all other tags are optional
-  * should use *sentence case* as shown in the example
-* **[description]** should contain some text that describes the plugin
-  * can have any number of lines, but only up to 3 will be displayed without a scroll bar
-* **[configfile]** points to the file user can configure
-  * if the entry exists, there will be a *Configure* button (disabled if the file itself does not exist)
-* **[configdefault]** points to the file with default configuration
-  * if both this and [configfile] exist, TweetDuck will copy the default configuration file to the file specified by [configfile], as long as this would not overwrite an existing file
-* **[requires]** specifies the minimum required version of TweetDuck to run the plugin
-  * omit to allow the plugin to run on any version of TweetDuck
+### List of tags
+| Tag | Presence | Information |
+| :---: | :---: | :--- |
+| `name` | **required** | Should use *sentence case* as shown in the example. |
+| `description` | suggested | May have multiple lines, but only 3 lines will be displayed without a scroll bar. |
+| `version` | suggested | Should be short, otherwise no restrictions on the format. |
+| `configfile` | optional | Points to a file in the plugin's data folder. Use `/` to separate folders in the path. When present, a *Configure* button in the Plugins window opens Windows Explorer with the file highlighted. |
+| `configdefault` | optional | Points to a file in the plugin's root folder. Use `/` to separate folders in the path. When both this and `configfile` are present, TweetDuck will copy this file to the location of `configfile`. |
+| `requires` | optional | Specifies the minimum version of TweetDuck required to run the plugin. |
 
 ***
 
@@ -83,6 +86,9 @@ ready(){
 configure(){
   // if this method is present, the plugin will have a 'Configure' button
   // in the UI, which calls this method when clicked (requires version 1.13+)
+
+  // you may use the configfile tag alongside configure(), in which case this
+  // method takes precedence over the default behavior of opening Windows Explorer
 }
 
 disabled(){
