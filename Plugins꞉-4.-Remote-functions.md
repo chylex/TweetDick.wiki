@@ -114,57 +114,9 @@ Displays a message box with an OK button, similar to `alert` but will not block 
 * **type** - one of `error`, `warning`, `info`, or an empty string for no icon
 * **contents** - message contents
 
-### Legacy Information
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.onTweetPopup(columnName, tweetHtml, characterAmount, tweetUrl, quoteUrl)` |
-| Since | `1.7.1` |
-| | |
-
-* Displays a desktop notification (unless muted) containing the provided HTML
-* Character amount determines how long the notification should be displayed for
-* The `tweetUrl` and `quoteUrl` parameters are used for the *Copy tweet/quoted tweet address* context menu
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.onTweetPopup(tweetHtml, tweetUrl, characterAmount)` |
-| Since | `1.2.2` |
-| | |
-
-* Displays a desktop notification (unless muted) containing the provided HTML
-* The `tweetUrl` parameter is used for the *Copy tweet address* context menu
-* Character amount determines how long the notification should be displayed for
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.onTweetSound()` |
-| Since | `1.6` |
-| | |
-
-* Plays the custom notification sound (if set)
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.displayTooltip(text, isInNotification)` |
-| Since | `1.2.2` |
-| | |
-
-* Displays a tooltip that follows the mouse, either in the browser or notification window
-* Hides the tooltip if text is an empty string or null
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.playVideo(url)` |
-| Since | `1.8.6` |
-| | |
-
-* Plays a video file from URL using the integrated video player
-* Note that this function does not automatically add an overlay to the browser, see [code.js](https://github.com/chylex/TweetDuck/blob/eeaf6949c5e1b51db68eb47ec7455844e6693369/Resources/Scripts/code.js#L844-L850) for an example of how to implement an overlay
-* **Deprecated in favor of [window.TDPF_playVideo](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-2.-Global-functions#playvideo), using this function will fail due to parameter changes**
-
 # Properties
 There is also a `$TDX` object, which has several properties. These should only be read and not written to, as they are automatically updated by the app at runtime. Some of these properties are only available in either the browser or the notification window.
+
 * `$TDX.expandLinksOnHover` `1.5.3` `Browser & Notification`
   * Whether to expand (true) or show tooltip (false) when hovering over links
 * `$TDX.muteNotifications` `1.5.3` `Browser`
@@ -179,18 +131,3 @@ There is also a `$TDX` object, which has several properties. These should only b
   * Target tweet language for Bing translator
 * `$TDX.skipOnLinkClick` `1.7.2` `Notification`
   * Whether to skip current notification when a link inside it is clicked
-
-### Legacy Information
-The following properties have been removed.
-* `$TDX.hasCustomNotificationSound` `1.5.3 - 1.12.1` `Browser`
-  * Whether the user has set a path to a custom notification sound
-
-Before version `1.5.3`, the following properties were a part of the global `$TD` object, and were available in both the browser and notification window.
-* `$TD.brandName` `0.9.1`
-  * Name of the program (*TweetDuck* in the official client)
-* `$TD.versionTag` `1.1`
-  * TweetDuck version, short notation (without any trailing zeroes)
-* `$TD.muteNotifications` `1.2`
-  * Whether desktop notifications are muted
-* `$TD.expandLinksOnHover` `1.2.1`
-  * Whether to expand (true) or show tooltip (false) when hovering over links
