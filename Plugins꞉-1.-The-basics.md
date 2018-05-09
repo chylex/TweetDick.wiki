@@ -1,4 +1,4 @@
-All unofficial plugins are placed in `<installation folder>/plugins/user`. Each plugin is a folder that contains a [.meta](#meta) file describing the plugin, and then [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment. This is called the **root folder**.
+All unofficial plugins are placed in `<installation folder>/plugins/user`. Each plugin is a folder that contains a [.meta](#meta) file describing the plugin, [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment, and any other resources you want to ship with the plugin such as styles and default configuration. This is called the **root folder**.
 
 When a plugin interacts with the [file system](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-4.-File-manipulation), TweetDuck automatically creates a **data folder** inside which the plugin can freely write and read files, and which can be also exported and imported as part of the user profile. It is also possible to read files from the root folder.
 
