@@ -91,7 +91,7 @@ Retrieves the column name, such as *Home*, *Notifications*, or *Search*.
 # injectMustache
 | | |
 | --- | :-- |
-| Signature | `void TDPF_injectMustache(mustache, operation, search, custom)` |
+| Signature | `void TDPF_injectMustache(mustache, operation, search, html)` |
 | Available | `browser.js` |
 | Since | `1.14` |
 | | |
@@ -102,7 +102,7 @@ Performs one of available operations on a [mustache](https://mustache.github.io/
 * **mustache** - name of the mustache
 * **operation** - one of `replace`, `prepend`, `append`
 * **search** - the searched substring inside the mustache
-* **custom** - the string which, based on the operation, will either replace the searched substring, or be inserted before or after it
+* **html** - the string which, based on the operation, will either replace the searched substring, or be inserted before or after it
 
 ### Example
 ```js
