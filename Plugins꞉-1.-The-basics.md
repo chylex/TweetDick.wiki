@@ -13,7 +13,7 @@ When debugging a plugin, download [dev tools](https://tweetduck.chylex.com/guide
 # .meta
 The metadata file contains information about the plugin, which is displayed in the Plugins window and used for compatibility checking.
 
-### Example .meta file
+### Example .meta File
 ```ini
 [name]
 Example plugin
@@ -41,7 +41,7 @@ resources/configuration.default.js
 1.2.3
 ```
 
-### List of tags
+### List of Tags
 | Tag | Presence | Information |
 | :---: | :---: | :--- |
 | `name` | **required** | Should use *sentence case* as shown in the example. |
@@ -56,7 +56,6 @@ resources/configuration.default.js
 # browser.js
 This file is a script that runs in the main browser window.
 
-### Structure of the browser.js file
 ```js
 constructor(){
   super({
@@ -112,7 +111,6 @@ Starting from version `1.8`, all properties of the plugin object are deleted whe
 # notification.js
 This file is a script that runs in the notification popup window.
 
-### Structure of the notification.js file
 ```js
 constructor(){
   super({
