@@ -1,6 +1,6 @@
 All unofficial plugins are placed in `<installation folder>/plugins/user`. Each plugin is a folder that contains a [.meta](#meta) file describing the plugin, [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment, and any other resources you want to ship with the plugin such as styles and default configuration. This is called the **root folder**.
 
-When a plugin interacts with the [file system](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-4.-File-manipulation), TweetDuck automatically creates a **data folder** inside which the plugin can freely write and read files, and which can be also exported and imported as part of the user profile. It is also possible to read files from the root folder.
+When a plugin interacts with the file system, TweetDuck automatically creates a **data folder** inside which the plugin can freely write and read files, and which can be also exported and imported as part of the user profile. It is also possible to read files from the root folder.
 
 ### Tips
 
@@ -106,6 +106,8 @@ Save any persistent data as soon as possible, as the user may close the app or r
 
 Starting from version `1.8`, all properties of the plugin object are deleted when the plugin is seamlessly disabled. If you want to persist some data when the plugin is disabled and re-enabled, use the `$$` prefix (for example `this.$$property = 10`). Of course, if the browser is reloaded at any point, this data will be lost.
 
+[View additional tips](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-5.-Browser-Window)
+
 ***
 
 # notification.js
@@ -127,4 +129,4 @@ Implementing **constructor()** is not necessary as there are currently no option
 ### Tips
 Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
 
-View the [full collection of tips](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-7.-Notification-Window).
+[View additional tips](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-6.-Notification-Window)
