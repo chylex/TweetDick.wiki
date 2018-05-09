@@ -1,6 +1,6 @@
-Some functionality requires communicating with the app, as it isn't available in JavaScript. This is similar to how the [Bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-object) works, but uses global objects which do not require the plugin's token.
+Some additional functionality is exposed by a global `$TD` object, which is similar to the plugin [Bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-object) but does not require the plugin's token.
 
-Besides the mentioned properties and methods, the object also contains several other undocumented methods used internally that should not be used by plugins.
+Keep in mind that these are much more prone to change or removal. There are also several undocumented methods which are even more prone to change, and should not be used by plugins.
 
 # Methods
 None of these methods should throw exceptions unless the required parameters are null.
@@ -12,12 +12,18 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.9` |
 | | |
 
-* Displays a desktop notification (unless muted) containing the provided HTML
-* Character amount determines how long the notification should be displayed for
-* See [code.js](https://github.com/chylex/TweetDuck/blob/eeaf6949c5e1b51db68eb47ec7455844e6693369/Resources/Scripts/code.js#L197-L204) for an example of obtaining some of the parameters
-* The `columnId` and `chirpId` parameters are used for the *View detail* context menu item (not displayed when either is empty)
-* The `tweetUrl` and `quoteUrl` parameters are used for the *Copy tweet/quoted tweet address* context menu items
-* Triggers tray highlight and desktop notification analytics event
+Displays a desktop notification containing the provided HTML. If notifications are muted, it will be added to a queue and displayed once unmuted.
+
+Also triggers a tray highlight and notification analytics events, if the user has enabled these.
+
+#### Parameters
+See [code.js](https://github.com/chylex/TweetDuck/blob/d27a66202e528efb3c2648194c7ead6ca0ac6948/Resources/Scripts/code.js#L242-L249) for an example of obtaining some of the parameters.
+
+* **columnId**, **chirpId** - used to find the chirp when the *View detail* context menu item is used (when either parameter is empty, the item is hidden)
+* **columnName** - displayed in the window title if *Display Column Name* is enabled
+* **tweetHtml** - the body of the tweet
+* **characterAmount** - determines how long the notification is displayed for
+* **tweetUrl**, **quoteUrl** - used for the *Copy tweet/quoted tweet address* context menu items (caution: if `tweetUrl` is empty, then neither items will be shown even if `quoteUrl` is not empty)
 
 ***
 
@@ -28,8 +34,9 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.12.2` |
 | | |
 
-* Triggers tray highlight and sound notification analytics event
-* In older versions, this function used to also play the custom notification sound, however it no longer does that; to play the notification sound too, call `document.getElementById("update-sound").play()` right before or after this function
+Triggers tray highlight and sound notification analytics events.
+
+In older versions, this function used to also play the custom notification sound, however it no longer does that. To play the notification sound too, call `document.getElementById("update-sound").play()` right before or after this function. Note that the `play` method will only work if notifications aren't muted.
 
 ***
 
@@ -40,8 +47,10 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.12.1` |
 | | |
 
-* Displays a tooltip that follows the mouse in the current window
-* Hides the tooltip if text is an empty string or null
+Displays a tooltip under the cursor in the current window. If you want the tooltip to follow the cursor, call this method in a `mousemove` event.
+
+#### Parameters
+* **text** - sets the text to display, or hides the current tooltip when empty or null
 
 ***
 
@@ -52,7 +61,7 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.4.1` |
 | | |
 
-* Skips the currently displayed tweet in the popup notification
+Skips the currently displayed tweet in the desktop notification. Hides the window if there are more tweets in the queue.
 
 ***
 
@@ -63,7 +72,7 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.12.1` |
 | | |
 
-* Opens the tweet, that is currently displayed in the popup notification, inside its source column
+Opens the tweet, that is currently displayed in the desktop notification, inside its source column.
 
 ***
 
@@ -74,8 +83,7 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.7.5` |
 | | |
 
-* Returns the amount of seconds since Windows received the last mouse/keyboard input
-* If you need to check this periodically, use `window.setInterval` with a 1 second timer
+Returns the amount of seconds since Windows received the last mouse/keyboard input. If you need to check this periodically, use `window.setInterval` with a 1 second timer.
 
 ***
 
@@ -86,8 +94,10 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `0.9.1` |
 | | |
 
-* Opens the specified URL in the external browser
-* Only valid HTTP, HTTPS, FTP, and MAILTO URLs are accepted, otherwise the user sees a *Blocked URL* warning message
+Opens the specified URL in the external browser.
+
+#### Parameters
+* **url** - only valid HTTP, HTTPS, FTP, and MAILTO URLs are accepted, otherwise the user sees a *Blocked URL* warning message
 
 ***
 
@@ -98,9 +108,11 @@ None of these methods should throw exceptions unless the required parameters are
 | Since | `1.3.3` |
 | | |
 
-* Displays a Windows message box with an OK button
-* Type can be either `error`, `warning`, `info`, or empty
-* Unlike default JS `alert` function, this one will not block the browser
+Displays a message box with an OK button, similar to `alert` but will not block the browser.
+
+#### Parameters
+* **type** - one of `error`, `warning`, `info`, or an empty string for no icon
+* **contents** - message contents
 
 ### Legacy Information
 
