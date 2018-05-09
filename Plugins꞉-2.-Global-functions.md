@@ -28,13 +28,13 @@ enabled(){
 
 Reads a JavaScript object from a file, usually used to read user configuration.
 
-### Parameters
+#### Parameters
 * **fileNameUser** - path to the user configuration file, should be same as `[configfile]` in `.meta`
 * **fileNameDefault** - path to the default configuration file, should be same as `[configdefault]` in `.meta`
 * **onSuccess** - function that takes the read JavaScript object
 * **onFailure** (optional) - function that takes an exception object or a string with an error message if the process failed; should return true to prevent default error handling, which displays an alert window to the user
 
-### Example
+#### Example
 ```js
 var configuration = { defaultAccount: "#preferred" };
 window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.default.js", obj => configuration = obj);
@@ -55,7 +55,7 @@ Creates a new \<style\> element on the page, and returns an object with the foll
 * **insert(rule)** - function that takes a CSS-formatted string and inserts it into the style element
 * **remove()** - function that removes the style element, don't forget to call this in `disabled()`
 
-### Example
+#### Example
 ```js
 enabled(){
   this.css = window.TDPF_createCustomStyle(this);
@@ -83,7 +83,7 @@ disabled(){
 
 Retrieves the column name, such as *Home*, *Notifications*, or *Search*.
 
-### Parameters
+#### Parameters
 * **column** - the column object, see `TD.controller.columnManager` methods that let you retrieve all or individual column objects
 
 ***
@@ -98,13 +98,13 @@ Retrieves the column name, such as *Home*, *Notifications*, or *Search*.
 
 Performs one of available operations on a [mustache](https://mustache.github.io/) template. All declared mustaches are in the `TD.mustaches` object.
 
-### Parameters
+#### Parameters
 * **mustache** - name of the mustache
 * **operation** - one of `replace`, `prepend`, `append`
 * **search** - the searched substring inside the mustache
 * **html** - the string which, based on the operation, will either replace the searched substring, or be inserted before or after it
 
-### Example
+#### Example
 ```js
 window.TDGF_injectMustache("status/media_thumb.mustache", "append", "is-gif", " is-paused");
 ```
@@ -120,6 +120,8 @@ window.TDGF_injectMustache("status/media_thumb.mustache", "append", "is-gif", " 
 | | |
 
 Plays a video file from URL using the integrated video player.
+
+#### Parameters
 * **url** is the direct link to a video file
 * **username** is an optional username which will be used in the file name if the user saves the video
 
