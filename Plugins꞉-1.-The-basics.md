@@ -47,8 +47,8 @@ resources/configuration.default.js
 | `name` | **required** | Should use *sentence case* as shown in the example. |
 | `description` | suggested | May have multiple lines, but only 3 lines will be displayed without a scroll bar. |
 | `version` | suggested | Should be short, otherwise no restrictions on the format. |
-| `configfile` | optional | Points to a file in the plugin's data folder. Use `/` to separate folders in the path. When present, a *Configure* button in the Plugins window opens Windows Explorer with the file highlighted. |
-| `configdefault` | optional | Points to a file in the plugin's root folder. Use `/` to separate folders in the path. When both this and `configfile` are present, TweetDuck will copy this file to the location of `configfile`. |
+| `configfile` | optional | Points to a file in the data folder. Use `/` to separate folders in the path. When present, a *Configure* button in the Plugins window opens Windows Explorer with the file highlighted. |
+| `configdefault` | optional | Points to a file in the root folder. Use `/` to separate folders in the path. When both this and `configfile` are present, TweetDuck will copy this file to the location of `configfile`. |
 | `requires` | optional | Specifies the minimum version of TweetDuck required to run the plugin. |
 
 ***
@@ -98,7 +98,7 @@ disabled(){
   // not necessary to use this if 'requiresPageReload' is set to true
 }
 ```
-All functions are optional. If you implement **constructor()**, please DO NOT run any code in it besides the super call with plugin settings, since the constructor runs even when the plugin is disabled.
+All methods are optional. If you implement **constructor()**, please DO NOT run any code in it besides the super call with plugin settings, since the constructor runs even when the plugin is disabled.
 
 ### Tips
 Please, make sure your plugin is functional when disabled and re-enabled in the program. If it's not possible to support seamless `disable()`, use the `requiresPageReload` property to force a page reload.
