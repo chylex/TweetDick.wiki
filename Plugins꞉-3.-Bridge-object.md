@@ -31,8 +31,7 @@ All paths have to be relative to the plugin's root or data folder, otherwise the
 
 Creates or overwrites a file, including any directories on the path that don't exist.
 
-### Examples
-
+#### Examples
 ```js
 $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!").then(() => {
   $TD.alert("info", "File was written successfully!");
@@ -58,14 +57,13 @@ $TDP.writeFile(this.$token, "data/hello_world.txt", "Hello World!").then(() => {
 
 Reads the file contents as a string. Will throw an exception if the file or directory does not exist. The `readFileRoot` version will always use cache.
 
-### Parameters
+#### Parameters
 * **cache** - true to use internal file cache to retrieve the contents without re-reading the file
 
-### Caution
+#### Caution
 In version `1.3.1`, the function did not have a `cache` parameter, plus caching was broken in general. The issue was fixed in `1.3.2`.
 
-### Examples
-
+#### Examples
 ```js
 $TDP.readFile(this.$token, "data/hello_world.txt", true).then(contents => {
   $TD.alert("info", "File contents: "+contents);
@@ -83,7 +81,7 @@ $TDP.readFile(this.$token, "data/hello_world.txt", true).then(contents => {
 | Since | `1.3.1` |
 | | |
 
-### Examples
+#### Examples
 ```js
 $TDP.deleteFile(this.$token, "data/hello_world.txt").then(() => {
   $TD.alert("info", "File was successfully deleted.");
@@ -107,10 +105,10 @@ $TDP.deleteFile(this.$token, "data/hello_world.txt").then(() => {
 | Since | `1.5` |
 | | |
 
-### Caution
+#### Caution
 The function will only throw an exception if the path is invalid. If the file exists but an IO or permission error happens, it will pass `false` to the Promise object instead of triggering the exception.
 
-### Examples
+#### Examples
 ```js
 $TDP.checkFileExists(this.$token, "data/hello_world.txt").then(exists => {
   $TD.alert("info", exists ? "File exists!" : "File does not exist!");
@@ -144,8 +142,7 @@ To view the HTML structure of the notification contents, see [example.html](http
 
 There is no guarantee on the order of injections (the only guarantee is that injections of each individual plugin will be applied in a single batch). When a plugin is disabled, all of its injections will be removed.
 
-### Examples
-
+#### Examples
 ```js
 $TDP.injectIntoNotificationsBefore(this.$token, "css", "</head>", [
   "<style type='text/css'>",
