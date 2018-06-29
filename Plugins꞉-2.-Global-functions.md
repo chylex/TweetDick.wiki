@@ -52,7 +52,7 @@ window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.defau
 
 Creates a new \<style\> element on the page, and returns an object with the following properties:
 * **element** - property containing the `HTMLElement` object
-* **insert(rule)** - function that takes a CSS-formatted string and inserts it into the style element
+* **insert(rule)** - function that takes a single CSS rule and inserts it into the style element
 * **remove()** - function that removes the style element, don't forget to call this in `disabled()`
 
 #### Example
