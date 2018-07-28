@@ -8,7 +8,14 @@ TweetDuck is primarily developed and tested on Windows 7 and 10. If you're exper
 
 [Release 1.3.3](https://github.com/chylex/TweetDuck/releases/download/1.3.3/TweetDuck.exe) from September 2016 is the last version to support Windows XP and Vista. This is due both Google and Microsoft dropping support for these system in their frameworks and libraries TweetDuck uses.
 
-You may still install this version of TweetDuck, however you will not receive any support. [.NET Framework 4.0](https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-xp) is required.
+You may still install this version of TweetDuck, however you will not receive any support. Install version 1.3.3 from the link above, and [.NET Framework 4.0](https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-xp) if necessary. After opening the app, you will most likely see a white screen, in which case you need to perform additional steps:
+1. Right-click the white screen
+2. Navigate to **Settings** -> **Advanced**
+3. Click **Edit CEF Arguments** and type in `--ignore-certificate-errors`
+4. Click **Apply** and restart the app
+5. You should now see TweetDeck, however most features such as notifications or plugins will no longer work
+
+**This will effectively disable HTTPS,** exposing you to a risk of attackers stealing your account on insecure networks, for example when using public Wi-Fi or fishy internet providers.
 
 ## Linux, Mac
 
