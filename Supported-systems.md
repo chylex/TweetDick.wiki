@@ -1,12 +1,14 @@
 ## Windows 7 and newer
 
-TweetDuck is primarily developed and tested on Windows 7. Due to time constraints, the program cannot be thoroughly tested on every single configuration, so please [report any issues](https://github.com/chylex/TweetDuck/issues) you find.
+TweetDuck is primarily developed and tested on Windows 7 and 10. If you're experiencing any issues, please check the [troubleshooting page](https://github.com/chylex/TweetDuck/wiki/Troubleshooting) and the [list of active issues](https://github.com/chylex/TweetDuck/issues), before you [create a new issue](https://github.com/chylex/TweetDuck/issues/new).
+
+.NET Framework 4.5.2 or newer is required. You may need to install it manually on Windows 7 or 8, the installer will provide you with a download link if necessary.
 
 ## Windows XP & Vista
 
-Starting from version 1.4, TweetDuck only supports at least Windows 7 and requires .NET Framework 4.5 or newer. This is due both Google and Microsoft dropping support for the older versions of frameworks TweetDuck requires to function.
+[Release 1.3.3](https://github.com/chylex/TweetDuck/releases/download/1.3.3/TweetDuck.exe) from September 2016 is the last version to support Windows XP and Vista. This is due both Google and Microsoft dropping support for these system in their frameworks and libraries TweetDuck uses.
 
-The 1.3 branch will no longer receive any updates and the automatic update system will not run on these systems. All older versions of TweetDuck are still available, but please do not create any new issue reports if you are using outdated versions of the program.
+You may still install this version of TweetDuck, however you will not receive any support. [.NET Framework 4.0](https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-xp) is required.
 
 ## Linux, Mac
 
