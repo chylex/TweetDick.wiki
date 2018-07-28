@@ -6,7 +6,7 @@ TweetDuck is primarily developed and tested on Windows 7 and 10. If you're exper
 
 ## Windows XP & Vista
 
-[Release 1.3.3](https://github.com/chylex/TweetDuck/releases/download/1.3.3/TweetDuck.exe) from September 2016 is the last version to support Windows XP and Vista. This is due both Google and Microsoft dropping support for these system in their frameworks and libraries TweetDuck uses.
+[Release 1.3.3](https://github.com/chylex/TweetDuck/releases/download/1.3.3/TweetDuck.exe) from September 2016 is the last version to support Windows XP and Vista. This is due to both Google and Microsoft dropping support for these systems in frameworks and libraries TweetDuck uses.
 
 You may still install this version of TweetDuck, however you will not receive any support. Install version 1.3.3 from the link above, and [.NET Framework 4.0](https://docs.microsoft.com/en-us/dotnet/framework/install/on-windows-xp) if necessary. After opening the app, you will most likely see a white screen, in which case you need to perform additional steps:
 1. Right-click the white screen
@@ -19,4 +19,4 @@ You may still install this version of TweetDuck, however you will not receive an
 
 ## Linux, Mac
 
-There are plans to develop TweetDuck for Linux and Mac using the [Mono Runtime](http://www.mono-project.com/), but don't expect it to be ready for a long time because the program needs to be partially rewritten as some of the currently used libraries only support Windows.
+There are plans to develop a modified version of TweetDuck for Linux and Mac, however due to the required effort of rewriting substantial parts of the program, it won't come anytime soon. If there is interest in funding the development, please let me know [@TryMyAwesomeApp](https://twitter.com/TryMyAwesomeApp).
