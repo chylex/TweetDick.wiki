@@ -2,7 +2,7 @@
 
 The app uses hardware acceleration by default, which improves performance but can cause issues on certain graphics devices.
 
-If you experience issues with displaying TweetDuck, please **disable hardware acceleration** by opening the **Options -> Advanced** tab and unchecking **Hardware Acceleration**.
+If you experience issues with displaying TweetDuck, please **disable hardware acceleration** by opening **Options** and unchecking the **Hardware Acceleration** option.
 
 ### Importing a profile does not log me in anymore
 
