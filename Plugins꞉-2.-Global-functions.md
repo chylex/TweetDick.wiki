@@ -29,8 +29,8 @@ enabled(){
 Reads a JavaScript object from a file, usually used to read user configuration. Note that `onSuccess` may be called before or after `ready()`, do not execute any code that relies on the configuration until you receive the result.
 
 #### Parameters
-* **pathConfigFile** - path to the created configuration file, should be same as `[configfile]`
-* **pathConfigDefault** - path to the default configuration file, should be same as `[configdefault]`
+* **pathConfigFile** - path to the created config file, should be same as `[configfile]`
+* **pathConfigDefault** - path to the default config file, should be same as `[configdefault]`
 * **onSuccess** - function that takes the read JavaScript object
 * **onFailure** (optional) - function that takes an exception object or a string with an error message if the process failed; should return true to prevent default error handling, which displays an alert window to the user
 
@@ -105,7 +105,13 @@ Performs one of available operations on a [mustache](https://mustache.github.io)
 
 #### Example
 ```js
-window.TDGF_injectMustache("status/media_thumb.mustache", "append", "is-gif", " is-paused");
+enabled(){
+  this.prevThumbnailMustache = window.TDGF_injectMustache("status/media_thumb.mustache", "append", "is-gif", " is-paused");
+}
+
+disabled(){
+  TD.mustaches["status/media_thumb.mustache"] = this.prevThumbnailMustache;
+}
 ```
 
 ***
@@ -134,7 +140,7 @@ Plays a video file from URL using the integrated video player.
 | Since | `1.11` |
 | | |
 
-Event handlers are normally executed in the same order they were added. This function reprioritizes the most recently added event handler to run first instead, to allow stopping its propagation before it hits events added by TweetDeck. The event must be added using jQuery (using `.on`, `.delegate`, or a shortcut function such as `.click`).
+Event handlers are normally executed in the same order they were added. This function reprioritizes the most recently added event handler to run first instead, to allow stopping its propagation before it hits events added by TweetDeck. The event must be added using jQuery, i.e. using `on()`, `delegate()`, or a shortcut function such as `click()`.
 * **element** is the target element object (the element must not be wrapped in a jQuery object)
 * **event** is the name of the event
 
@@ -162,7 +168,7 @@ Convenience function to re-render tweets in all columns.
 | Since | `1.9` |
 | | |
 
-These 3 functions are from vanilla JavaScript. They display a message, optionally with Yes/No buttons (`confirm`) or a text input (`prompt`). Use `\n` to specify a new line. You can add an icon to the message by prefixing the text:
+These 3 functions are from vanilla JavaScript. They display a message, optionally with Yes/No buttons (`confirm`) or a text input (`prompt`). Use `\n` for new lines. You can add an icon to the message by prefixing the text:
 * `info|your message`
 * `question|your message`
 * `warning|your message`
