@@ -1,33 +1,39 @@
 Here is a collection of useful features and tips for `notification.js`.
 
-### Mouse Hover `1.4.1`
-The &lt;body&gt; element has a `td-hover` class when the notification window is hovered (without needing to be focused). This can be used for CSS animations, for example an element that fades in on hover and then fades out if mouse leaves the window:
+### Theme & Font Size `1.10.2`
+The `<html>` element has the same `data-td-theme` and `data-td-font` attributes (with the same values and usage) as in the [browser window](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-5.-Browser-window#theme-181--font-size-1102).
+
+### CSS Selector Priority `1.11.1`
+The `<html>` element has an ID `#tduck`, which can be used at the start of CSS selectors when `!important` is not sufficient.
+
+### Body Classes
+The `<body>` element has one or more classes:
+
+* `td-hover` `1.4.1`
+  * Present if the window is hovered (it may not be focused, so mouse events would not work)
+* `td-screenshot` `1.8.3`
+  * Since this version, [injected HTML](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-3.-Bridge-object#injecting-html-into-notifications) is included in tweet screenshots
+  * The class is intended to modify or hide elements in screenshots
+  * While the width of a screenshot is the same as the width of its source column, the height is calculated after all injections are applied
+* `td-notification` `1.13.3`
+  * The opposite of `td-screenshot`, use this for elements which should only be modified or hidden if they're not in a screenshot
+* `td-example` `1.16`
+  * Present for the example notification, which is displayed when **Options -> Notifications** is open
+  * In previous versions, this was signified by a `td-example-notification` attribute on the `<body>` element
+
+#### Example
 
 ```css
-#my-element {
+#td-skip {
   opacity: 0;
   transition: opacity 0.15s ease;
 }
 
-.td-hover #my-element {
+.td-hover #td-skip {
   opacity: 1;
 }
-```
 
-### Example Notification `1.4.1`
-The example notification in **Settings -> Notification** has an extra attribute on the &lt;body&gt; element:
-
-```js
-if (document.body.hasAttribute("td-example-notification")){
-  // is an example notification
+.td-example #td-skip {
+  display: none;
 }
 ```
-
-### Screenshots `1.8.3`
-Since version `1.8.3`, injected HTML (via the [bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-3.-Bridge-Object)) is included in tweet screenshots. The &lt;body&gt; element on these notifications has a `td-screenshot` class you can use in your CSS rules to hide or modify elements in screenshots specifically.
-
-### Theme & Font Size `1.10.2`
-The `<html>` element has the same `data-td-theme` and `data-td-font` attributes (with the same values and usage) as in the [browser window](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-5.-Browser-window).
-
-### CSS Selector Priority `1.11.1`
-The `<html>` element has an ID `#tduck`, which can be used in front of CSS selectors when `!important` is not sufficient.
