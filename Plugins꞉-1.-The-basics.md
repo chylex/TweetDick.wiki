@@ -1,12 +1,16 @@
-All unofficial plugins are placed in `<installation folder>/plugins/user`. Each plugin is a folder that contains a [.meta](#meta) file describing the plugin, [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment, and any other resources you want to ship with the plugin such as styles and default configuration. This is called the **root folder**.
+All unofficial plugins are stored in `<installation folder>/plugins/user`, which can be accessed by opening the **Plugins** dialog and clicking **Open Plugin Folder**.
 
-When a plugin interacts with the file system, TweetDuck automatically creates a **data folder** inside which the plugin can freely write and read files, and which can be also exported and imported as part of the user profile. It is also possible to read files from the root folder.
+Each plugin has its own folder, which is called the **root folder** and serves as a unique identifier. The folder should only use lowercase letters, numbers, and hyphens, for example `my-1st-plugin`. When distributing the plugin, it's recommended to create a `.zip` archive with the folder and a `README` file with installation instructions (TODO: make an example plugin).
+
+The **root folder** must contain a [.meta](#meta) file describing the plugin, [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment, and any other resources you want to ship with the plugin, such as default configuration, lazily loaded HTML/CSS files, or large data files. This folder is strictly read-only.
+
+When a plugin interacts with the file system, TweetDuck creates a **data folder** for it, where the plugin can freely write and read files and folders. The **data folders** of plugins can be exported/imported as part of the user profile, if the `Plugin Data` item is selected.
 
 ### Tips
 
 View the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for working examples, however note that the `.meta` file structure is different between official and unofficial plugins.
 
-When debugging a plugin, download [dev tools](https://tweetduck.chylex.com/guide/#dev-tools) to use the JavaScript console in the app.
+Use the **Dev Tools** to debug your plugin, see console output, and explore the TweetDeck code. If you haven't selected `Install dev tools` while installing TweetDuck, [download](https://tweetduck.chylex.com) the app again and install it into the same folder as your current installation.
 
 ***
 
