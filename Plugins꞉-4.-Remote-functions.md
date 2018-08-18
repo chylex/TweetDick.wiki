@@ -1,6 +1,6 @@
 Some additional functionality is exposed by a global `$TD` object, which is similar to the plugin [Bridge object](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-3.-Bridge-object) but does not require the plugin's token.
 
-Keep in mind that these are much more prone to change or removal. There are also several undocumented methods which are even more prone to change, and should not be used by plugins.
+Keep in mind that these are much more prone to change or removal. There are also several undocumented methods which should not be used by plugins.
 
 # Methods
 None of these methods should throw exceptions unless the required parameters are null.
@@ -36,7 +36,7 @@ See [code.js](https://github.com/chylex/TweetDuck/blob/d27a66202e528efb3c2648194
 
 Triggers tray highlight and sound notification analytics events.
 
-In older versions, this function used to also play the custom notification sound, however it no longer does that. To play the notification sound too, call `document.getElementById("update-sound").play()` right before or after this function. Note that the `play` method will only work if notifications aren't muted.
+In older versions, this function used to also play the custom notification sound, however it no longer does that. To play the notification sound too, call `document.getElementById("update-sound").play()` right before or after this function. Note that calling `play()` will only work if notifications aren't muted.
 
 ***
 
@@ -51,6 +51,46 @@ Displays a tooltip under the cursor in the current window. If you want the toolt
 
 #### Parameters
 * **text** - sets the text to display, or hides the current tooltip when empty or null
+
+***
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.openBrowser(url)` |
+| Available | `browser.js` `notification.js` |
+| Since | `0.9.1` |
+| | |
+
+Opens the specified URL in the external browser.
+
+#### Parameters
+* **url** - only valid HTTP, HTTPS, FTP, and MAILTO URLs are accepted, otherwise the user sees a *Blocked URL* warning message
+
+***
+
+| | |
+| --- | :-- |
+| Signature | `promise<int> $TD.getIdleSeconds()` |
+| Available | `browser.js` `notification.js` |
+| Since | `1.7.5` |
+| | |
+
+Returns the amount of seconds since Windows received the last mouse/keyboard input. If you need to check this periodically, use `window.setInterval` with a 1 second timer.
+
+***
+
+| | |
+| --- | :-- |
+| Signature | `promise<void> $TD.alert(type, contents)` |
+| Available | `browser.js` `notification.js` |
+| Since | `1.3.3` |
+| | |
+
+Displays a message box with an OK button, similar to `alert` but will not block the browser.
+
+#### Parameters
+* **type** - one of `error`, `warning`, `info`, or an empty string for no icon
+* **contents** - message contents
 
 ***
 
@@ -74,57 +114,17 @@ Skips the currently displayed tweet in the desktop notification. Hides the windo
 
 Opens the tweet, that is currently displayed in the desktop notification, inside its source column.
 
-***
-
-| | |
-| --- | :-- |
-| Signature | `promise<int> $TD.getIdleSeconds()` |
-| Available | `browser.js` `notification.js` |
-| Since | `1.7.5` |
-| | |
-
-Returns the amount of seconds since Windows received the last mouse/keyboard input. If you need to check this periodically, use `window.setInterval` with a 1 second timer.
-
-***
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.openBrowser(url)` |
-| Available | `browser.js` `notification.js` |
-| Since | `0.9.1` |
-| | |
-
-Opens the specified URL in the external browser.
-
-#### Parameters
-* **url** - only valid HTTP, HTTPS, FTP, and MAILTO URLs are accepted, otherwise the user sees a *Blocked URL* warning message
-
-***
-
-| | |
-| --- | :-- |
-| Signature | `promise<void> $TD.alert(type, contents)` |
-| Available | `browser.js` `notification.js` |
-| Since | `1.3.3` |
-| | |
-
-Displays a message box with an OK button, similar to `alert` but will not block the browser.
-
-#### Parameters
-* **type** - one of `error`, `warning`, `info`, or an empty string for no icon
-* **contents** - message contents
-
 # Properties
 There is also a `$TDX` object, which has several properties. These should only be read and not written to, as they are automatically updated by the app at runtime. Some of these properties are only available in either the browser or the notification window.
 
 * `$TDX.expandLinksOnHover` `1.5.3` `Browser & Notification`
   * Whether to expand (true) or show tooltip (false) when hovering over links
-* `$TDX.muteNotifications` `1.5.3` `Browser`
-  * Whether desktop notifications are muted
-* `$TDX.switchAccountSelectors` `1.7.4` `Browser`
-  * Whether the function of `Shift` in account selectors is reversed (if true, click only selects a single account)
+* `$TDX.openSearchInFirstColumn` `1.9.2` `Browser`
+  * Whether to add Search columns before the first column, instead of adding them after the last column
 * `$TDX.keepLikeFollowDialogsOpen` `1.12.1` `Browser`
   * Whether the Like/Follow dialogs should stay open instead of automatically closing after taking an action
+* `$TDX.muteNotifications` `1.5.3` `Browser`
+  * Whether desktop notifications are muted
 * `$TDX.notificationMediaPreviews` `1.8.4` `Browser`
   * Whether notifications should include image or video thumbnails
 * `$TDX.translationTarget` `1.12` `Browser`
