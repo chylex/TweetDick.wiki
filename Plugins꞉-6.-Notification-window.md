@@ -16,9 +16,9 @@ The `<body>` element has one or more classes:
   * The class is intended to modify or hide elements in screenshots
   * While the width of a screenshot is the same as the width of its source column, the height is calculated after all injections are applied
 * `td-notification` `1.13.3`
-  * The opposite of `td-screenshot`, use this for elements which should only be modified or hidden if they're not in a screenshot
+  * The opposite of `td-screenshot`; use this for elements which should only be modified or hidden if they're not in a screenshot
 * `td-example` `1.16`
-  * Present for the example notification, which is displayed when **Options -> Notifications** is open
+  * Present for the example notification, which is displayed in **Options -> Notifications**
   * In previous versions, this was signified by a `td-example-notification` attribute on the `<body>` element
 
 #### Example
@@ -35,5 +35,9 @@ The `<body>` element has one or more classes:
 
 .td-example #td-skip {
   display: none;
+}
+
+.td-notification .js-quote-detail .media-size-medium {
+  height: calc(100vh - 28px) !important;
 }
 ```
