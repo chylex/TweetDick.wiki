@@ -1,31 +1,51 @@
 Here is a collection of useful features and tips for `browser.js`.
 
-### Theme `1.8.1`
-You can easily detect the current TweetDeck theme from the `data-td-theme` attribute on the `<html>` element. The values can be `light`, `dark`, or another value a plugin may insert into it.
+### Theme `1.8.1` & Font Size `1.10.2`
+You can easily detect the current TweetDeck theme and font size from attributes on the `<html>` element, which are primarily intended to be used in CSS selectors.
 
-The intended use is to make CSS creation easier. Here is an example that changes a color based on the theme:
+* The `data-td-theme` attribute is one of `light`, `dark`
+* The `data-td-font` attribute is one of `smallest`, `small`, `medium`, `large`, `largest`
 
-```js
-this.css = window.TDPF_createCustomStyle(this);
-this.css.insert(`
+#### Example CSS
 
-html[data-td-theme='dark'] .quoted-tweet .td-timeline-poll {
-  color: #e1e8ed;
+```css
+html[data-td-theme='light'] .stream-item:not(:hover) .js-user-actions-menu {
+  color: #000;
+  border-color: #000;
 }
 
-`);
+html[data-td-theme='dark'] .stream-item:not(:hover) .js-user-actions-menu {
+  color: #fff;
+  border-color: #fff;
+}
+
+html[data-td-font='smallest'] .sprite-verified-mini {
+  width: 13px !important;
+  height: 13px !important;
+}
 ```
 
-You can also check the value using JavaScript. Keep in mind that the attribute will only be available after TweetDeck has loaded, so the following code should only be used inside your plugin's `ready()` method!
+#### Example JS
+
+Keep in mind that the attribute will only be available after TweetDeck has loaded, so only use this inside the `ready()` method.
 
 ```js
-var currentTheme = document.documentElement.getAttribute("data-td-theme");
+const currentTheme = document.documentElement.getAttribute("data-td-theme");
+const currentFont = document.documentElement.getAttribute("data-td-font");
 ```
 
-### Font Size `1.10.2`
-Similarly to theme, the font size can be detected using `data-td-font` attribute on the `<html>` element. The values can be `smallest`, `small`, `medium`, `large`, `largest`, or another value a plugin may insert into it.
+### Column Types `1.13.4`
+Another useful feature is the `data-td-icon` on the `.column` elements, which can be used to identify column types in CSS selectors. In JavaScript, use [window.TDPF_getColumnName()](https://github.com/chylex/TweetDuck/wiki/Plugins%EA%9E%89-2.-Global-functions#getcolumnname) instead.
 
-Note that when using custom font size, the value will be `largest` when 16px or higher, or `smallest` when 12px or below (or when an invalid value is provided).
+```css
+.column[data-td-icon='icon-message'] .column-header-links {
+  min-width: 110px !important;
+}
+
+.column[data-td-icon='icon-schedule'] .td-clear-column-shortcut {
+  display: none;
+}
+```
 
 ### Screenshot Exclusion `1.7`
 If your plugin adds new elements to tweets and you want to exclude them from screenshots, add the `td-screenshot-remove` class to the parent element. For example:
@@ -38,4 +58,4 @@ If your plugin adds new elements to tweets and you want to exclude them from scr
 ```
 
 ### CSS Selector Priority `1.11.1`
-The `<html>` element has an ID `#tduck`, which can be used in front of CSS selectors when `!important` is not sufficient.
+The `<html>` element has an ID `#tduck`, which can be used at the start of CSS selectors when `!important` is not sufficient.
