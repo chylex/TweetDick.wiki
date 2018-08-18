@@ -109,7 +109,7 @@ disabled(){
   // revert {{mustache}} templates and injected functions
 }
 ```
-All methods are optional. If you implement `constructor()`, please DO NOT run any code in it besides the `super` call with plugin settings, since the constructor runs even when the plugin is disabled. Only use `enabled()` to define variables and functions, otherwise they may be deleted.
+All methods are optional. If you implement `constructor()`, please DO NOT run any code in it besides the `super` call with plugin settings, since the constructor runs even when the plugin is disabled. Use `enabled()` to define variables and functions, otherwise they may be deleted.
 
 ### Tips
 Please, make sure your plugin is functional when disabled and re-enabled in the program. If you modify a *{{mustache}}*, it will most likely not update if the plugin is enabled after TweetDeck has already loaded. In this case, check whether `TD.ready` is true in `enabled()`, and modify the elements manually ([see example](https://github.com/chylex/TweetDuck/blob/1.16/Resources/Plugins/clear-columns/browser.js#L89-L109)).
