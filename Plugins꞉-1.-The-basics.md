@@ -1,16 +1,18 @@
-All unofficial plugins are stored in `<installation folder>/plugins/user`, which can be accessed by opening the **Plugins** dialog and clicking **Open Plugin Folder**.
+All unofficial plugins are stored in `<installation folder>/plugins/user`, which can be accessed by opening the **Plugins** window and clicking **Open Plugin Folder**.
 
 Each plugin has its own folder, which is called the **root folder** and serves as a unique identifier. The folder should only use lowercase letters, numbers, and hyphens, for example `my-1st-plugin`. When distributing the plugin, it's recommended to create a `.zip` archive with the folder and a `README` file with installation instructions (TODO: make an example plugin).
 
-The **root folder** must contain a [.meta](#meta) file describing the plugin, [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment, and any other resources you want to ship with the plugin, such as default configuration, lazily loaded HTML/CSS files, or large data files. This folder is strictly read-only.
+The **root folder** must contain a [.meta](#meta) file describing the plugin, [browser.js](#browserjs) and/or [notification.js](#notificationjs) with JavaScript code which runs in the respective environment, and any other resources you want to ship with the plugin, such as default configuration or large data files. This folder is strictly read-only.
 
-When a plugin interacts with the file system, TweetDuck creates a **data folder** for it, where the plugin can freely write and read files and folders. The **data folders** of plugins can be exported/imported as part of the user profile, if the `Plugin Data` item is selected.
+When a plugin interacts with the file system, TweetDuck creates a **data folder** where the plugin can freely write and read both files and folders. The **data folders** of all plugins can be exported/imported as part of the user profile, if the `Plugin Data` item is selected.
 
 ### Tips
 
 View the [official plugin source codes](https://github.com/chylex/TweetDuck/tree/master/Resources/Plugins) for working examples, however note that the `.meta` file structure is different between official and unofficial plugins.
 
-Use the **Dev Tools** to debug your plugin, see console output, and explore the TweetDeck code. If you haven't selected `Install dev tools` while installing TweetDuck, [download](https://tweetduck.chylex.com) the app again and install it into the same folder as your current installation.
+Use the **Dev Tools** to debug your plugin, see console output, and explore the TweetDeck code. If you haven't selected `Install dev tools` while installing TweetDuck, [download the app](https://tweetduck.chylex.com) again and install it into the same folder as your current installation.
+
+Whenever specifying the name of a file or folder in the `.meta` file or in JavaScript, do not use uppercase letters, and always use `/` to separate folders.
 
 ***
 
@@ -51,39 +53,44 @@ resources/configuration.default.js
 | `name` | **required** | Should use *sentence case* as shown in the example. |
 | `description` | suggested | May have multiple lines, but only 3 lines will be displayed without a scroll bar. |
 | `version` | suggested | Should be short, otherwise no restrictions on the format. |
-| `configfile` | optional | Points to a file in the data folder. Use `/` to separate folders in the path. When present, a *Configure* button in the Plugins window opens Windows Explorer with the file highlighted. |
-| `configdefault` | optional | Points to a file in the root folder. Use `/` to separate folders in the path. When both this and `configfile` are present, TweetDuck will copy this file to the location of `configfile`. |
+| `website` | optional | Displayed as a clickable link. |
+| `configfile` | optional | Points to a file in the **data folder**. When present, a *Configure* button in the Plugins window opens Windows Explorer with the file highlighted. |
+| `configdefault` | optional | Points to a file in the **root folder**. When both `configdefault` and `configfile` are present, this file will be copied to the location of `configfile` on first run. |
 | `requires` | optional | Specifies the minimum version of TweetDuck required to run the plugin. |
 
 ***
 
 # browser.js
-This file is a script that runs in the main browser window.
+JavaScript file that is executed in the main browser window.
 
 ```js
 constructor(){
   super({
-    // reloads page when manually enabled or disabled; not recommended, as it's
-    // always better when a plugin can be toggled seamlessly without reloading,
+    // whether to reload the browser window when enabled or disabled;
+    // it's always better when a plugin can be toggled without reloading,
     // but the option is available if needed (default: false)
-    requiresPageReload: true
+    requiresPageReload: false
   });
 }
 
 enabled(){
-  // runs immediately after constructor if the plugin is enabled (can modify the
-  // head tag or add overlay elements to the body tag), or when manually enabled
-  // in the program
+  // executed immediately after constructor if the plugin is enabled,
+  // or later if the plugin is enabled manually
 
-  // prepare variables and functions, create stylesheets
+  // only the <head> tag and the main .js-app elements are guaranteed to exist
+
+  // load configuration, define variables and functions,
+  // create custom styles, modify {{mustache}} templates
 }
 
 ready(){
-  // runs once the main app (.js-app div element) is displayed (the columns
-  // themselves may not be loaded yet); will also be called immediately after
-  // enabled() if the plugin is manually enabled after the page has loaded
+  // executed once the app layout is generated,
+  // or immediately after enabled() if the plugin is enabled manually later
 
-  // modify the contents as the page has finished loading, add event listeners
+  // the TweetDeck accounts, settings, and column list are available
+  // most of the website layout is generated, but the contents of columns are still loading
+
+  // add event listeners, modify the sidebar, inject your code into TweetDeck functions
 }
 
 configure(){
@@ -115,22 +122,15 @@ Starting from version `1.8`, all properties of the plugin object are deleted whe
 ***
 
 # notification.js
-This file is a script that runs in the notification popup window.
+JavaScript file that is executed in the popup notification window.
 
 ```js
-constructor(){
-  super({
-    // currently no options
-  });
-}
-
 run(){
-  // runs every time a new notification is displayed
+  // executed every time a new notification is displayed
 }
 ```
-Implementing **constructor()** is not necessary as there are currently no options plugins can use.
 
 ### Tips
-Do not create global variables or functions since the entire page is regenerated, and all plugins are reconstructed every time a new notification is displayed.
+Do not create any global variables or functions, as every time a new notification is shown, the entire page is reloaded.
 
 [View additional tips](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-6.-Notification-Window)
