@@ -21,23 +21,25 @@ enabled(){
 # loadConfigurationFile
 | | |
 | --- | :-- |
-| Signature | `void TDPF_loadConfigurationFile(pluginObject, fileNameUser, fileNameDefault, onSuccess, onDefault)` |
+| Signature | `void TDPF_loadConfigurationFile(pluginObject, pathConfigFile, pathConfigDefault, onSuccess, onFailure)` |
 | Available | `browser.js` `notification.js` |
 | Since | `1.3.3` |
 | | |
 
-Reads a JavaScript object from a file, usually used to read user configuration.
+Reads a JavaScript object from a file, usually used to read user configuration. Note that `onSuccess` may be called before or after `ready()`, do not execute any code that relies on the configuration until you receive the result.
 
 #### Parameters
-* **fileNameUser** - path to the user configuration file, should be same as `[configfile]` in `.meta`
-* **fileNameDefault** - path to the default configuration file, should be same as `[configdefault]` in `.meta`
+* **pathConfigFile** - path to the created configuration file, should be same as `[configfile]`
+* **pathConfigDefault** - path to the default configuration file, should be same as `[configdefault]`
 * **onSuccess** - function that takes the read JavaScript object
 * **onFailure** (optional) - function that takes an exception object or a string with an error message if the process failed; should return true to prevent default error handling, which displays an alert window to the user
 
 #### Example
 ```js
-var configuration = { defaultAccount: "#preferred" };
-window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.default.js", obj => configuration = obj);
+enabled(){
+  this.configuration = { columnWidth: "310px" };
+  window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.default.js", obj => this.configuration = obj);
+}
 ```
 
 ***
@@ -51,19 +53,16 @@ window.TDPF_loadConfigurationFile(this, "configuration.js", "configuration.defau
 | | |
 
 Creates a new \<style\> element on the page, and returns an object with the following properties:
-* **element** - property containing the `HTMLElement` object
 * **insert(rule)** - function that takes a single CSS rule and inserts it into the style element
 * **remove()** - function that removes the style element, don't forget to call this in `disabled()`
+* **element** - property containing the `HTMLElement` object
 
 #### Example
 ```js
 enabled(){
   this.css = window.TDPF_createCustomStyle(this);
-  this.css.insert(".tweet-actions { float: right !important; width: auto !important; }");
-  this.css.insert(".tweet-action { opacity: 0; }");
-  this.css.insert(".is-favorite .tweet-action, .is-retweet .tweet-action { opacity: 0.5; visibility: visible !important; }");
-  this.css.insert(".tweet:hover .tweet-action, .is-favorite .tweet-action[rel='favorite'], .is-retweet .tweet-action[rel='retweet'] { opacity: 1; visibility: visible !important; }");
-  this.css.insert(".tweet-actions > li:nth-child(4) { margin-right: 2px !important; }");
+  this.css.insert(".avatar { border-radius: 0 !important }");
+  this.css.insert(".column { width: 500px !important }");
 }
 
 disabled(){
@@ -84,7 +83,7 @@ disabled(){
 Retrieves the column name, such as *Home*, *Notifications*, or *Search*.
 
 #### Parameters
-* **column** - the column object, see `TD.controller.columnManager` methods that let you retrieve all or individual column objects
+* **column** - the column object; see `TD.controller.columnManager` methods that let you retrieve all or individual column objects
 
 ***
 
@@ -96,7 +95,7 @@ Retrieves the column name, such as *Home*, *Notifications*, or *Search*.
 | Since | `1.14` |
 | | |
 
-Performs one of available operations on a [mustache](https://mustache.github.io/) template. All declared mustaches are in the `TD.mustaches` object.
+Performs one of available operations on a [mustache](https://mustache.github.io) template. All declared mustaches are in the `TD.mustaches` object.
 
 #### Parameters
 * **mustache** - name of the mustache
@@ -163,7 +162,7 @@ Convenience function to re-render tweets in all columns.
 | Since | `1.9` |
 | | |
 
-These 3 functions are from regular JavaScript. They have no icon by default, but a custom icon can be set by prefixing the message text:
+These 3 functions are from vanilla JavaScript. They display a message, optionally with Yes/No buttons (`confirm`) or a text input (`prompt`). Use `\n` to specify a new line. You can add an icon to the message by prefixing the text:
 * `info|your message`
 * `question|your message`
 * `warning|your message`
