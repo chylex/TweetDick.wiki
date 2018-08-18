@@ -88,34 +88,35 @@ ready(){
   // or immediately after enabled() if the plugin is enabled manually later
 
   // the TweetDeck accounts, settings, and column list are available
-  // most of the website layout is generated, but the contents of columns are still loading
+  // most of the website layout is generated, but column contents are still loading
 
-  // add event listeners, modify the sidebar, inject your code into TweetDeck functions
+  // add event listeners, modify the sidebar,
+  // inject your code into TweetDeck functions
 }
 
 configure(){
-  // if this method is present, the plugin will have a 'Configure' button
-  // in the UI, which calls this method when clicked (requires version 1.13+)
+  // if present, the plugin will have a 'Configure' button which calls this method
 
-  // you may use the configfile tag alongside configure(), in which case this
-  // method takes precedence over the default behavior of opening Windows Explorer
+  // if used alongside the 'configfile' meta tag, this method will take precedence
+  // over the default behavior of opening Windows Explorer
 }
 
 disabled(){
-  // runs when the plugin is manually disabled in the program
+  // executed when the plugin is manually disabled
+  // omit if you set 'requiresPageReload' to true
 
-  // remove event listeners and revert everything to original state
-  // not necessary to use this if 'requiresPageReload' is set to true
+  // remove custom elements and event listeners,
+  // revert {{mustache}} templates and injected functions
 }
 ```
-All methods are optional. If you implement **constructor()**, please DO NOT run any code in it besides the super call with plugin settings, since the constructor runs even when the plugin is disabled.
+All methods are optional. If you implement `constructor()`, please DO NOT run any code in it besides the `super` call with plugin settings, since the constructor runs even when the plugin is disabled. Only use `enabled()` to define variables and functions, otherwise they may be deleted.
 
 ### Tips
-Please, make sure your plugin is functional when disabled and re-enabled in the program. If it's not possible to support seamless `disable()`, use the `requiresPageReload` property to force a page reload.
+Please, make sure your plugin is functional when disabled and re-enabled in the program. If you modify a *{{mustache}}*, it will most likely not update if the plugin is enabled after TweetDeck has already loaded. In this case, check whether `TD.ready` is true in `enabled()`, and modify the elements manually ([see example](https://github.com/chylex/TweetDuck/blob/1.16/Resources/Plugins/clear-columns/browser.js#L89-L109)).
 
 Save any persistent data as soon as possible, as the user may close the app or reload the browser anytime, which immediately stops all plugin execution.
 
-Starting from version `1.8`, all properties of the plugin object are deleted when the plugin is seamlessly disabled. If you want to persist some data when the plugin is disabled and re-enabled, use the `$$` prefix (for example `this.$$property = 10`). Of course, if the browser is reloaded at any point, this data will be lost.
+After a plugin is disabled, all properties of the object are deleted. If you absolutely must persist some data for when the plugin is disabled and re-enabled, use the `$$` prefix (for example `this.$$property = 10`). Of course, if the browser is reloaded at any point, this data will be lost.
 
 [View additional tips](https://github.com/chylex/TweetDuck/wiki/Plugins꞉-5.-Browser-Window)
 
