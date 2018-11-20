@@ -78,7 +78,7 @@ When you download an unofficial plugin, it should come as an archive with a sing
 
 Plugins are divided into `official` and `custom`. Clicking **Open Plugin Folder** opens the `custom` folder, which is intended for unofficial plugins. Please, do not install any plugins into the `official` folder, as they will get wiped whenever you update TweetDuck.
 
-Please, be careful about installing random plugins, as they may contain malicious code. TweetDuck does its best to protect your computer, but plugins can still access your account token or read your tweets. If you want to check whether a plugin is safe, create a [new issue](https://github.com/chylex/TweetDuck/issues/new) with a link to the plugin and I will take a look.
+Please, be careful about installing random plugins, as they may contain malicious code. TweetDuck does its best to protect your computer, but remember that plugins can act on behalf of your linked Twitter accounts. If you want to check whether a plugin is safe, create a [new issue](https://github.com/chylex/TweetDuck/issues/new) with a link to the plugin and I will take a look.
 
 ### Configuring Plugins
 Each plugin in the list has an **Enable** or **Disable** button. Some plugins may reload TweetDeck when enabled or disabled. Disabled plugins are always listed on the bottom.
