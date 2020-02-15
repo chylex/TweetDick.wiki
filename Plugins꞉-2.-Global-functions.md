@@ -124,11 +124,28 @@ disabled(){
 | Since | `1.10.3` |
 | | |
 
+| | |
+| --- | :-- |
+| Signature | `void TDPF_playVideo(object)` |
+| Available | `browser.js` |
+| Since | `1.18.3` |
+| | |
+
 Plays a video file from URL using the integrated video player.
 
-#### Parameters
+#### Parameters (old)
 * **url** is the direct link to a video file
 * **username** is an optional username which will be used in the file name if the user saves the video
+
+#### Parameters (new)
+* **object** is an object with the following properties:
+```js
+{
+  videoUrl: <string>, // direct link to a video file
+  tweetUrl: <string>, // optional link to the original tweet; opens in the browser if the video cannot be played
+  username: <string> // optional username; used in the file name if the user saves the video
+}
+```
 
 ***
 
